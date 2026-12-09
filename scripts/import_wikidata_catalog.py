@@ -20,6 +20,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 SOURCE_DIR = ROOT / "fixtures/source_catalog/london_architecture/v1"
 DEFAULT_SOURCE_DIR = SOURCE_DIR
+LEGACY_SNAPSHOT = ROOT / "fixtures/architecture_reference_pilot/v1/features.json"
 CATALOG_PATH = SOURCE_DIR / "catalog.json"
 COHORT = ("Q83125", "Q62378", "Q5933", "Q62408", "Q173882", "Q42182", "Q642039", "Q205666", "Q207385", "Q607700")
 EXCLUDED_QID = "Q193639"
@@ -285,7 +286,7 @@ def _derive(source_dir: Path, legacy_path: Path) -> dict:
     return catalog
 
 
-def build_catalog(source_dir: Path = DEFAULT_SOURCE_DIR, legacy_path: Path = ROOT / "data/features.json") -> dict:
+def build_catalog(source_dir: Path = DEFAULT_SOURCE_DIR, legacy_path: Path = LEGACY_SNAPSHOT) -> dict:
     """Offline rebuild, rejecting any difference from the immutable normalized package."""
     catalog = _derive(Path(source_dir), Path(legacy_path))
     stored, raw = _read(Path(source_dir) / "catalog.json")
@@ -321,7 +322,7 @@ def _fetch(qid: str) -> tuple[bytes, str]:
     raise CatalogError("Capture failed")
 
 
-def capture(output: Path, legacy_path: Path = ROOT / "data/features.json") -> dict:
+def capture(output: Path, legacy_path: Path = LEGACY_SNAPSHOT) -> dict:
     """Explicit operator action; a fresh directory is required, existing bytes never overwritten."""
     output.mkdir(parents=True, exist_ok=False)
     (output / "snapshots").mkdir()

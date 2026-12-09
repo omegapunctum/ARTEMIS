@@ -18,7 +18,7 @@ def package(tmp_path):
     source = tmp_path / "source"
     shutil.copytree(catalog.SOURCE_DIR, source)
     legacy = tmp_path / "features.json"
-    shutil.copyfile(catalog.ROOT / "data/features.json", legacy)
+    shutil.copyfile(catalog.LEGACY_SNAPSHOT, legacy)
     return source, legacy
 
 

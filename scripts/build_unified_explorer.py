@@ -30,8 +30,8 @@ from scripts import validate_architecture_time_pilot as architecture_time  # noq
 
 TEMPLATE_DIR = ROOT / "scripts" / "unified_explorer"
 ENGINE_DIR = TEMPLATE_DIR / "engine"
-FEATURES_PATH = ROOT / "data" / "features.geojson"
-SOURCES_PATH = ROOT / "data" / "sources.json"
+FEATURES_PATH = ROOT / "fixtures/architecture_reference_pilot/v1/features.geojson"
+SOURCES_PATH = FEATURES_PATH.with_name("sources.json")
 ENTRY_PROFILES = {"leonardo", "roman"}
 
 
@@ -109,7 +109,7 @@ def adapt_architecture(features: Any, sources: Any) -> dict[str, Any]:
             "historical_precision": "unknown",
             "claim_refs": [],
             "evidence_link_refs": [],
-            "input_pointer": f"data/features.geojson#/features/{index}",
+            "input_pointer": f"{FEATURES_PATH.relative_to(ROOT).as_posix()}#/features/{index}",
             "input_pointer_role": "export_provenance_not_historical_evidence",
             "source_ids": copy.deepcopy(source_ids),
             "sources": [copy.deepcopy(source_by_id[s]) for s in source_ids],

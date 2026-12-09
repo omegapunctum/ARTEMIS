@@ -1,0 +1,1374 @@
+[
+  {
+    "id": "rec0x9MvhXQFWErOy",
+    "createdTime": "2026-03-30T09:18:21.000Z",
+    "fields": {
+      "influence_radius_km": 5,
+      "validated": true,
+      "source_license": "CC BY-SA",
+      "description": "828-метровый небоскрёб. Форма основана на геометрии цветка и минимизирует ветровые нагрузки.",
+      "image_url": "https://commons.wikimedia.org/wiki/File:Burj_Khalifa_Dubai_Skyline.jpg",
+      "id_status": "ok",
+      "source_url": "https://www.burjkhalifa.ae/en/",
+      "longitude": 55.2741,
+      "name_ru": "Бурдж-Халифа",
+      "name_en": "Burj Khalifa",
+      "FeatureSources": [
+        "recbGiph66c595K97"
+      ],
+      "is_active": true,
+      "date_end": "2010",
+      "coordinates_confidence": "exact",
+      "id": "7f52d67f-ea2b-4c40-aec0-9aef0597dddb",
+      "coordinates_source": [
+        "Official Site"
+      ],
+      "layer_id": [
+        "rec9Uig4TqQTf9Mic"
+      ],
+      "title_short": "Самое высокое здание в истории человечества",
+      "latitude": 25.1972,
+      "CONTINUUM — Архитектура": [
+        "rec8ogcUrB5Qj06Cd"
+      ],
+      "date_start": "2004",
+      "layer_type": "architecture"
+    }
+  },
+  {
+    "id": "rec1GDGqssFGehzEx",
+    "createdTime": "2026-03-30T09:18:21.000Z",
+    "fields": {
+      "influence_radius_km": 1,
+      "validated": true,
+      "source_license": "CC BY-SA",
+      "description": "Воплощение 5 принципов: опоры, крыша-сад, свободный план, ленточные окна, свободный фасад.",
+      "Relations": [
+        "rec3K1Jbe9cX1eNuG"
+      ],
+      "image_url": "https://commons.wikimedia.org/wiki/File:Villa_Savoye_Front_View.jpg",
+      "id_status": "ok",
+      "source_url": "https://en.wikipedia.org/wiki/Villa_Savoye",
+      "longitude": 2.0283,
+      "name_ru": "Вилла Савой",
+      "name_en": "Villa Savoye",
+      "FeatureSources": [
+        "recGK2sQpnSoD4gCv"
+      ],
+      "is_active": true,
+      "date_end": "1931",
+      "coordinates_confidence": "exact",
+      "id": "1f49bb51-07a2-4c86-8101-edb6e525503e",
+      "coordinates_source": [
+        "Britannica"
+      ],
+      "layer_id": [
+        "recGFqZ87FnbU0yS2"
+      ],
+      "title_short": "Манифест современной архитектуры Ле Корбюзье",
+      "latitude": 48.9244,
+      "CONTINUUM — Архитектура": [
+        "recWcstiig3TKkWZw",
+        "rec5VMFrfy5AoKOOg"
+      ],
+      "date_start": "1929",
+      "layer_type": "architecture"
+    }
+  },
+  {
+    "id": "rec7xto7TNSberKPg",
+    "createdTime": "2026-03-30T09:16:13.000Z",
+    "fields": {
+      "Relations": [
+        "recxhlrB5pJCOYttm",
+        "recW5OvUC1WrqgiiF"
+      ],
+      "influence_radius_km": 1,
+      "validated": true,
+      "source_license": "CC BY-SA",
+      "description": "Плод работы Браманте, Рафаэля и Микеланджело. Купол стал образцом для западной архитектуры.",
+      "image_url": "https://commons.wikimedia.org/wiki/File:St_Peter%27s_Basilica_at_Night.jpg",
+      "id_status": "ok",
+      "source_url": "https://en.wikipedia.org/wiki/St._Peter%27s_Basilica",
+      "longitude": 12.4533,
+      "name_ru": "Собор Святого Петра",
+      "name_en": "St. Peter's Basilica",
+      "FeatureSources": [
+        "rec5Dp9SjSSq2gSAJ"
+      ],
+      "is_active": true,
+      "date_end": "1626",
+      "coordinates_confidence": "exact",
+      "id": "393c7d17-d266-4e8b-8412-b96eb427f941",
+      "FeatureMedia": [
+        "rec26LxQsIs8v7hZp"
+      ],
+      "coordinates_source": [
+        "Vatican"
+      ],
+      "layer_id": [
+        "recd5a9BoEUWzKe26"
+      ],
+      "title_short": "Величайший собор христианского мира",
+      "latitude": 41.9022,
+      "CONTINUUM — Архитектура": [
+        "recckHedQvhikiyfd"
+      ],
+      "date_start": "1506",
+      "layer_type": "architecture"
+    }
+  },
+  {
+    "id": "rec8RKV55zHUCA4bc",
+    "createdTime": "2026-03-30T09:16:13.000Z",
+    "fields": {
+      "Relations": [
+        "recTGXAVcWTUcHeXM",
+        "recJaf1Mhm27co5Jf"
+      ],
+      "influence_radius_km": 2,
+      "validated": true,
+      "source_license": "CC BY-SA",
+      "description": "Храм с ансамблем витражей (2500 кв. м) и системным использованием аркбутанов.",
+      "image_url": "https://commons.wikimedia.org/wiki/File:Chartres_Cathedral_View_2023.jpg",
+      "id_status": "ok",
+      "source_url": "https://whc.unesco.org/en/list/81/",
+      "longitude": 1.4878,
+      "name_ru": "Шартрский собор",
+      "name_en": "Chartres Cathedral",
+      "FeatureSources": [
+        "rec5CdKj6CI0X18Ys"
+      ],
+      "is_active": true,
+      "date_end": "1252",
+      "coordinates_confidence": "exact",
+      "id": "dc4b7dde-e7b6-4a71-8bf2-0b7056266635",
+      "FeatureMedia": [
+        "recWbISdg56ueV1Jf"
+      ],
+      "coordinates_source": [
+        "UNESCO"
+      ],
+      "layer_id": [
+        "recyseSDjnvVbf4kd"
+      ],
+      "title_short": "Совершенный образец высокой готики",
+      "latitude": 48.4478,
+      "CONTINUUM — Архитектура": [
+        "recrOgPC0vot999OS",
+        "recvQL2KSWpE4jMNP",
+        "recg8JJeyGgX4x4Ly",
+        "rechS0k3eG0VWRKV0",
+        "recOWKV5HUimmjetA",
+        "recX6HfgpFsuVOxAT"
+      ],
+      "date_start": "1194",
+      "layer_type": "architecture"
+    }
+  },
+  {
+    "id": "rec9KIQPB9M377wgE",
+    "createdTime": "2026-03-30T09:18:21.000Z",
+    "fields": {
+      "influence_radius_km": 1,
+      "validated": true,
+      "source_license": "CC BY-SA",
+      "description": "Здание «вывернутое наизнанку»: все коммуникации вынесены на фасад и выделены цветом.",
+      "image_url": "https://commons.wikimedia.org/wiki/File:Centre_Pompidou_Paris_2021.jpg",
+      "id_status": "ok",
+      "source_url": "https://en.wikipedia.org/wiki/Centre_Pompidou",
+      "longitude": 2.3522,
+      "name_ru": "Центр Жоржа Помпиду",
+      "name_en": "Centre Pompidou",
+      "FeatureSources": [
+        "recKqb7AlhEX0DWkq"
+      ],
+      "is_active": true,
+      "date_end": "1977",
+      "coordinates_confidence": "exact",
+      "id": "70c2ee8e-4016-46d4-be32-11d3ac7d9726",
+      "coordinates_source": [
+        "Pompidou Site"
+      ],
+      "layer_id": [
+        "recixNuq3MDPJPRZD"
+      ],
+      "title_short": "Манифест архитектуры хай-тек в центре Парижа",
+      "latitude": 48.8606,
+      "CONTINUUM — Архитектура": [
+        "rechF7mRZ5828vNaZ",
+        "rec7ZgTS7vj7QrqVS",
+        "recFfqZFBiiZzanQH",
+        "recVwDDeVLHq8Z7Bp"
+      ],
+      "date_start": "1971",
+      "layer_type": "architecture"
+    }
+  },
+  {
+    "id": "recAJJSQH0dvmnpp0",
+    "createdTime": "2026-03-30T09:18:21.000Z",
+    "fields": {
+      "influence_radius_km": 1,
+      "validated": true,
+      "source_license": "CC BY-SA",
+      "description": "Монументальное здание Суффло, вдохновлённое античностью. Место погребения Гюго, Золя, Кюри.",
+      "Relations": [
+        "recik9bcfkQ4g2Fd5"
+      ],
+      "image_url": "https://commons.wikimedia.org/wiki/File:Pantheon_de_Paris_2019.jpg",
+      "id_status": "ok",
+      "source_url": "https://en.wikipedia.org/wiki/Panth%C3%A9on",
+      "longitude": 2.3458,
+      "name_ru": "Пантеон (Париж)",
+      "name_en": "Panthéon (Paris)",
+      "FeatureSources": [
+        "recY7q1r3KkQrx12w"
+      ],
+      "is_active": true,
+      "date_end": "1790",
+      "coordinates_confidence": "exact",
+      "id": "acfb7492-c49d-4e71-9bbc-bd446b52d32d",
+      "FeatureMedia": [
+        "rec3Jf1txgBJEahhE"
+      ],
+      "coordinates_source": [
+        "Britannica"
+      ],
+      "layer_id": [
+        "recXiwpjwSqzGVjdK"
+      ],
+      "title_short": "Храм Просвещения и национальный мавзолей Франции",
+      "latitude": 48.8461,
+      "CONTINUUM — Архитектура": [
+        "recY2geRttU1NgVgQ"
+      ],
+      "date_start": "1758",
+      "layer_type": "architecture"
+    }
+  },
+  {
+    "id": "recBRFcSAP08Kix1D",
+    "createdTime": "2026-07-22T05:44:59.000Z",
+    "fields": {
+      "Relations": [
+        "rec3K1Jbe9cX1eNuG"
+      ],
+      "influence_radius_km": 1,
+      "validated": true,
+      "source_license": "CC BY-SA",
+      "description": "Комплекс школы Баухаус Вальтера Гропиуса объединяет мастерские, учебные и жилые функции в ясно расчленённых объёмах. Стеклянный фасад мастерских демонстрирует отделение оболочки от несущего каркаса.",
+      "tags": [
+        "architecture",
+        "modernism",
+        "bauhaus",
+        "functionalism",
+        "germany"
+      ],
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3a/Au%C3%9Fenansichten_des_Bauhaus-Geb%C3%A4udes_in_Dessau_06.jpg/1280px-Au%C3%9Fenansichten_des_Bauhaus-Geb%C3%A4udes_in_Dessau_06.jpg",
+      "id_status": "ok",
+      "source_url": "https://whc.unesco.org/en/list/729/",
+      "longitude": 12.2272,
+      "name_ru": "Здание Баухауса в Дессау",
+      "name_en": "Bauhaus Building, Dessau",
+      "FeatureSources": [
+        "rec49NiCYiAl2C8dk"
+      ],
+      "is_active": true,
+      "date_end": "1926",
+      "coordinates_confidence": "exact",
+      "id": "b0685472-ec71-400d-8b01-8809b165ba77",
+      "FeatureMedia": [
+        "recbxSyvrRsb8Y0oI"
+      ],
+      "coordinates_source": [
+        "UNESCO"
+      ],
+      "layer_id": [
+        "recGFqZ87FnbU0yS2"
+      ],
+      "title_short": "Манифест функциональной школы и стеклянного навесного фасада",
+      "latitude": 51.8389,
+      "CONTINUUM — Архитектура": [
+        "recH2AaWnPbWjD2qH",
+        "recEteNsdbtS75NJa"
+      ],
+      "date_start": "1925",
+      "layer_type": "architecture"
+    }
+  },
+  {
+    "id": "recC9HLvvR9Xi1rKR",
+    "createdTime": "2026-03-30T09:16:13.000Z",
+    "fields": {
+      "Relations": [
+        "rec7V6gJtyGFGE8a1"
+      ],
+      "influence_radius_km": 1,
+      "validated": true,
+      "source_license": "CC BY-SA",
+      "description": "Храм с неармированным бетонным куполом (43,3 м) и окулусом. Шедевр римской инженерии.",
+      "image_url": "https://commons.wikimedia.org/wiki/File:Pantheon_Rome_2017.jpg",
+      "id_status": "ok",
+      "source_url": "https://en.wikipedia.org/wiki/Pantheon,_Rome",
+      "longitude": 12.4769,
+      "name_ru": "Пантеон (Рим)",
+      "name_en": "Pantheon (Rome)",
+      "FeatureSources": [
+        "recfrEdnGWXSEczhv"
+      ],
+      "is_active": true,
+      "date_end": "0128",
+      "coordinates_confidence": "exact",
+      "id": "e2a3b4c5-1238-4f91-b0d2-e3f4a5b6c7d8",
+      "FeatureMedia": [
+        "rec4WOHCdeHdd6D9e"
+      ],
+      "coordinates_source": [
+        "Britannica"
+      ],
+      "layer_id": [
+        "recfoIIqDhG0Y4Xho"
+      ],
+      "title_short": "«Храм всех богов» с величайшим куполом древности",
+      "latitude": 41.8986,
+      "CONTINUUM — Архитектура": [
+        "recNADIXwzFgxn0sX"
+      ],
+      "date_start": "0118",
+      "layer_type": "architecture"
+    }
+  },
+  {
+    "id": "recDQaBEVGxTRjCat",
+    "createdTime": "2026-03-30T09:16:13.000Z",
+    "fields": {
+      "influence_radius_km": 1,
+      "validated": true,
+      "source_license": "CC BY-SA",
+      "description": "Классическая романская базилика над гробницей апостола. Портик Славы мастера Матео.",
+      "image_url": "https://commons.wikimedia.org/wiki/File:Cathedral_of_Santiago_de_Compostela_Obradoiro.jpg",
+      "id_status": "ok",
+      "source_url": "https://catedraldesantiago.es/en/cathedral/",
+      "longitude": -8.5442,
+      "name_ru": "Собор в Сантьяго-де-Компостела",
+      "name_en": "Santiago de Compostela Cathedral",
+      "FeatureSources": [
+        "rec9PDgO39wCCRKIj"
+      ],
+      "is_active": true,
+      "date_end": "1211",
+      "coordinates_confidence": "exact",
+      "id": "b1c2d3e4-1506-4b9a-8c7d-6e5f4a3b2c1d",
+      "FeatureMedia": [
+        "recy2Ab9KFlPzQVmP"
+      ],
+      "coordinates_source": [
+        "Official Site"
+      ],
+      "layer_id": [
+        "recOvzuZeUOl81TVz"
+      ],
+      "title_short": "Главный паломнический собор средневековой Европы",
+      "latitude": 42.8806,
+      "CONTINUUM — Архитектура": [
+        "recGtdK01R2xntQTg"
+      ],
+      "date_start": "1075",
+      "layer_type": "architecture"
+    }
+  },
+  {
+    "id": "recFA7xPKWUl4HBgL",
+    "createdTime": "2026-07-22T05:44:59.000Z",
+    "fields": {
+      "Relations": [
+        "recxhlrB5pJCOYttm"
+      ],
+      "influence_radius_km": 1,
+      "validated": true,
+      "source_license": "CC BY-SA",
+      "description": "Восьмигранный двойной купол, построенный Филиппо Брунеллески в 1420–1436 годах. Система оболочек, горизонтальных связей и кирпичной кладки «ёлочкой» позволила возвести свод без сплошной временной опалубки.",
+      "tags": [
+        "architecture",
+        "renaissance",
+        "dome",
+        "florence",
+        "italy"
+      ],
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/69/Santa_Maria_del_Fiore_Cathedral_Florence_04_2024_0801.jpg/960px-Santa_Maria_del_Fiore_Cathedral_Florence_04_2024_0801.jpg",
+      "id_status": "ok",
+      "source_url": "https://duomo.firenze.it/en/discover/dome",
+      "longitude": 11.256,
+      "name_ru": "Купол Брунеллески (собор Санта-Мария-дель-Фьоре)",
+      "name_en": "Brunelleschi’s Dome (Florence Cathedral)",
+      "FeatureSources": [
+        "rece7MEZHcLeDuZab"
+      ],
+      "is_active": true,
+      "date_end": "1436",
+      "coordinates_confidence": "exact",
+      "id": "8a68e7c4-bd4c-44c8-8b7d-ba41b24ca570",
+      "FeatureMedia": [
+        "recqiROsztVYYQ6Zg"
+      ],
+      "coordinates_source": [
+        "Official Site"
+      ],
+      "layer_id": [
+        "recd5a9BoEUWzKe26"
+      ],
+      "title_short": "Крупнейший каменный свод, возведённый без сплошных деревянных кружал",
+      "latitude": 43.7731,
+      "CONTINUUM — Архитектура": [
+        "recLTQVYLA0LlNcyP"
+      ],
+      "date_start": "1420",
+      "layer_type": "architecture"
+    }
+  },
+  {
+    "id": "recHqE46e2W3EDBlO",
+    "createdTime": "2026-03-30T09:18:21.000Z",
+    "fields": {
+      "influence_radius_km": 1,
+      "validated": true,
+      "source_license": "CC BY-SA",
+      "description": "Стальная корона с треугольными окнами и орнаментами. Символ индустриальной роскоши.",
+      "image_url": "https://commons.wikimedia.org/wiki/File:Chrysler_Building_Midtown_Manhattan.jpg",
+      "id_status": "ok",
+      "source_url": "https://en.wikipedia.org/wiki/Chrysler_Building",
+      "longitude": -73.9755,
+      "name_ru": "Крайслер-билдинг",
+      "name_en": "Chrysler Building",
+      "FeatureSources": [
+        "rechAJTlfx9dA5DDW"
+      ],
+      "is_active": true,
+      "date_end": "1930",
+      "coordinates_confidence": "exact",
+      "id": "c4acd963-5446-409f-82af-a495ed4a39d4",
+      "FeatureMedia": [
+        "recz4vtxp3Mjjxz6r"
+      ],
+      "coordinates_source": [
+        "PBS"
+      ],
+      "layer_id": [
+        "reclYzFlRbskL24cq"
+      ],
+      "title_short": "Самый узнаваемый небоскрёб в стиле ар-деко",
+      "latitude": 40.7516,
+      "CONTINUUM — Архитектура": [
+        "recAzv62048NAvsZd"
+      ],
+      "date_start": "1928",
+      "layer_type": "architecture"
+    }
+  },
+  {
+    "id": "recIO5H5Vqw2xwfLq",
+    "createdTime": "2026-03-30T09:18:21.000Z",
+    "fields": {
+      "influence_radius_km": 15,
+      "validated": true,
+      "source_license": "CC BY-SA",
+      "description": "Грандиозный ансамбль с Зеркальной галереей и регулярными садами Ленотра. Модель барокко.",
+      "image_url": "https://commons.wikimedia.org/wiki/File:Versailles_Palace_Garden_View.jpg",
+      "id_status": "ok",
+      "source_url": "https://en.wikipedia.org/wiki/Palace_of_Versailles",
+      "longitude": 2.1203,
+      "name_ru": "Версальский дворец",
+      "name_en": "Palace of Versailles",
+      "FeatureSources": [
+        "recdQiabAqPJvFanF"
+      ],
+      "is_active": true,
+      "date_end": "1715",
+      "coordinates_confidence": "exact",
+      "id": "bcd1bc1c-1093-430c-ae75-a0da6c06524d",
+      "FeatureMedia": [
+        "recanhYe2t1wJglC1"
+      ],
+      "coordinates_source": [
+        "UNESCO"
+      ],
+      "layer_id": [
+        "recMn3l81rTXSOwlU"
+      ],
+      "title_short": "Резиденция «Короля-Солнца» и символ абсолютизма",
+      "latitude": 48.8048,
+      "CONTINUUM — Архитектура": [
+        "recofpv9Ums2U5MHI"
+      ],
+      "date_start": "1661",
+      "layer_type": "architecture"
+    }
+  },
+  {
+    "id": "recMQaGL0rOEGKm3P",
+    "createdTime": "2026-07-22T05:44:59.000Z",
+    "fields": {
+      "influence_radius_km": 1,
+      "validated": true,
+      "source_license": "CC BY-SA",
+      "description": "Ионический храмовый комплекс на афинском Акрополе, приспособленный к неровному рельефу и нескольким культам. Портик кариатид стал его наиболее узнаваемой частью.",
+      "Relations": [
+        "recEcIfVx0VnnGOok"
+      ],
+      "tags": [
+        "architecture",
+        "ancient",
+        "temple",
+        "greece",
+        "athens",
+        "acropolis"
+      ],
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/58/Erechtheion%2C_Athens_-_Joy_of_Museum.jpg/1280px-Erechtheion%2C_Athens_-_Joy_of_Museum.jpg",
+      "id_status": "ok",
+      "source_url": "https://www.theacropolismuseum.gr/en/other-monuments-periklean-building-programme/erechtheion",
+      "longitude": 23.726667,
+      "name_ru": "Эрехтейон",
+      "name_en": "Erechtheion",
+      "FeatureSources": [
+        "recaelZohuGuvsiOv"
+      ],
+      "is_active": true,
+      "date_end": "-0406",
+      "coordinates_confidence": "exact",
+      "id": "6c97b04c-9ebe-4c5e-a7e4-637b630f8e3e",
+      "FeatureMedia": [
+        "recxHrhKRWMoyYDFw"
+      ],
+      "coordinates_source": [
+        "Official Site"
+      ],
+      "layer_id": [
+        "rectnuWteYliOpxow"
+      ],
+      "title_short": "Асимметричный ионический храмовый комплекс Акрополя",
+      "latitude": 37.971667,
+      "CONTINUUM — Архитектура": [
+        "recPTg5bxACdw1N5G"
+      ],
+      "date_start": "-0421",
+      "layer_type": "architecture"
+    }
+  },
+  {
+    "id": "recS69tE4CQPTy105",
+    "createdTime": "2026-03-30T09:16:13.000Z",
+    "fields": {
+      "influence_radius_km": 3,
+      "validated": true,
+      "source_license": "CC BY-SA",
+      "description": "Резиденция династии Насридов. Известна резьбой по стукко, мукарнами и Львиным двориком.",
+      "image_url": "https://commons.wikimedia.org/wiki/File:Alhambra_Granada_Spain.jpg",
+      "id_status": "ok",
+      "source_url": "https://en.wikipedia.org/wiki/Alhambra",
+      "longitude": -3.59,
+      "name_ru": "Альгамбра",
+      "name_en": "Alhambra",
+      "FeatureSources": [
+        "rec1pwSRtknSrDQVo"
+      ],
+      "is_active": true,
+      "date_end": "1358",
+      "coordinates_confidence": "exact",
+      "id": "f9e8d7c6-1194-4b1a-9d2c-1b3a4f5e6d7c",
+      "FeatureMedia": [
+        "recEnpef1vxl4QC0h"
+      ],
+      "coordinates_source": [
+        "UNESCO"
+      ],
+      "layer_id": [
+        "recyYqRibiQRn7aY7"
+      ],
+      "title_short": "Дворцовый комплекс мусульманской Испании",
+      "latitude": 37.1775,
+      "CONTINUUM — Архитектура": [
+        "rech0fZw8j4G2EzMC"
+      ],
+      "date_start": "1238",
+      "layer_type": "architecture"
+    }
+  },
+  {
+    "id": "recV2eIeq3ccuUvYu",
+    "createdTime": "2026-07-22T05:44:59.000Z",
+    "fields": {
+      "Relations": [
+        "recW5OvUC1WrqgiiF"
+      ],
+      "influence_radius_km": 1,
+      "validated": true,
+      "source_license": "CC BY-SA",
+      "description": "Центрическая загородная резиденция Андреа Палладио: купольный зал окружён четырьмя портиками, каждый из которых обращён к своему фрагменту ландшафта. Композиция стала канонической моделью палладианства.",
+      "tags": [
+        "architecture",
+        "renaissance",
+        "villa",
+        "palladio",
+        "vicenza",
+        "italy"
+      ],
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/86/07-Villa-Rotonda-Palladio.jpg/1280px-07-Villa-Rotonda-Palladio.jpg",
+      "id_status": "ok",
+      "source_url": "https://www.villalarotonda.it/en/",
+      "longitude": 11.559899,
+      "name_ru": "Вилла Альмерико-Капра «Ла Ротонда»",
+      "name_en": "Villa Almerico Capra “La Rotonda”",
+      "FeatureSources": [
+        "rec7td7km6z8qoD61"
+      ],
+      "is_active": true,
+      "date_end": "1605",
+      "coordinates_confidence": "exact",
+      "id": "92ba97a4-ac18-4e17-a5c8-34c5b81bfcb8",
+      "FeatureMedia": [
+        "reciLnU2XqylWBnd7"
+      ],
+      "coordinates_source": [
+        "Official Site"
+      ],
+      "layer_id": [
+        "recd5a9BoEUWzKe26"
+      ],
+      "title_short": "Центрическая вилла-храм Палладио с четырьмя равноправными фасадами",
+      "latitude": 45.531743,
+      "CONTINUUM — Архитектура": [
+        "recTnokByjmCXGOw5"
+      ],
+      "date_start": "1567",
+      "layer_type": "architecture"
+    }
+  },
+  {
+    "id": "recV3Kj5ounTF55mw",
+    "createdTime": "2026-03-30T09:18:21.000Z",
+    "fields": {
+      "influence_radius_km": 1,
+      "validated": true,
+      "source_license": "CC BY-SA",
+      "description": "Зигзагообразное здание Либескинда с «пустотами», передающее ощущение исторического разрыва.",
+      "image_url": "https://commons.wikimedia.org/wiki/File:J%C3%BCdisches_Museum_Berlin_Libeskind_Bau.jpg",
+      "id_status": "ok",
+      "source_url": "https://www.jmberlin.de/en/libeskind-building",
+      "longitude": 13.395,
+      "name_ru": "Еврейский музей в Берлине",
+      "name_en": "Jewish Museum Berlin",
+      "FeatureSources": [
+        "rec522R9DigFXG4Y1"
+      ],
+      "is_active": true,
+      "date_end": "1999",
+      "coordinates_confidence": "exact",
+      "id": "f3c73867-e20a-457b-a974-7e8478ac0431",
+      "FeatureMedia": [
+        "recDZEtMnBLcVtapo"
+      ],
+      "coordinates_source": [
+        "Official Site"
+      ],
+      "layer_id": [
+        "rec2ncluHiLODNnaq"
+      ],
+      "title_short": "Архитектурное воплощение немецко-еврейской истории",
+      "latitude": 52.502,
+      "CONTINUUM — Архитектура": [
+        "recD7HWds19uBmzsW",
+        "recPdVkPjp139iAWQ",
+        "recRHst9qx9XvX63L"
+      ],
+      "date_start": "1992",
+      "layer_type": "architecture"
+    }
+  },
+  {
+    "id": "recVZ1YE2fJKVgMoa",
+    "createdTime": "2026-07-22T05:44:59.000Z",
+    "fields": {
+      "influence_radius_km": 1,
+      "validated": true,
+      "source_license": "CC BY-SA",
+      "description": "Проект Йорна Утзона превратил комплекс исполнительских залов в последовательность взаимосвязанных оболочек-парусов. Архитектурный образ вырос из новаторского решения геометрии и сборки железобетонных сегментов.",
+      "tags": [
+        "architecture",
+        "modern",
+        "opera",
+        "theatre",
+        "australia",
+        "sydney"
+      ],
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7c/Sydney_Opera_House_-_Dec_2008.jpg/1280px-Sydney_Opera_House_-_Dec_2008.jpg",
+      "id_status": "ok",
+      "source_url": "https://whc.unesco.org/en/list/166/",
+      "longitude": 151.2153,
+      "name_ru": "Сиднейский оперный театр",
+      "name_en": "Sydney Opera House",
+      "FeatureSources": [
+        "rec0Lfe4LOgOijPfY"
+      ],
+      "is_active": true,
+      "date_end": "1973",
+      "coordinates_confidence": "exact",
+      "id": "04937d72-f602-4d57-9927-b4b0d137b9c0",
+      "FeatureMedia": [
+        "recbxk5VBUXOOY4bd"
+      ],
+      "coordinates_source": [
+        "UNESCO"
+      ],
+      "layer_id": [
+        "recGFqZ87FnbU0yS2"
+      ],
+      "title_short": "Система взаимосвязанных оболочек на границе гавани",
+      "latitude": -33.8568,
+      "CONTINUUM — Архитектура": [
+        "recaoOifbJNRvmbGG",
+        "rec3bjrC1wJTtZOor",
+        "rec9kzbDOSEyJxGXS",
+        "recUTBjfZlRJKrBNt",
+        "recHZDjLLGbHI78tQ",
+        "recVuApzn9SJjjkw9"
+      ],
+      "date_start": "1957",
+      "layer_type": "architecture"
+    }
+  },
+  {
+    "id": "recVumBiBORgMCqvj",
+    "createdTime": "2026-07-22T05:44:59.000Z",
+    "fields": {
+      "influence_radius_km": 2,
+      "validated": true,
+      "source_license": "CC BY-SA",
+      "description": "Пятинефная базилика высокой готики с монументальным западным фасадом. Средневековая кампания началась в 1248 году и остановилась в 1473-м; завершение XIX века сохранило исходный готический замысел.",
+      "Relations": [
+        "recTGXAVcWTUcHeXM"
+      ],
+      "tags": [
+        "architecture",
+        "gothic",
+        "cathedral",
+        "germany",
+        "cologne"
+      ],
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/Cologne_Germany_Exterior-view-of-Cologne-Cathedral-05.jpg/960px-Cologne_Germany_Exterior-view-of-Cologne-Cathedral-05.jpg",
+      "id_status": "ok",
+      "source_url": "https://whc.unesco.org/en/list/292/",
+      "longitude": 6.9583,
+      "name_ru": "Кёльнский собор",
+      "name_en": "Cologne Cathedral",
+      "FeatureSources": [
+        "rec0E2HTTwO9HIiVz"
+      ],
+      "is_active": true,
+      "date_end": "1473",
+      "coordinates_confidence": "exact",
+      "id": "47080747-1fb1-4dff-aaa7-5d777ef079b2",
+      "FeatureMedia": [
+        "reclhVN71ph1Wml9L"
+      ],
+      "coordinates_source": [
+        "UNESCO"
+      ],
+      "layer_id": [
+        "recyseSDjnvVbf4kd"
+      ],
+      "title_short": "Высокая готика, продолженная по средневековому замыслу в XIX веке",
+      "latitude": 50.9413,
+      "CONTINUUM — Архитектура": [
+        "recBtqlW8yNtyaAzo",
+        "recE56W8QqvWx66kp",
+        "recgqb8ZRJJ0BrTnu",
+        "recdUVbo880NLk304"
+      ],
+      "date_start": "1248",
+      "layer_type": "architecture"
+    }
+  },
+  {
+    "id": "recY7p6R3QULYfBuC",
+    "createdTime": "2026-07-22T05:44:59.000Z",
+    "fields": {
+      "Relations": [
+        "recp8INB1cn2ttYZD"
+      ],
+      "influence_radius_km": 1,
+      "validated": true,
+      "source_license": "CC BY-SA",
+      "description": "Интегрированный автовокзал и многоэтажный паркинг, спроектированный BDP. Повторяющиеся изогнутые бетонные парапеты формируют масштабный фасад и одновременно направляют движение и защищают автомобили.",
+      "tags": [
+        "architecture",
+        "brutalism",
+        "concrete",
+        "england"
+      ],
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/4/4f/Preston_Bus_Station_-_geograph.org.uk_-_1182121.jpg",
+      "id_status": "ok",
+      "source_url": "https://historicengland.org.uk/listing/the-list/list-entry/1416042",
+      "longitude": -2.697,
+      "name_ru": "Центральный автовокзал и паркинг Престона",
+      "name_en": "Preston Central Bus Station and Car Park",
+      "FeatureSources": [
+        "rec67ycAeWeMfcu9O"
+      ],
+      "is_active": true,
+      "date_end": "1969",
+      "coordinates_confidence": "exact",
+      "id": "2760f275-b68a-4ff9-bc8e-01fdb12d3652",
+      "FeatureMedia": [
+        "recpQVu8krzwKoKam"
+      ],
+      "coordinates_source": [
+        "Official Site"
+      ],
+      "layer_id": [
+        "recLxj4PljgKcqGCj"
+      ],
+      "title_short": "Транспортная мегаструктура с пластичными бетонными балконными лентами",
+      "latitude": 53.7603,
+      "CONTINUUM — Архитектура": [
+        "rec79gB9KnwL2A5cD"
+      ],
+      "date_start": "1968",
+      "layer_type": "architecture"
+    }
+  },
+  {
+    "id": "recZbIE0P3vL62bPj",
+    "createdTime": "2026-03-30T09:16:13.000Z",
+    "fields": {
+      "Relations": [
+        "recEcIfVx0VnnGOok"
+      ],
+      "influence_radius_km": 1,
+      "validated": true,
+      "source_license": "CC BY-SA",
+      "description": "Мраморный храм Афины на Акрополе. Использует сложные оптические корректировки линий.",
+      "image_url": "https://commons.wikimedia.org/wiki/File:The_Parthenon_Athens.jpg",
+      "id_status": "ok",
+      "source_url": "https://en.wikipedia.org/wiki/Parthenon",
+      "longitude": 23.7266,
+      "name_ru": "Парфенон",
+      "name_en": "Parthenon",
+      "FeatureSources": [
+        "recXS6v2Oz6uXIn2z"
+      ],
+      "is_active": true,
+      "date_end": "-0432",
+      "coordinates_confidence": "exact",
+      "id": "c7b6a5d4-0532-4f9e-8d2c-1b3a4f5e6d7c",
+      "FeatureMedia": [
+        "rec1dKDCthVOzDDCj"
+      ],
+      "coordinates_source": [
+        "Saylor"
+      ],
+      "layer_id": [
+        "rectnuWteYliOpxow"
+      ],
+      "title_short": "Кульминация классического дорического ордера",
+      "latitude": 37.9715,
+      "CONTINUUM — Архитектура": [
+        "rec6hLfUHPetxZOAz",
+        "recllk4yh02KIy9DE"
+      ],
+      "date_start": "-0447",
+      "layer_type": "architecture"
+    }
+  },
+  {
+    "id": "recZsGTVquE5d26YO",
+    "createdTime": "2026-03-30T09:16:13.000Z",
+    "fields": {
+      "influence_radius_km": 5,
+      "validated": true,
+      "source_license": "PD",
+      "description": "Доисторический памятник из кольца камней весом до 50 тонн. Включает рвы и курганы, ориентированные на солнцестояние.",
+      "image_url": "https://commons.wikimedia.org/wiki/File:Stonehenge_2017_01.jpg",
+      "id_status": "ok",
+      "source_url": "https://whc.unesco.org/en/list/373/",
+      "longitude": -1.8262,
+      "name_ru": "Стоунхендж",
+      "name_en": "Stonehenge",
+      "FeatureSources": [
+        "recomMBZhHCXhBrm9"
+      ],
+      "is_active": true,
+      "date_end": "-1600",
+      "coordinates_confidence": "exact",
+      "id": "8f5d2e1a-2580-4c11-9a3f-123456789abc",
+      "FeatureMedia": [
+        "recdAobbNgFLKhwYh"
+      ],
+      "coordinates_source": [
+        "UNESCO"
+      ],
+      "layer_id": [
+        "reccBhhL2wUa80Qqo"
+      ],
+      "title_short": "Крупнейший мегалитический комплекс Европы",
+      "latitude": 51.1789,
+      "CONTINUUM — Архитектура": [
+        "recULORaLrrdjr8J0",
+        "recjtTbaMMDBK04yG"
+      ],
+      "date_start": "-3100",
+      "layer_type": "architecture"
+    }
+  },
+  {
+    "id": "receHpSDGZ82Cx05k",
+    "createdTime": "2026-03-30T09:16:13.000Z",
+    "fields": {
+      "influence_radius_km": 10,
+      "validated": true,
+      "source_license": "CC BY-SA",
+      "description": "Крупнейшая египетская пирамида, гробница фараона Хуфу. Состоит из 2,3 млн блоков. Высота 146,6 м.",
+      "image_url": "https://commons.wikimedia.org/wiki/File:Great_Pyramid_of_Giza_2023.jpg",
+      "id_status": "ok",
+      "source_url": "https://en.wikipedia.org/wiki/Great_Pyramid_of_Giza",
+      "longitude": 31.1342,
+      "name_ru": "Великая пирамида Гизы (Пирамида Хеопса)",
+      "name_en": "Great Pyramid of Giza",
+      "FeatureSources": [
+        "rec3WBvH1eAO8zPlM"
+      ],
+      "is_active": true,
+      "date_end": "-2566",
+      "coordinates_confidence": "exact",
+      "id": "d4c3b2a1-0447-49f8-b1c2-3d4e5f6a7b8c",
+      "FeatureMedia": [
+        "recU5iZL901f84M86"
+      ],
+      "coordinates_source": [
+        "Britannica"
+      ],
+      "layer_id": [
+        "recJXK27B03UlbFeK"
+      ],
+      "title_short": "Последнее из сохранившихся чудес света",
+      "latitude": 29.9792,
+      "CONTINUUM — Архитектура": [
+        "recinp7lONvzSHGOC"
+      ],
+      "date_start": "-2589",
+      "layer_type": "architecture"
+    }
+  },
+  {
+    "id": "rech7vNAHHh5XUTd2",
+    "createdTime": "2026-07-22T05:44:59.000Z",
+    "fields": {
+      "influence_radius_km": 1,
+      "validated": true,
+      "source_license": "CC BY-SA",
+      "description": "Амфитеатр Флавиев, возведённый в I веке н. э. Ярусные аркады, сложная система проходов и подземных помещений организовывали движение больших потоков зрителей и постановочные зрелища.",
+      "Relations": [
+        "receESeEjvCXhdqhW"
+      ],
+      "tags": [
+        "architecture",
+        "ancient",
+        "roman",
+        "amphitheatre",
+        "rome"
+      ],
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/53/Colosseum_in_Rome%2C_Italy_-_April_2007.jpg/1280px-Colosseum_in_Rome%2C_Italy_-_April_2007.jpg",
+      "id_status": "ok",
+      "source_url": "https://colosseo.it/en/area/the-colosseum/",
+      "longitude": 12.4922,
+      "name_ru": "Колизей",
+      "name_en": "Colosseum",
+      "FeatureSources": [
+        "recKRtEHhFYcjP2nw"
+      ],
+      "is_active": true,
+      "date_end": "0080",
+      "coordinates_confidence": "exact",
+      "id": "44de5bf1-a716-46e6-8494-0e42ba5dab1c",
+      "FeatureMedia": [
+        "recalhS2FNrcdd2yY"
+      ],
+      "coordinates_source": [
+        "Official Site"
+      ],
+      "layer_id": [
+        "recfoIIqDhG0Y4Xho"
+      ],
+      "title_short": "Амфитеатр Флавиев и инженерная машина массовых зрелищ",
+      "latitude": 41.8902,
+      "CONTINUUM — Архитектура": [
+        "recCyJWJuAvRvQi6z",
+        "recfqcjzRvxwyrt5T"
+      ],
+      "date_start": "0070",
+      "layer_type": "architecture"
+    }
+  },
+  {
+    "id": "reck9qzEmWLIKlKxW",
+    "createdTime": "2026-07-22T05:44:59.000Z",
+    "fields": {
+      "Relations": [
+        "receESeEjvCXhdqhW"
+      ],
+      "influence_radius_km": 1,
+      "validated": true,
+      "source_license": "CC BY-SA",
+      "description": "Псевдопериптерный коринфский храм I века н. э. в римском Немаусе. Его программа была связана с императорским культом и наследниками Августа, а цельный объём сохранился исключительно полно.",
+      "tags": [
+        "architecture",
+        "ancient",
+        "roman",
+        "temple",
+        "france",
+        "imperial"
+      ],
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/df/Maison_Carree_in_Nimes_%289%29.jpg/1280px-Maison_Carree_in_Nimes_%289%29.jpg",
+      "id_status": "ok",
+      "source_url": "https://whc.unesco.org/en/list/1569/",
+      "longitude": 4.3561,
+      "name_ru": "Мезон Карре в Ниме",
+      "name_en": "Maison Carrée of Nîmes",
+      "FeatureSources": [
+        "recEgIYK5x980UnCA"
+      ],
+      "is_active": true,
+      "date_end": "0100",
+      "coordinates_confidence": "exact",
+      "id": "e5e19f09-054f-4e38-9733-58355ca6768a",
+      "FeatureMedia": [
+        "rec7qxm47VnoO8w4t"
+      ],
+      "coordinates_source": [
+        "UNESCO"
+      ],
+      "layer_id": [
+        "recfoIIqDhG0Y4Xho"
+      ],
+      "title_short": "Редко сохранившийся римский храм императорского культа",
+      "latitude": 43.838,
+      "CONTINUUM — Архитектура": [
+        "recrt3SWaDfB3lBtr"
+      ],
+      "date_start": "0001",
+      "layer_type": "architecture"
+    }
+  },
+  {
+    "id": "recmLwS8nYaR2dYEF",
+    "createdTime": "2026-03-30T09:18:21.000Z",
+    "fields": {
+      "influence_radius_km": 1,
+      "validated": true,
+      "source_license": "CC BY-SA",
+      "description": "Реконструкция жилого дома с фасадом из мозаики и балконами-масками. Отсутствие прямых линий.",
+      "image_url": "https://commons.wikimedia.org/wiki/File:Casa_Batll%C3%B3_Barcelona_Main.jpg",
+      "id_status": "ok",
+      "source_url": "https://www.casabatllo.es/en/",
+      "longitude": 2.1649,
+      "name_ru": "Каса-Батльо",
+      "name_en": "Casa Batlló",
+      "FeatureSources": [
+        "reclZw6e33lvAZjg0"
+      ],
+      "is_active": true,
+      "date_end": "1906",
+      "coordinates_confidence": "exact",
+      "id": "b1f1e062-b520-4894-a364-444346c9ef1c",
+      "FeatureMedia": [
+        "recWA8WPKTqd2VvHR"
+      ],
+      "coordinates_source": [
+        "UNESCO"
+      ],
+      "layer_id": [
+        "recdRYJNImF7gWIFV"
+      ],
+      "title_short": "Шедевр органического модернизма Антонио Гауди",
+      "latitude": 41.3917,
+      "CONTINUUM — Архитектура": [
+        "recconwP5FMipYace",
+        "recuLCzxEmEgU3PRT",
+        "recWke9PXmZvPnnX9"
+      ],
+      "date_start": "1904",
+      "layer_type": "architecture"
+    }
+  },
+  {
+    "id": "recr1NbkVTbJwP5Ia",
+    "createdTime": "2026-03-30T09:18:21.000Z",
+    "fields": {
+      "Relations": [
+        "recs8RfacFedxyyLS",
+        "recp8INB1cn2ttYZD"
+      ],
+      "influence_radius_km": 1,
+      "validated": true,
+      "source_license": "CC BY-SA",
+      "description": "Многоуровневые бетонные террасы. Использование «грубого бетона» как эстетической основы.",
+      "image_url": "https://commons.wikimedia.org/wiki/File:National_Theatre_South_Bank_2015.jpg",
+      "id_status": "ok",
+      "source_url": "https://en.wikipedia.org/wiki/Royal_National_Theatre",
+      "longitude": -0.1142,
+      "name_ru": "Королевский национальный театр",
+      "name_en": "Royal National Theatre",
+      "FeatureSources": [
+        "recyj1enrWkJVQTcw"
+      ],
+      "is_active": true,
+      "date_end": "1976",
+      "coordinates_confidence": "exact",
+      "id": "71ab11dd-f159-43d3-bcf9-711380973f0e",
+      "FeatureMedia": [
+        "rec4SWiubjSWIXEUB"
+      ],
+      "coordinates_source": [
+        "Dezeen"
+      ],
+      "layer_id": [
+        "recLxj4PljgKcqGCj"
+      ],
+      "title_short": "Икона британского брутализма на берегу Темзы",
+      "latitude": 51.5072,
+      "CONTINUUM — Архитектура": [
+        "recc8SdqfRNguvMbL"
+      ],
+      "date_start": "1963",
+      "layer_type": "architecture"
+    }
+  },
+  {
+    "id": "recs15CbqhEKwSKen",
+    "createdTime": "2026-07-22T05:44:59.000Z",
+    "fields": {
+      "influence_radius_km": 1,
+      "validated": true,
+      "source_license": "CC BY-SA",
+      "description": "Крупный муниципальный жилой комплекс, ступенчато следующий рельефу холма. Каркас из обнажённого бетона и широкие галереи — «улицы в небе» — связывают квартиры с коллективными пространствами.",
+      "Relations": [
+        "recb3Jt26AcR5haoD",
+        "recs8RfacFedxyyLS"
+      ],
+      "tags": [
+        "architecture",
+        "brutalism",
+        "concrete",
+        "housing",
+        "england"
+      ],
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/8/89/Park_Hill_May_2025.jpg",
+      "id_status": "ok",
+      "source_url": "https://historicengland.org.uk/listing/the-list/list-entry/1246881",
+      "longitude": -1.4582,
+      "name_ru": "Парк-Хилл в Шеффилде",
+      "name_en": "Park Hill, Sheffield",
+      "FeatureSources": [
+        "rechEeR00lUnGgN14"
+      ],
+      "is_active": true,
+      "date_end": "1960",
+      "coordinates_confidence": "exact",
+      "id": "08c92f35-cc8b-4164-a6ea-1f9c89e777dd",
+      "FeatureMedia": [
+        "recIWrhLKkkL0ITqh"
+      ],
+      "coordinates_source": [
+        "Official Site"
+      ],
+      "layer_id": [
+        "recLxj4PljgKcqGCj"
+      ],
+      "title_short": "Террасный жилой мегакомплекс с «улицами в небе»",
+      "latitude": 53.38163,
+      "CONTINUUM — Архитектура": [
+        "reczioQtTUkrcZsf0"
+      ],
+      "date_start": "1957",
+      "layer_type": "architecture"
+    }
+  },
+  {
+    "id": "recylJimofuhRUv49",
+    "createdTime": "2026-03-30T09:16:13.000Z",
+    "fields": {
+      "influence_radius_km": 2,
+      "validated": true,
+      "source_license": "CC BY-SA",
+      "description": "Трехъярусная пирамидальная платформа из сырцового кирпича. Посвящена богу луны Нанне.",
+      "image_url": "https://commons.wikimedia.org/wiki/File:Great_Ziggurat_of_Ur_2021.jpg",
+      "id_status": "ok",
+      "source_url": "https://www.britannica.com/topic/ziggurat-at-Ur",
+      "longitude": 46.1031,
+      "name_ru": "Великий зиккурат в Уре",
+      "name_en": "Great Ziggurat of Ur",
+      "FeatureSources": [
+        "recBwKRdG4maDeI7d",
+        "reckBGcyknAxVlXBI"
+      ],
+      "is_active": true,
+      "date_end": "-2000",
+      "coordinates_confidence": "exact",
+      "id": "f1e2d3c4-0072-4b3a-9c8d-7e6f5a4b3c2d",
+      "FeatureMedia": [
+        "recfb4bFZi4k4tugt"
+      ],
+      "coordinates_source": [
+        "Britannica"
+      ],
+      "layer_id": [
+        "rec14Pg6aG1qbuorT"
+      ],
+      "title_short": "Главный храм-гора древнего Шумера",
+      "latitude": 30.9628,
+      "CONTINUUM — Архитектура": [
+        "recKtmT2plNLH3ttb"
+      ],
+      "date_start": "-2100",
+      "layer_type": "architecture"
+    }
+  },
+  {
+    "id": "reczKemCzdUUZ5Zgk",
+    "createdTime": "2026-07-22T05:44:59.000Z",
+    "fields": {
+      "influence_radius_km": 2,
+      "validated": true,
+      "source_license": "CC BY-SA",
+      "description": "После пожара 1174 года хор и восточная часть собора были перестроены в раннеготических формах; последующие кампании добавили зрелую и перпендикулярную готику. Собор стал одним из главных центров паломничества Англии.",
+      "Relations": [
+        "recJaf1Mhm27co5Jf"
+      ],
+      "tags": [
+        "architecture",
+        "gothic",
+        "cathedral",
+        "england",
+        "pilgrimage"
+      ],
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6d/Exterior_of_Canterbury_Cathedral%2C_August_2022.jpg/1280px-Exterior_of_Canterbury_Cathedral%2C_August_2022.jpg",
+      "id_status": "ok",
+      "source_url": "https://whc.unesco.org/en/list/496/",
+      "longitude": 1.083,
+      "name_ru": "Кентерберийский собор",
+      "name_en": "Canterbury Cathedral",
+      "FeatureSources": [
+        "recswUItKhouwUgG5"
+      ],
+      "is_active": true,
+      "date_end": "1503",
+      "coordinates_confidence": "exact",
+      "id": "81dce408-f483-4bf3-b1a2-2f4e52864517",
+      "FeatureMedia": [
+        "recqBcCFC9NGGMlzk"
+      ],
+      "coordinates_source": [
+        "UNESCO"
+      ],
+      "layer_id": [
+        "recyseSDjnvVbf4kd"
+      ],
+      "title_short": "Последовательность ранней и перпендикулярной английской готики",
+      "latitude": 51.2798,
+      "CONTINUUM — Архитектура": [
+        "recIFXmRya8O3pDu3",
+        "rec5vqLHUQITIdaUe",
+        "recJrQLh2ovbajINe",
+        "recQAEu2o8yYMjuDE"
+      ],
+      "date_start": "1174",
+      "layer_type": "architecture"
+    }
+  },
+  {
+    "id": "reczXw6WOK1fnab7V",
+    "createdTime": "2026-07-22T05:44:59.000Z",
+    "fields": {
+      "influence_radius_km": 2,
+      "validated": true,
+      "source_license": "PD",
+      "description": "Храм середины V века до н. э. в аркадском ландшафте. В его композиции сочетаются архаические черты и новаторские решения, включая один из раннейших известных коринфских капителей.",
+      "tags": [
+        "architecture",
+        "ancient",
+        "temple",
+        "greece",
+        "apollo",
+        "sanctuary"
+      ],
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Temple_of_Apollo_at_Bassai_from_the_S_by_Paul_des_Granges_%281869%29_-_crop.jpg/1280px-Temple_of_Apollo_at_Bassai_from_the_S_by_Paul_des_Granges_%281869%29_-_crop.jpg",
+      "id_status": "ok",
+      "source_url": "https://whc.unesco.org/en/list/392/",
+      "longitude": 21.9002,
+      "name_ru": "Храм Аполлона Эпикурия в Бассах",
+      "name_en": "Temple of Apollo Epicurius at Bassae",
+      "FeatureSources": [
+        "rechkVeKfR6gYZPaw"
+      ],
+      "is_active": true,
+      "date_end": "-0400",
+      "coordinates_confidence": "exact",
+      "id": "aa8103b8-a3a7-4984-a5b4-fff1f9b6a8c3",
+      "FeatureMedia": [
+        "recNFzlFs7EDbQAt9"
+      ],
+      "coordinates_source": [
+        "UNESCO"
+      ],
+      "layer_id": [
+        "rectnuWteYliOpxow"
+      ],
+      "title_short": "Горный храм, объединивший дорический, ионический и коринфский ордера",
+      "latitude": 37.4297,
+      "CONTINUUM — Архитектура": [
+        "reckggGHxOwlHzo9E"
+      ],
+      "date_start": "-0450",
+      "layer_type": "architecture"
+    }
+  },
+  {
+    "id": "reczZVbBhaCDZx97j",
+    "createdTime": "2026-03-30T09:16:13.000Z",
+    "fields": {
+      "influence_radius_km": 1,
+      "validated": true,
+      "source_license": "CC BY-SA",
+      "description": "Первая реализация купола на пандантивах. Символ слияния античной инженерии и восточного мистицизма.",
+      "image_url": "https://commons.wikimedia.org/wiki/File:Hagia_Sophia_Mars_2013.jpg",
+      "id_status": "ok",
+      "source_url": "https://en.wikipedia.org/wiki/Hagia_Sophia",
+      "longitude": 28.9801,
+      "name_ru": "Собор Святой Софии",
+      "name_en": "Hagia Sophia",
+      "FeatureSources": [
+        "recEZpON5XWXxVY1z"
+      ],
+      "is_active": true,
+      "date_end": "0537",
+      "coordinates_confidence": "exact",
+      "id": "a1b2c3d4-1075-4f3e-8c2a-1b3a4f5e6d7c",
+      "FeatureMedia": [
+        "recihV1DH2RmSBNTt"
+      ],
+      "coordinates_source": [
+        "UNESCO"
+      ],
+      "layer_id": [
+        "recw3ji9ZL9VpwG5F"
+      ],
+      "title_short": "Шедевр «Золотого века» Византии",
+      "latitude": 41.0086,
+      "CONTINUUM — Архитектура": [
+        "recbDFKuBGw2FWhGw"
+      ],
+      "date_start": "0532",
+      "layer_type": "architecture"
+    }
+  }
+]

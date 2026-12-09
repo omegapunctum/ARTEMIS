@@ -195,7 +195,7 @@ def test_source_ledger_and_content_digest_bind_exact_checked_in_bytes(bundle):
     assert len(rows) == len({row["path"] for row in rows}) == len(unified._input_paths())
     paths = {row["path"] for row in rows}
     assert {
-        "data/features.geojson", "data/sources.json",
+        "fixtures/architecture_reference_pilot/v1/features.geojson", "fixtures/architecture_reference_pilot/v1/sources.json",
         "fixtures/world_slices/leonardo_major_life/v1/package.json",
         "fixtures/globe_runtime/v1/leonardo_major_life_runtime_anchors.json",
         "fixtures/world_slices/leonardo_romagna_1502/v1/claims_manifest.json",
