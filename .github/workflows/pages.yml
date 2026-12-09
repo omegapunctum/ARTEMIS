@@ -3,6 +3,10 @@ name: Deploy GitHub Pages
 on:
   push:
     branches: [ main ]
+  workflow_run:
+    workflows: ["Export Airtable Data"]
+    branches: [main]
+    types: [completed]
   workflow_dispatch:
 
 permissions:
@@ -10,12 +14,12 @@ permissions:
   pages: write
   id-token: write
 
-concurrency:
-  group: "pages"
-  cancel-in-progress: true
-
 jobs:
   deploy:
+    if: github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success'
+    concurrency:
+      group: "pages"
+      cancel-in-progress: true
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}

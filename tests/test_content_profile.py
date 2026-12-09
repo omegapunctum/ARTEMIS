@@ -62,9 +62,11 @@ def test_checked_in_content_profile_matches_public_artifacts() -> None:
     profile = validate_checked_in_profile(REPO_ROOT)
 
     assert profile["profile_id"] == "architecture-atlas-comparison-pilot-v1"
-    assert profile["actual"]["features"] == 31
+    features = json.loads((REPO_ROOT / "data/features.geojson").read_bytes())["features"]
+    assert profile["actual"]["features"] == len(features)
     assert profile["actual"]["comparison_cohorts"] == 6
-    assert profile["actual"]["primary_media_coverage"]["ratio"] == 0.9032
+    covered = sum(any(ref.get("display_role") == "primary" for ref in feature["properties"]["media_refs"]) for feature in features)
+    assert profile["actual"]["primary_media_coverage"]["ratio"] == round(covered / len(features), 4)
     assert profile["actual"]["reviewed_relations"] == 12
     assert profile["actual"]["relation_connected_features"] == 17
     assert profile["actual"]["relation_evidence_coverage"]["ratio"] == 1.0
