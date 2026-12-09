@@ -1,11 +1,11 @@
 {
   "schema_version": 2,
   "status": "ready_with_warnings",
-  "total_records": 31,
-  "valid_records": 31,
+  "total_records": 33,
+  "valid_records": 33,
   "skipped_records": 0,
   "blocking_errors_count": 0,
-  "warnings_count": 14,
+  "warnings_count": 13,
   "blocking_errors": [],
   "errors_count": 0,
   "warnings": [
@@ -105,24 +105,12 @@
     {
       "id": "<dataset>",
       "record_id": "<dataset>",
-      "field": "coordinates_confidence",
-      "warning": "uniform_coordinates_confidence",
-      "reason": "uniform_coordinates_confidence",
-      "severity": "warning",
-      "value": {
-        "confidence": "exact",
-        "feature_count": 31
-      }
-    },
-    {
-      "id": "<dataset>",
-      "record_id": "<dataset>",
       "field": "tags",
       "warning": "missing_classification_depth",
       "reason": "missing_classification_depth",
       "severity": "warning",
       "value": {
-        "feature_count": 19
+        "feature_count": 21
       }
     },
     {

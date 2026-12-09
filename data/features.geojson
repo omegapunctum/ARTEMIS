@@ -1025,6 +1025,84 @@
     },
     {
       "type": "Feature",
+      "id": "0e38f9d1-5c22-48ae-89dc-0937f48b1204",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.302111111111111,
+          49.89458333333333
+        ]
+      },
+      "properties": {
+        "id": "0e38f9d1-5c22-48ae-89dc-0937f48b1204",
+        "canonical_publish_id": "0e38f9d1-5c22-48ae-89dc-0937f48b1204",
+        "source_record_id": "rec4hR92QrsId6aUH",
+        "legacy_ids": [
+          "rec4hR92QrsId6aUH"
+        ],
+        "airtable_record_id": "rec4hR92QrsId6aUH",
+        "external_id": "Q106934",
+        "source_draft_id": null,
+        "origin_key": "Q106934",
+        "layer_id": "gothic_europe",
+        "layer_type": "architecture",
+        "name_ru": "Амьенский собор",
+        "name_en": "Amiens Cathedral",
+        "date_start": "1220",
+        "date_construction_end": null,
+        "date_end": "1269",
+        "longitude": 2.302111111111111,
+        "latitude": 49.89458333333333,
+        "influence_radius_km": null,
+        "title_short": null,
+        "description": "Готический собор в Амьене. Основной корпус возведён в 1220–1269 годах, кровельный каркас установлен в 1284–1305 годах.",
+        "image_url": "https://upload.wikimedia.org/wikipedia/commons/7/7f/Cath%C3%A9drale_Notre-Dame_-_fa%C3%A7ade_%28Amiens%29_%281%29.jpg",
+        "source_url": "https://www.wikidata.org/wiki/Q106934",
+        "source_ids": [
+          "src_amiens_cmn_history",
+          "src_q106934"
+        ],
+        "source_refs": [
+          {
+            "source_id": "src_amiens_cmn_history",
+            "roles": [
+              "date_evidence",
+              "description_evidence"
+            ],
+            "is_primary": false
+          },
+          {
+            "source_id": "src_q106934",
+            "roles": [
+              "coordinate_evidence",
+              "general_reference"
+            ],
+            "is_primary": true
+          }
+        ],
+        "media_ids": [
+          "media_amiens_facade_gzen92"
+        ],
+        "media_refs": [
+          {
+            "media_id": "media_amiens_facade_gzen92",
+            "display_role": "primary",
+            "sort_order": 1
+          }
+        ],
+        "relation_ids": [],
+        "source_license": "CC0",
+        "coordinates_confidence": "approximate",
+        "coordinates_source": null,
+        "sequence_order": null,
+        "tags": [],
+        "validated": true,
+        "date_valid": true,
+        "has_geometry": true
+      }
+    },
+    {
+      "type": "Feature",
       "id": "47080747-1fb1-4dff-aaa7-5d777ef079b2",
       "geometry": {
         "type": "Point",
@@ -1097,6 +1175,84 @@
           "germany",
           "cologne"
         ],
+        "validated": true,
+        "date_valid": true,
+        "has_geometry": true
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "4be29573-1d63-43ab-90da-0438d4b923dc",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0.1163888888888889,
+          52.20472222222222
+        ]
+      },
+      "properties": {
+        "id": "4be29573-1d63-43ab-90da-0438d4b923dc",
+        "canonical_publish_id": "4be29573-1d63-43ab-90da-0438d4b923dc",
+        "source_record_id": "recYMtzXAIMJfbaKT",
+        "legacy_ids": [
+          "recYMtzXAIMJfbaKT"
+        ],
+        "airtable_record_id": "recYMtzXAIMJfbaKT",
+        "external_id": "Q1263246",
+        "source_draft_id": null,
+        "origin_key": "Q1263246",
+        "layer_id": "gothic_europe",
+        "layer_type": "architecture",
+        "name_ru": "Капелла Королевского колледжа в Кембридже",
+        "name_en": "King's College Chapel, Cambridge",
+        "date_start": "1446",
+        "date_construction_end": null,
+        "date_end": "1515",
+        "longitude": 0.1163888888888889,
+        "latitude": 52.20472222222222,
+        "influence_radius_km": null,
+        "title_short": null,
+        "description": "Первый камень капеллы заложен в 1446 году. К 1515 году был завершён основной корпус.",
+        "image_url": "https://upload.wikimedia.org/wikipedia/commons/0/04/KingsCollegeCambridgeChapelFront.jpg",
+        "source_url": "https://www.wikidata.org/wiki/Q1263246",
+        "source_ids": [
+          "src_kings_chapel_history",
+          "src_q1263246"
+        ],
+        "source_refs": [
+          {
+            "source_id": "src_kings_chapel_history",
+            "roles": [
+              "date_evidence",
+              "description_evidence"
+            ],
+            "is_primary": false
+          },
+          {
+            "source_id": "src_q1263246",
+            "roles": [
+              "coordinate_evidence",
+              "general_reference"
+            ],
+            "is_primary": true
+          }
+        ],
+        "media_ids": [
+          "media_kings_chapel_billa890"
+        ],
+        "media_refs": [
+          {
+            "media_id": "media_kings_chapel_billa890",
+            "display_role": "primary",
+            "sort_order": 1
+          }
+        ],
+        "relation_ids": [],
+        "source_license": "CC0",
+        "coordinates_confidence": "approximate",
+        "coordinates_source": null,
+        "sequence_order": null,
+        "tags": [],
         "validated": true,
         "date_valid": true,
         "has_geometry": true

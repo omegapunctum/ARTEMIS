@@ -1,41 +1,40 @@
 {
-  "timestamp": "2026-12-08T05:57:09Z",
+  "timestamp": "2026-12-09T05:17:15Z",
   "source": "airtable",
-  "records_total_source": 31,
-  "records_exported": 31,
-  "records_geojson": 31,
+  "records_total_source": 33,
+  "records_exported": 33,
+  "records_geojson": 33,
   "records_rejected": 0,
   "layers_total_source": 26,
   "layers_published": 19,
   "enabled_empty_layers_excluded": 7,
-  "sources_total_source": 36,
-  "sources_reviewed": 35,
-  "media_total_source": 28,
-  "media_reviewed": 28,
-  "feature_source_links_total": 32,
-  "feature_media_links_total": 28,
+  "sources_total_source": 40,
+  "sources_reviewed": 39,
+  "media_total_source": 30,
+  "media_reviewed": 30,
+  "feature_source_links_total": 36,
+  "feature_media_links_total": 30,
   "relations_total_source": 12,
   "relations_reviewed": 12,
   "relation_source_links_total": 21,
   "errors": 0,
-  "warnings": 14,
+  "warnings": 13,
   "error_stats": {},
   "warning_stats": {
     "enabled_empty_layer_excluded": 7,
     "missing_primary_media": 3,
     "broad_temporal_range": 1,
-    "uniform_coordinates_confidence": 1,
     "missing_classification_depth": 1,
     "weak_source_depth": 1
   },
   "warning_categories": {
     "expected_fallback": 0,
-    "data_quality": 14
+    "data_quality": 13
   },
   "semantic_gate": {
     "status": "ready_with_warnings",
     "blocking_errors": 0,
-    "warnings": 14
+    "warnings": 13
   },
-  "duration_seconds": 6.82
+  "duration_seconds": 1.135
 }

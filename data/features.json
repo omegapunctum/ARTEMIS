@@ -76,6 +76,42 @@
     }
   },
   {
+    "id": "rec4hR92QrsId6aUH",
+    "createdTime": "2026-12-08T09:44:30.000Z",
+    "fields": {
+      "validated": true,
+      "source_license": "CC0",
+      "description": "Готический собор в Амьене. Основной корпус возведён в 1220–1269 годах, кровельный каркас установлен в 1284–1305 годах.",
+      "id_status": "ok",
+      "source_url": "https://www.wikidata.org/wiki/Q106934",
+      "external_id": "Q106934",
+      "longitude": 2.302111111111111,
+      "name_ru": "Амьенский собор",
+      "name_en": "Amiens Cathedral",
+      "FeatureSources": [
+        "recjn4b56MGuf5463",
+        "recdzpBdUiev6yZQf"
+      ],
+      "is_active": true,
+      "date_end": "1269",
+      "coordinates_confidence": "approximate",
+      "id": "0e38f9d1-5c22-48ae-89dc-0937f48b1204",
+      "FeatureMedia": [
+        "recPPlxZchAzl1mrQ"
+      ],
+      "layer_id": [
+        "recyseSDjnvVbf4kd"
+      ],
+      "latitude": 49.89458333333333,
+      "CONTINUUM — Архитектура": [
+        "recOZMNvvAaXayvrD",
+        "recCoq6AbS2AdoW3C"
+      ],
+      "date_start": "1220",
+      "layer_type": "architecture"
+    }
+  },
+  {
     "id": "rec7xto7TNSberKPg",
     "createdTime": "2026-03-30T09:16:13.000Z",
     "fields": {
@@ -834,6 +870,41 @@
         "rec79gB9KnwL2A5cD"
       ],
       "date_start": "1968",
+      "layer_type": "architecture"
+    }
+  },
+  {
+    "id": "recYMtzXAIMJfbaKT",
+    "createdTime": "2026-12-08T09:44:30.000Z",
+    "fields": {
+      "validated": true,
+      "source_license": "CC0",
+      "description": "Первый камень капеллы заложен в 1446 году. К 1515 году был завершён основной корпус.",
+      "id_status": "ok",
+      "source_url": "https://www.wikidata.org/wiki/Q1263246",
+      "external_id": "Q1263246",
+      "longitude": 0.1163888888888889,
+      "name_ru": "Капелла Королевского колледжа в Кембридже",
+      "name_en": "King's College Chapel, Cambridge",
+      "FeatureSources": [
+        "recjIkq9uCL7FD5me",
+        "recpYixLCmUdcvdc3"
+      ],
+      "is_active": true,
+      "date_end": "1515",
+      "coordinates_confidence": "approximate",
+      "id": "4be29573-1d63-43ab-90da-0438d4b923dc",
+      "FeatureMedia": [
+        "recpcNk04G7mkX3u7"
+      ],
+      "layer_id": [
+        "recyseSDjnvVbf4kd"
+      ],
+      "latitude": 52.20472222222222,
+      "CONTINUUM — Архитектура": [
+        "recM233T9Bk8Y15xz"
+      ],
+      "date_start": "1446",
       "layer_type": "architecture"
     }
   },

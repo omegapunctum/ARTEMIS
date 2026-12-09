@@ -12,6 +12,18 @@
     "review_status": "reviewed"
   },
   {
+    "id": "media_amiens_facade_gzen92",
+    "source_record_id": "recmZs5iHuuTATvRc",
+    "asset_url": "https://upload.wikimedia.org/wikipedia/commons/7/7f/Cath%C3%A9drale_Notre-Dame_-_fa%C3%A7ade_%28Amiens%29_%281%29.jpg",
+    "source_page_url": "https://commons.wikimedia.org/wiki/File:Cath%C3%A9drale_Notre-Dame_-_fa%C3%A7ade_(Amiens)_(1).jpg",
+    "creator": "Gzen92",
+    "license": "CC BY-SA",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "attribution_text": "Cathédrale Notre-Dame — façade (Amiens) (1) — Gzen92, CC BY-SA 4.0, Wikimedia Commons",
+    "media_type": "image",
+    "review_status": "reviewed"
+  },
+  {
     "id": "media_bassae_des_granges_1869",
     "source_record_id": "recjlIS44g8ZzmBji",
     "asset_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Temple_of_Apollo_at_Bassai_from_the_S_by_Paul_des_Granges_%281869%29_-_crop.jpg/1280px-Temple_of_Apollo_at_Bassai_from_the_S_by_Paul_des_Granges_%281869%29_-_crop.jpg",
@@ -164,6 +176,18 @@
     "license": "CC BY-SA",
     "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
     "attribution_text": "Jewish Museum Berlin and Libeskind Building — Marek Śliwecki, CC BY-SA 4.0, via Wikimedia Commons",
+    "media_type": "image",
+    "review_status": "reviewed"
+  },
+  {
+    "id": "media_kings_chapel_billa890",
+    "source_record_id": "rec2NTeu3s5PoIzVI",
+    "asset_url": "https://upload.wikimedia.org/wikipedia/commons/0/04/KingsCollegeCambridgeChapelFront.jpg",
+    "source_page_url": "https://commons.wikimedia.org/wiki/File:KingsCollegeCambridgeChapelFront.jpg",
+    "creator": "Billa890",
+    "license": "CC BY",
+    "license_url": "https://creativecommons.org/licenses/by/3.0/",
+    "attribution_text": "King's College Chapel, Cambridge — Billa890, CC BY 3.0, Wikimedia Commons",
     "media_type": "image",
     "review_status": "reviewed"
   },

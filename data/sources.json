@@ -24,6 +24,18 @@
     "content_license": null
   },
   {
+    "id": "src_amiens_cmn_history",
+    "source_record_id": "recUio8203l0GEYND",
+    "url": "https://www.cathedrale-amiens.fr/decouvrir/histoire-du-monument",
+    "bibliographic_locator": "La plus vaste église gothique de France !, §2",
+    "title": "Histoire du monument",
+    "author_or_organization": "Centre des monuments nationaux",
+    "source_type": "institutional",
+    "accessed_at": null,
+    "review_status": "reviewed",
+    "content_license": null
+  },
+  {
     "id": "src_bassae_unesco",
     "source_record_id": "recFEwKRZZTXJhuLv",
     "url": "https://whc.unesco.org/en/list/392/",
@@ -204,6 +216,18 @@
     "content_license": null
   },
   {
+    "id": "src_kings_chapel_history",
+    "source_record_id": "recr19iVEFDSM3fY9",
+    "url": "https://www.kings.cam.ac.uk/history-chapel",
+    "bibliographic_locator": "Foundation stone and completion by 1515",
+    "title": "History of the Chapel",
+    "author_or_organization": "King's College, Cambridge",
+    "source_type": "institutional",
+    "accessed_at": null,
+    "review_status": "reviewed",
+    "content_license": null
+  },
+  {
     "id": "src_maison_carree_unesco",
     "source_record_id": "recyAANDRjV0dezpK",
     "url": "https://whc.unesco.org/en/list/1569/",
@@ -296,6 +320,30 @@
     "author_or_organization": "Historic England",
     "source_type": "institutional",
     "accessed_at": "2026-07-22",
+    "review_status": "reviewed",
+    "content_license": null
+  },
+  {
+    "id": "src_q106934",
+    "source_record_id": "rec6A4vVX1DawQClO",
+    "url": "https://www.wikidata.org/wiki/Q106934",
+    "bibliographic_locator": "Q106934 · P625",
+    "title": "Amiens Cathedral — Wikidata",
+    "author_or_organization": "Wikidata contributors",
+    "source_type": "reference",
+    "accessed_at": null,
+    "review_status": "reviewed",
+    "content_license": null
+  },
+  {
+    "id": "src_q1263246",
+    "source_record_id": "rec9DR2QVS38aAKAr",
+    "url": "https://www.wikidata.org/wiki/Q1263246",
+    "bibliographic_locator": "Q1263246 · P625",
+    "title": "King's College Chapel, Cambridge — Wikidata",
+    "author_or_organization": "Wikidata contributors",
+    "source_type": "reference",
+    "accessed_at": null,
     "review_status": "reviewed",
     "content_license": null
   },
