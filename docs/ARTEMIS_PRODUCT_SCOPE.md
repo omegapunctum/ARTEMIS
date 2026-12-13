@@ -211,6 +211,26 @@ Conceptually:
 
 A future Explorer State revision may add renderer-neutral temporal-view/viewport intent, analogous to spatial view intent, while preserving the existing shared `temporal_selection`. **This accepted direction does not change Explorer State v1/schema, World Model, the #412 runtime, or the current Gate E protocol, and it does not authorize an implementation branch.**
 
+### 4.2 Owner-accepted future spatial-navigation direction — settlement-first contextual grouping (2026-12-13)
+
+**Decision:** use the settlement (city, town or other populated place) as the primary spatial navigation and grouping node for settlement-associated knowledge at the appropriate scale. The owner accepted this direction and requested its durable recording on 2026-12-13. This generalizes the existing Place-anchor / distinct Presence-episode interaction; it is a future product direction, not a claim of implementation or a new active branch.
+
+**Question and alternatives:** how can the Explorer remain legible as many events, people, buildings and other records accumulate at the same place? Prefer semantic, time-aware settlement grouping over one marker per record at all scales or a purely geometric cluster that hides the meaning of its contents. Keep direct access to an individual object and free exploration; settlement-first is a default for appropriate map contexts, not a universal entry requirement.
+
+**Interaction direction:**
+
+- Far scale: regions and historically scoped political territories where supported by evidence; middle scale: settlements with indicators of available context; local scale: individually identifiable places/objects where supported by spatial evidence.
+- Hover or keyboard focus: concise settlement name, selected period and a summary of available records. On touch, provide an equivalent compact entry without requiring hover.
+- Select a settlement to disclose relevant events, people/presences, buildings, institutions, states and processes for the shared selected time. A user can then select a particular record, including via its own chronology and sources. Preserve direct object search and deep-link access without forcing the user through the hierarchy.
+- Zoom changes information granularity (semantic zoom), not historical precision. A settlement may itself be investigated as a changing historical entity, with a local chronology over the same canonical temporal state (section 4.1).
+- Context indicators/counts describe available records in the selected scope, not the total number of historical events. Differentiate current-time matches, accumulated history and atemporal references; missing coverage is not historical absence. Selection must not silently change the canonical time.
+
+**Semantic boundary:** a settlement is a navigation/indexing node, not an obligatory parent in storage or an automatic historical Relation. Knowledge objects retain stable identities and independent claims, sources and uncertainties. Spatial association must respect source-supported place, time, granularity and uncertainty; multi-place events, regions, routes, non-settlement locations, unknown places and changing historical boundaries remain representable without forced assignment. Modern reference anchors do not establish exact historical locations or boundaries. Computed context/co-presence must not become encounter, influence, causation or any other documented Relation. Preserve the existing World Model, Entity Model and epistemic contracts.
+
+**First proposed test (not implementation authorization):** use existing Amboise / Clos Lucé records (residence and the 1518 local event) before expanding to Florence or other cities. Validate that one settlement entry makes the available context discoverable, that time selection and direct record access remain coherent, that source/date/attendance limitations are visible, and that no false spatial or historical relation is introduced. Test desktop, touch and keyboard entry; compare against the existing direct selection path. A single successful interaction is not proof of formal or comparative user value. Stop after the bounded pilot and review before any wider rollout.
+
+**Scope and authority:** DECISION record in the existing Product Scope; owner-approved conceptual direction. No change to current runtime, source data, schemas, storage/write paths, frozen contracts, gates, project state or publication. The pilot requires separately scoped implementation authority and applicable independent review/checks under the Development Operating System. Exact zoom thresholds, grouping UI and visual design remain implementation questions, not fixed requirements.
+
 ## 5. Knowledge and epistemic scope
 
 The canonical World Model remains broader than the current visible loop:
