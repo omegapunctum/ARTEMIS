@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-16T20:38:03Z",
+  "timestamp": "2026-12-17T03:57:36Z",
   "source": "airtable",
   "records_total_source": 33,
   "records_exported": 33,
@@ -36,5 +36,5 @@
     "blocking_errors": 0,
     "warnings": 13
   },
-  "duration_seconds": 12.204
+  "duration_seconds": 4.957
 }
