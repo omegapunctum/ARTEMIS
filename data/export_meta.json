@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-17T12:08:42Z",
+  "timestamp": "2026-12-17T21:41:41Z",
   "source": "airtable",
   "records_total_source": 33,
   "records_exported": 33,
@@ -8,33 +8,32 @@
   "layers_total_source": 26,
   "layers_published": 19,
   "enabled_empty_layers_excluded": 7,
-  "sources_total_source": 40,
-  "sources_reviewed": 39,
+  "sources_total_source": 76,
+  "sources_reviewed": 75,
   "media_total_source": 30,
   "media_reviewed": 30,
-  "feature_source_links_total": 36,
+  "feature_source_links_total": 72,
   "feature_media_links_total": 30,
   "relations_total_source": 12,
   "relations_reviewed": 12,
   "relation_source_links_total": 21,
   "errors": 0,
-  "warnings": 13,
+  "warnings": 12,
   "error_stats": {},
   "warning_stats": {
     "enabled_empty_layer_excluded": 7,
     "missing_primary_media": 3,
     "broad_temporal_range": 1,
-    "missing_classification_depth": 1,
-    "weak_source_depth": 1
+    "missing_classification_depth": 1
   },
   "warning_categories": {
     "expected_fallback": 0,
-    "data_quality": 13
+    "data_quality": 12
   },
   "semantic_gate": {
     "status": "ready_with_warnings",
     "blocking_errors": 0,
-    "warnings": 13
+    "warnings": 12
   },
-  "duration_seconds": 4.049
+  "duration_seconds": 12.479
 }

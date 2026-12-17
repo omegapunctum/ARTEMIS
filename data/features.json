@@ -14,7 +14,8 @@
       "name_ru": "Бурдж-Халифа",
       "name_en": "Burj Khalifa",
       "FeatureSources": [
-        "recbGiph66c595K97"
+        "recbGiph66c595K97",
+        "recuCB6p4EsYQCHl6"
       ],
       "is_active": true,
       "date_end": "2010",
@@ -53,7 +54,8 @@
       "name_ru": "Вилла Савой",
       "name_en": "Villa Savoye",
       "FeatureSources": [
-        "recGK2sQpnSoD4gCv"
+        "recGK2sQpnSoD4gCv",
+        "reciH6JZrGEGV7LUj"
       ],
       "is_active": true,
       "date_end": "1931",
@@ -82,6 +84,12 @@
       "validated": true,
       "source_license": "CC0",
       "description": "Готический собор в Амьене. Основной корпус возведён в 1220–1269 годах, кровельный каркас установлен в 1284–1305 годах.",
+      "tags": [
+        "architecture",
+        "gothic",
+        "cathedral",
+        "france"
+      ],
       "id_status": "ok",
       "source_url": "https://www.wikidata.org/wiki/Q106934",
       "external_id": "Q106934",
@@ -90,7 +98,8 @@
       "name_en": "Amiens Cathedral",
       "FeatureSources": [
         "recjn4b56MGuf5463",
-        "recdzpBdUiev6yZQf"
+        "recdzpBdUiev6yZQf",
+        "recQTDbziK58XPZxF"
       ],
       "is_active": true,
       "date_end": "1269",
@@ -105,7 +114,8 @@
       "latitude": 49.89458333333333,
       "CONTINUUM — Архитектура": [
         "recOZMNvvAaXayvrD",
-        "recCoq6AbS2AdoW3C"
+        "recCoq6AbS2AdoW3C",
+        "recvBqd1aKCvC0MPy"
       ],
       "date_start": "1220",
       "layer_type": "architecture"
@@ -130,7 +140,8 @@
       "name_ru": "Собор Святого Петра",
       "name_en": "St. Peter's Basilica",
       "FeatureSources": [
-        "rec5Dp9SjSSq2gSAJ"
+        "rec5Dp9SjSSq2gSAJ",
+        "recCSC81dEaqaApY5"
       ],
       "is_active": true,
       "date_end": "1626",
@@ -166,6 +177,12 @@
       "validated": true,
       "source_license": "CC BY-SA",
       "description": "Храм с ансамблем витражей (2500 кв. м) и системным использованием аркбутанов.",
+      "tags": [
+        "architecture",
+        "gothic",
+        "cathedral",
+        "france"
+      ],
       "image_url": "https://commons.wikimedia.org/wiki/File:Chartres_Cathedral_View_2023.jpg",
       "id_status": "ok",
       "source_url": "https://whc.unesco.org/en/list/81/",
@@ -173,7 +190,8 @@
       "name_ru": "Шартрский собор",
       "name_en": "Chartres Cathedral",
       "FeatureSources": [
-        "rec5CdKj6CI0X18Ys"
+        "rec5CdKj6CI0X18Ys",
+        "recDPsJ0vTwfhhcu0"
       ],
       "is_active": true,
       "date_end": "1252",
@@ -196,7 +214,8 @@
         "recg8JJeyGgX4x4Ly",
         "rechS0k3eG0VWRKV0",
         "recOWKV5HUimmjetA",
-        "recX6HfgpFsuVOxAT"
+        "recX6HfgpFsuVOxAT",
+        "recnIb7G1X7qN84bI"
       ],
       "date_start": "1194",
       "layer_type": "architecture"
@@ -217,7 +236,8 @@
       "name_ru": "Центр Жоржа Помпиду",
       "name_en": "Centre Pompidou",
       "FeatureSources": [
-        "recKqb7AlhEX0DWkq"
+        "recKqb7AlhEX0DWkq",
+        "recfO2uLB1OAbVvYh"
       ],
       "is_active": true,
       "date_end": "1977",
@@ -259,7 +279,8 @@
       "name_ru": "Пантеон (Париж)",
       "name_en": "Panthéon (Paris)",
       "FeatureSources": [
-        "recY7q1r3KkQrx12w"
+        "recY7q1r3KkQrx12w",
+        "recNgFrmYMZkDcvf6"
       ],
       "is_active": true,
       "date_end": "1790",
@@ -308,7 +329,8 @@
       "name_ru": "Здание Баухауса в Дессау",
       "name_en": "Bauhaus Building, Dessau",
       "FeatureSources": [
-        "rec49NiCYiAl2C8dk"
+        "rec49NiCYiAl2C8dk",
+        "recLD8m7qWnL49oad"
       ],
       "is_active": true,
       "date_end": "1926",
@@ -351,7 +373,8 @@
       "name_ru": "Пантеон (Рим)",
       "name_en": "Pantheon (Rome)",
       "FeatureSources": [
-        "recfrEdnGWXSEczhv"
+        "recfrEdnGWXSEczhv",
+        "recftmhaboTpGssic"
       ],
       "is_active": true,
       "date_end": "0128",
@@ -390,7 +413,8 @@
       "name_ru": "Собор в Сантьяго-де-Компостела",
       "name_en": "Santiago de Compostela Cathedral",
       "FeatureSources": [
-        "rec9PDgO39wCCRKIj"
+        "rec9PDgO39wCCRKIj",
+        "recptScA5P7YiDf2M"
       ],
       "is_active": true,
       "date_end": "1211",
@@ -439,7 +463,8 @@
       "name_ru": "Купол Брунеллески (собор Санта-Мария-дель-Фьоре)",
       "name_en": "Brunelleschi’s Dome (Florence Cathedral)",
       "FeatureSources": [
-        "rece7MEZHcLeDuZab"
+        "rece7MEZHcLeDuZab",
+        "rectzNBgzGy4OjVth"
       ],
       "is_active": true,
       "date_end": "1436",
@@ -478,7 +503,8 @@
       "name_ru": "Крайслер-билдинг",
       "name_en": "Chrysler Building",
       "FeatureSources": [
-        "rechAJTlfx9dA5DDW"
+        "rechAJTlfx9dA5DDW",
+        "rectJBFn60ldtGhrB"
       ],
       "is_active": true,
       "date_end": "1930",
@@ -517,7 +543,8 @@
       "name_ru": "Версальский дворец",
       "name_en": "Palace of Versailles",
       "FeatureSources": [
-        "recdQiabAqPJvFanF"
+        "recdQiabAqPJvFanF",
+        "recbBtIGA7hkpFeZm"
       ],
       "is_active": true,
       "date_end": "1715",
@@ -567,7 +594,8 @@
       "name_ru": "Эрехтейон",
       "name_en": "Erechtheion",
       "FeatureSources": [
-        "recaelZohuGuvsiOv"
+        "recaelZohuGuvsiOv",
+        "recMLVcXRK5e3OiPW"
       ],
       "is_active": true,
       "date_end": "-0406",
@@ -606,7 +634,8 @@
       "name_ru": "Альгамбра",
       "name_en": "Alhambra",
       "FeatureSources": [
-        "rec1pwSRtknSrDQVo"
+        "rec1pwSRtknSrDQVo",
+        "recUF7aW2DaT6v9My"
       ],
       "is_active": true,
       "date_end": "1358",
@@ -656,7 +685,8 @@
       "name_ru": "Вилла Альмерико-Капра «Ла Ротонда»",
       "name_en": "Villa Almerico Capra “La Rotonda”",
       "FeatureSources": [
-        "rec7td7km6z8qoD61"
+        "rec7td7km6z8qoD61",
+        "recoszSLYWRXOH9oZ"
       ],
       "is_active": true,
       "date_end": "1605",
@@ -695,7 +725,8 @@
       "name_ru": "Еврейский музей в Берлине",
       "name_en": "Jewish Museum Berlin",
       "FeatureSources": [
-        "rec522R9DigFXG4Y1"
+        "rec522R9DigFXG4Y1",
+        "receWJcODB5c1x33B"
       ],
       "is_active": true,
       "date_end": "1999",
@@ -744,7 +775,8 @@
       "name_ru": "Сиднейский оперный театр",
       "name_en": "Sydney Opera House",
       "FeatureSources": [
-        "rec0Lfe4LOgOijPfY"
+        "rec0Lfe4LOgOijPfY",
+        "recI7mRkoxKho1a1N"
       ],
       "is_active": true,
       "date_end": "1973",
@@ -798,7 +830,9 @@
       "name_ru": "Кёльнский собор",
       "name_en": "Cologne Cathedral",
       "FeatureSources": [
-        "rec0E2HTTwO9HIiVz"
+        "rec0E2HTTwO9HIiVz",
+        "recKWux6LfWzVUZhn",
+        "rec6XtTzESdA5p4tF"
       ],
       "is_active": true,
       "date_end": "1473",
@@ -850,7 +884,8 @@
       "name_ru": "Центральный автовокзал и паркинг Престона",
       "name_en": "Preston Central Bus Station and Car Park",
       "FeatureSources": [
-        "rec67ycAeWeMfcu9O"
+        "rec67ycAeWeMfcu9O",
+        "rec2foShQUPNgjLhI"
       ],
       "is_active": true,
       "date_end": "1969",
@@ -881,6 +916,11 @@
       "validated": true,
       "source_license": "CC0",
       "description": "Первый камень капеллы заложен в 1446 году. К 1515 году был завершён основной корпус.",
+      "tags": [
+        "architecture",
+        "gothic",
+        "england"
+      ],
       "id_status": "ok",
       "source_url": "https://www.wikidata.org/wiki/Q1263246",
       "external_id": "Q1263246",
@@ -889,7 +929,8 @@
       "name_en": "King's College Chapel, Cambridge",
       "FeatureSources": [
         "recjIkq9uCL7FD5me",
-        "recpYixLCmUdcvdc3"
+        "recpYixLCmUdcvdc3",
+        "recknp53XfKB6SGkZ"
       ],
       "is_active": true,
       "date_end": "1515",
@@ -903,7 +944,9 @@
       ],
       "latitude": 52.20472222222222,
       "CONTINUUM — Архитектура": [
-        "recM233T9Bk8Y15xz"
+        "recM233T9Bk8Y15xz",
+        "recPznOtukYlVU7ID",
+        "rec5pijmKZGunsCUd"
       ],
       "date_start": "1446",
       "layer_type": "architecture"
@@ -927,7 +970,8 @@
       "name_ru": "Парфенон",
       "name_en": "Parthenon",
       "FeatureSources": [
-        "recXS6v2Oz6uXIn2z"
+        "recXS6v2Oz6uXIn2z",
+        "recjGaKRn5ibRSeat"
       ],
       "is_active": true,
       "date_end": "-0432",
@@ -967,7 +1011,8 @@
       "name_ru": "Стоунхендж",
       "name_en": "Stonehenge",
       "FeatureSources": [
-        "recomMBZhHCXhBrm9"
+        "recomMBZhHCXhBrm9",
+        "recOc4UD7Y4N62zG0"
       ],
       "is_active": true,
       "date_end": "-1600",
@@ -1007,7 +1052,8 @@
       "name_ru": "Великая пирамида Гизы (Пирамида Хеопса)",
       "name_en": "Great Pyramid of Giza",
       "FeatureSources": [
-        "rec3WBvH1eAO8zPlM"
+        "rec3WBvH1eAO8zPlM",
+        "recJNPl1Hk4l58YaP"
       ],
       "is_active": true,
       "date_end": "-2566",
@@ -1056,7 +1102,8 @@
       "name_ru": "Колизей",
       "name_en": "Colosseum",
       "FeatureSources": [
-        "recKRtEHhFYcjP2nw"
+        "recKRtEHhFYcjP2nw",
+        "rec6pe1HOGtZERerk"
       ],
       "is_active": true,
       "date_end": "0080",
@@ -1107,7 +1154,9 @@
       "name_ru": "Мезон Карре в Ниме",
       "name_en": "Maison Carrée of Nîmes",
       "FeatureSources": [
-        "recEgIYK5x980UnCA"
+        "recEgIYK5x980UnCA",
+        "recCJLa2LAkVeST73",
+        "recl8lZD9fSpNyAgb"
       ],
       "is_active": true,
       "date_end": "0100",
@@ -1146,7 +1195,8 @@
       "name_ru": "Каса-Батльо",
       "name_en": "Casa Batlló",
       "FeatureSources": [
-        "reclZw6e33lvAZjg0"
+        "reclZw6e33lvAZjg0",
+        "recmh9PtptWqawjFW"
       ],
       "is_active": true,
       "date_end": "1906",
@@ -1191,7 +1241,8 @@
       "name_ru": "Королевский национальный театр",
       "name_en": "Royal National Theatre",
       "FeatureSources": [
-        "recyj1enrWkJVQTcw"
+        "recyj1enrWkJVQTcw",
+        "recKrwunDzJoepNKP"
       ],
       "is_active": true,
       "date_end": "1976",
@@ -1241,7 +1292,8 @@
       "name_ru": "Парк-Хилл в Шеффилде",
       "name_en": "Park Hill, Sheffield",
       "FeatureSources": [
-        "rechEeR00lUnGgN14"
+        "rechEeR00lUnGgN14",
+        "recvkpq0e3z2w09H1"
       ],
       "is_active": true,
       "date_end": "1960",
@@ -1281,7 +1333,8 @@
       "name_en": "Great Ziggurat of Ur",
       "FeatureSources": [
         "recBwKRdG4maDeI7d",
-        "reckBGcyknAxVlXBI"
+        "reckBGcyknAxVlXBI",
+        "reczhgpKE1GoVbHZR"
       ],
       "is_active": true,
       "date_end": "-2000",
@@ -1330,7 +1383,9 @@
       "name_ru": "Кентерберийский собор",
       "name_en": "Canterbury Cathedral",
       "FeatureSources": [
-        "recswUItKhouwUgG5"
+        "recswUItKhouwUgG5",
+        "recoPJL66qDrHVkY5",
+        "recf4BZncUMtEGzPv"
       ],
       "is_active": true,
       "date_end": "1503",
@@ -1351,7 +1406,9 @@
         "recIFXmRya8O3pDu3",
         "rec5vqLHUQITIdaUe",
         "recJrQLh2ovbajINe",
-        "recQAEu2o8yYMjuDE"
+        "recQAEu2o8yYMjuDE",
+        "reczWrwCjhWpHGBZ9",
+        "recHdyVjlCUArotsj"
       ],
       "date_start": "1174",
       "layer_type": "architecture"
@@ -1380,7 +1437,8 @@
       "name_ru": "Храм Аполлона Эпикурия в Бассах",
       "name_en": "Temple of Apollo Epicurius at Bassae",
       "FeatureSources": [
-        "rechkVeKfR6gYZPaw"
+        "rechkVeKfR6gYZPaw",
+        "recNQLhoeseqNoBsl"
       ],
       "is_active": true,
       "date_end": "-0400",
@@ -1419,7 +1477,8 @@
       "name_ru": "Собор Святой Софии",
       "name_en": "Hagia Sophia",
       "FeatureSources": [
-        "recEZpON5XWXxVY1z"
+        "recEZpON5XWXxVY1z",
+        "recqS6vc6OO3nRKoC"
       ],
       "is_active": true,
       "date_end": "0537",

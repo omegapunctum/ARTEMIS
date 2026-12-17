@@ -12,6 +12,18 @@
     "content_license": null
   },
   {
+    "id": "src_alhambra_martin_2019",
+    "source_record_id": "rec0JBznaFfadWizh",
+    "url": "https://cuadernosdelaalhambra.alhambra-patronato.es/index.php/cdalhambra/article/download/2/10/#page=8",
+    "bibliographic_locator": "Cuadernos de la Alhambra 48 (2019), English version p. 182 • Muhammad I",
+    "title": "La Alcazaba y la Torre del Homenaje bajo una nueva mirada arquitectónica",
+    "author_or_organization": "Adelaida Martín Martín",
+    "source_type": "reference",
+    "accessed_at": "2026-12-17",
+    "review_status": "reviewed",
+    "content_license": null
+  },
+  {
     "id": "src_alhambra_wikipedia",
     "source_record_id": "recBSDZJwiaOQq64t",
     "url": "https://en.wikipedia.org/wiki/Alhambra",
@@ -32,6 +44,30 @@
     "author_or_organization": "Centre des monuments nationaux",
     "source_type": "institutional",
     "accessed_at": null,
+    "review_status": "reviewed",
+    "content_license": null
+  },
+  {
+    "id": "src_amiens_unesco_162",
+    "source_record_id": "recOpCG4YREZemsFN",
+    "url": "https://whc.unesco.org/en/list/162/",
+    "bibliographic_locator": "Property 162 • master builders",
+    "title": "Amiens Cathedral",
+    "author_or_organization": "UNESCO World Heritage Centre",
+    "source_type": "institutional",
+    "accessed_at": "2026-12-17",
+    "review_status": "reviewed",
+    "content_license": null
+  },
+  {
+    "id": "src_bassae_icomos_392",
+    "source_record_id": "recMug8DMceT92uY4",
+    "url": "https://whc.unesco.org/document/153358#page=1",
+    "bibliographic_locator": "World Heritage List, No 392 • A. Identification",
+    "title": "Temple of Apollo Epicurius, Bassae • Advisory Body Evaluation",
+    "author_or_organization": "ICOMOS",
+    "source_type": "institutional",
+    "accessed_at": "2026-12-17",
     "review_status": "reviewed",
     "content_license": null
   },
@@ -60,6 +96,18 @@
     "content_license": null
   },
   {
+    "id": "src_bauhaus_dessau_venues",
+    "source_record_id": "recw4PxYMInJmyWga",
+    "url": "https://bauhaus-dessau.de/en/venues/",
+    "bibliographic_locator": "Bauhaus Building • Walter Gropius, 1925/26",
+    "title": "Locations • Bauhaus Building",
+    "author_or_organization": "Stiftung Bauhaus Dessau",
+    "source_type": "institutional",
+    "accessed_at": "2026-12-17",
+    "review_status": "reviewed",
+    "content_license": null
+  },
+  {
     "id": "src_brunelleschi_dome_opera_duomo",
     "source_record_id": "recZGIZTChsmodwnn",
     "url": "https://duomo.firenze.it/en/discover/dome",
@@ -84,6 +132,30 @@
     "content_license": null
   },
   {
+    "id": "src_burj_som",
+    "source_record_id": "rec0mxjfdqwayq3B2",
+    "url": "https://www.som.com/projects/burj-khalifa/",
+    "bibliographic_locator": "Project facts • Completion Year",
+    "title": "Burj Khalifa",
+    "author_or_organization": "Skidmore, Owings & Merrill",
+    "source_type": "institutional",
+    "accessed_at": "2026-12-17",
+    "review_status": "reviewed",
+    "content_license": null
+  },
+  {
+    "id": "src_canterbury_bell_harry",
+    "source_record_id": "recTkiB7pauas2f8V",
+    "url": "https://www.canterbury-cathedral.org/visit/what-will-you-discover/archives-library-and-collections/a-history-of-canterbury-cathedral-in-20-documents/7-the-later-medieval-cathedral-the-building-of-bell-harry/",
+    "bibliographic_locator": "A History of Canterbury Cathedral in 20 Documents • 7, opening paragraph",
+    "title": "The later medieval cathedral • The building of Bell Harry",
+    "author_or_organization": "Canterbury Cathedral Archives",
+    "source_type": "institutional",
+    "accessed_at": "2026-12-17",
+    "review_status": "reviewed",
+    "content_license": null
+  },
+  {
     "id": "src_canterbury_cathedral_unesco",
     "source_record_id": "recUWEqAjrKkJqA2J",
     "url": "https://whc.unesco.org/en/list/496/",
@@ -92,6 +164,30 @@
     "author_or_organization": "UNESCO World Heritage Centre",
     "source_type": "institutional",
     "accessed_at": "2026-07-22",
+    "review_status": "reviewed",
+    "content_license": null
+  },
+  {
+    "id": "src_canterbury_kent_dke11095",
+    "source_record_id": "recoy32uv7ErO4ZEy",
+    "url": "https://heritage.kent.gov.uk/Designation/DKE11095",
+    "bibliographic_locator": "Description • east side, nave, central tower",
+    "title": "Christchurch Cathedral • DKE11095",
+    "author_or_organization": "Kent County Council",
+    "source_type": "institutional",
+    "accessed_at": "2026-12-17",
+    "review_status": "reviewed",
+    "content_license": null
+  },
+  {
+    "id": "src_casa_batllo_historia",
+    "source_record_id": "recy0l7fJhVjiAY5N",
+    "url": "https://www.casabatllo.es/en/antoni-gaudi/casa-batllo/history/",
+    "bibliographic_locator": "Josep Batlló and Antoni Gaudí • renovation",
+    "title": "The history • Casa Batlló",
+    "author_or_organization": "Casa Batlló",
+    "source_type": "institutional",
+    "accessed_at": "2026-12-17",
     "review_status": "reviewed",
     "content_license": null
   },
@@ -120,6 +216,18 @@
     "content_license": null
   },
   {
+    "id": "src_chartres_dates",
+    "source_record_id": "recvtHe6XlOnjNQLF",
+    "url": "https://www.cathedrale-chartres.org/cathedrale/monument/lhistoire/les-grandes-dates/",
+    "bibliographic_locator": "1194 • 1194 – v.1230 • 1245–1250 • 1260",
+    "title": "Les grandes dates…",
+    "author_or_organization": "Cathédrale Notre-Dame de Chartres",
+    "source_type": "institutional",
+    "accessed_at": "2026-12-17",
+    "review_status": "reviewed",
+    "content_license": null
+  },
+  {
     "id": "src_chartres_unesco",
     "source_record_id": "recN3jrFPLXO2RDVu",
     "url": "https://whc.unesco.org/en/list/81/",
@@ -144,6 +252,18 @@
     "content_license": null
   },
   {
+    "id": "src_chrysler_lpc_2587",
+    "source_record_id": "rec9RnZBupWXgNF70",
+    "url": "https://s-media.nyc.gov/agencies/lpc/lp/2587.pdf#page=7",
+    "bibliographic_locator": "LP-2587 • p. 7, Art Deco skyscrapers",
+    "title": "National Title Guaranty Company Building • Designation Report",
+    "author_or_organization": "New York City Landmarks Preservation Commission",
+    "source_type": "institutional",
+    "accessed_at": "2026-12-17",
+    "review_status": "reviewed",
+    "content_license": null
+  },
+  {
     "id": "src_cologne_cathedral_unesco",
     "source_record_id": "rech5AER2aFYQDvVi",
     "url": "https://whc.unesco.org/en/list/292/",
@@ -152,6 +272,30 @@
     "author_or_organization": "UNESCO World Heritage Centre",
     "source_type": "institutional",
     "accessed_at": "2026-07-22",
+    "review_status": "reviewed",
+    "content_license": null
+  },
+  {
+    "id": "src_cologne_dom_history",
+    "source_record_id": "recPU8slaykFvgUeA",
+    "url": "https://www.koelner-dom.de/erleben/geschichte",
+    "bibliographic_locator": "1248 • Nach 1520 • 1842 • 1880",
+    "title": "Geschichte des Kölner Doms",
+    "author_or_organization": "Kölner Dom",
+    "source_type": "institutional",
+    "accessed_at": "2026-12-17",
+    "review_status": "reviewed",
+    "content_license": null
+  },
+  {
+    "id": "src_cologne_dombauhuette_dates",
+    "source_record_id": "rec81rrxUI0EeWV2a",
+    "url": "https://www.koelner-dom.de/downloads/daten-zur-dombauhuette.pdf",
+    "bibliographic_locator": "S. 1 • 1248, 1322, um 1520, 1842, 1880",
+    "title": "Daten zur Geschichte der Kölner Dombauhütte",
+    "author_or_organization": "Kölner Dombauhütte",
+    "source_type": "institutional",
+    "accessed_at": "2026-12-17",
     "review_status": "reviewed",
     "content_license": null
   },
@@ -168,6 +312,30 @@
     "content_license": null
   },
   {
+    "id": "src_colosseum_parco_carta",
+    "source_record_id": "recvNoGICceYZCQ9P",
+    "url": "https://colosseo.it/sito/wp-content/uploads/2020/07/Carta-della-qualita-dei-servizi-Colosseo.pdf",
+    "bibliographic_locator": "Caratteristiche essenziali • Anfiteatro Flavio, p. 2",
+    "title": "Carta della qualità dei servizi • Colosseo",
+    "author_or_organization": "Parco archeologico del Colosseo",
+    "source_type": "institutional",
+    "accessed_at": "2026-12-17",
+    "review_status": "reviewed",
+    "content_license": null
+  },
+  {
+    "id": "src_dome_smarthistory",
+    "source_record_id": "recfuPhd7iMLmxFyJ",
+    "url": "https://smarthistory.org/brunelleschi-dome-of-the-cathedral-of-florence/",
+    "bibliographic_locator": "Artwork Details • Santa Maria del Fiore, 1420–36",
+    "title": "Filippo Brunelleschi, Dome of the Cathedral of Florence",
+    "author_or_organization": "Beth Harris and Steven Zucker • Smarthistory",
+    "source_type": "reference",
+    "accessed_at": "2026-12-17",
+    "review_status": "reviewed",
+    "content_license": null
+  },
+  {
     "id": "src_erechtheion_acropolis_museum",
     "source_record_id": "rechjUobLRA3vZ3lA",
     "url": "https://www.theacropolismuseum.gr/en/other-monuments-periklean-building-programme/erechtheion",
@@ -180,6 +348,18 @@
     "content_license": null
   },
   {
+    "id": "src_erechtheion_ysma",
+    "source_record_id": "reclQ2zuC64RKxyEb",
+    "url": "https://www.ysma.gr/en/monuments/erechtheion/",
+    "bibliographic_locator": "Opening description • Ionic temple",
+    "title": "Erechtheion",
+    "author_or_organization": "Acropolis Restoration Service (YSMA)",
+    "source_type": "institutional",
+    "accessed_at": "2026-12-17",
+    "review_status": "reviewed",
+    "content_license": null
+  },
+  {
     "id": "src_great_pyramid_wikipedia",
     "source_record_id": "recqRwiViXUD9wvyT",
     "url": "https://en.wikipedia.org/wiki/Great_Pyramid_of_Giza",
@@ -188,6 +368,18 @@
     "author_or_organization": "Wikipedia contributors",
     "source_type": "reference",
     "accessed_at": "2026-07-16",
+    "review_status": "reviewed",
+    "content_license": null
+  },
+  {
+    "id": "src_hagia_sophia_met",
+    "source_record_id": "rec4c0q8A5QQhewrc",
+    "url": "https://www.metmuseum.org/de/essays/hagia-sophia-532-37",
+    "bibliographic_locator": "Opening historical account • Nika revolt and inauguration",
+    "title": "Hagia Sophia, 532–37",
+    "author_or_organization": "The Metropolitan Museum of Art",
+    "source_type": "institutional",
+    "accessed_at": "2026-12-17",
     "review_status": "reviewed",
     "content_license": null
   },
@@ -216,6 +408,42 @@
     "content_license": null
   },
   {
+    "id": "src_jmberlin_libeskind_design",
+    "source_record_id": "rec2dF9BCvTp30UB2",
+    "url": "https://www.jmberlin.de/sites/default/files/media/documents/07_architektur_gestaltung_nda_en_ba.pdf",
+    "bibliographic_locator": "The Architecture of Daniel Libeskind • p. 1",
+    "title": "The Design of the New Core Exhibition in the Libeskind Building",
+    "author_or_organization": "Jüdisches Museum Berlin",
+    "source_type": "institutional",
+    "accessed_at": "2026-12-17",
+    "review_status": "reviewed",
+    "content_license": null
+  },
+  {
+    "id": "src_khufu_egypt_ministry",
+    "source_record_id": "recqlc2TnBjGdT7IX",
+    "url": "https://egymonuments.gov.eg/en/monuments/the-great-pyramid",
+    "bibliographic_locator": "Opening paragraph • King Khufu",
+    "title": "The Great Pyramid",
+    "author_or_organization": "Ministry of Tourism and Antiquities, Egypt",
+    "source_type": "institutional",
+    "accessed_at": "2026-12-17",
+    "review_status": "reviewed",
+    "content_license": null
+  },
+  {
+    "id": "src_kings_chapel_he_1139003",
+    "source_record_id": "rec0xjaNY67FZ3GsC",
+    "url": "https://historicengland.org.uk/listing/the-list/list-entry/1139003",
+    "bibliographic_locator": "NHLE 1139003 • Details, Chapel",
+    "title": "King’s College, Chapel",
+    "author_or_organization": "Historic England",
+    "source_type": "institutional",
+    "accessed_at": "2026-12-17",
+    "review_status": "reviewed",
+    "content_license": null
+  },
+  {
     "id": "src_kings_chapel_history",
     "source_record_id": "recr19iVEFDSM3fY9",
     "url": "https://www.kings.cam.ac.uk/history-chapel",
@@ -224,6 +452,30 @@
     "author_or_organization": "King's College, Cambridge",
     "source_type": "institutional",
     "accessed_at": null,
+    "review_status": "reviewed",
+    "content_license": null
+  },
+  {
+    "id": "src_maison_carree_drac",
+    "source_record_id": "recZwDkSG8igRZ3ia",
+    "url": "https://www.culture.gouv.fr/regions/drac-occitanie/actualites/actualite-a-la-une/la-maison-carree-de-nimes-inscrite-au-patrimoine-mondial-de-l-unesco",
+    "bibliographic_locator": "Présentation du temple • « Bâtie entre … »",
+    "title": "La Maison Carrée de Nîmes, inscrite au patrimoine mondial de l’UNESCO",
+    "author_or_organization": "DRAC Occitanie • Ministère de la Culture",
+    "source_type": "institutional",
+    "accessed_at": "2026-12-17",
+    "review_status": "reviewed",
+    "content_license": null
+  },
+  {
+    "id": "src_maison_carree_icomos_2018",
+    "source_record_id": "recrCL3ily2QMz2au",
+    "url": "https://whc.unesco.org/archive/2018/whc18-42com-inf8B1-en.pdf#page=246",
+    "bibliographic_locator": "WHC/18/42.COM/INF.8B1 • The Historic Urban Ensemble of Nîmes, No 1569 • Description and history",
+    "title": "Evaluations of Nominations of Cultural and Mixed Properties • 2018",
+    "author_or_organization": "ICOMOS",
+    "source_type": "institutional",
+    "accessed_at": "2026-12-17",
     "review_status": "reviewed",
     "content_license": null
   },
@@ -252,6 +504,30 @@
     "content_license": null
   },
   {
+    "id": "src_national_theatre_he_archive",
+    "source_record_id": "rec954o875WRIxTJ6",
+    "url": "https://historicengland.org.uk/images-books/photos/item/AAA02/01/S1935",
+    "bibliographic_locator": "AAA02/01/S1935 • description of the building",
+    "title": "The Royal National Theatre in Lambeth",
+    "author_or_organization": "Historic England",
+    "source_type": "institutional",
+    "accessed_at": "2026-12-17",
+    "review_status": "reviewed",
+    "content_license": null
+  },
+  {
+    "id": "src_pantheon_paris_cmn_chronologie",
+    "source_record_id": "rec2GdelmFBUTiD2T",
+    "url": "https://www.paris-pantheon.fr/enseignants/ressources-pedagogiques/documents/outil-d-exploitation-chronologie-des-evolutions-du-pantheon-en-regard-de-l-histoire-de-france2",
+    "bibliographic_locator": "Panthéon • entrée 1785–90",
+    "title": "Résumé chronologique du Panthéon mis en parallèle avec l’histoire de France",
+    "author_or_organization": "Centre des monuments nationaux",
+    "source_type": "institutional",
+    "accessed_at": "2026-12-17",
+    "review_status": "reviewed",
+    "content_license": null
+  },
+  {
     "id": "src_pantheon_paris_wikipedia",
     "source_record_id": "receZjrpka5zGZQn9",
     "url": "https://en.wikipedia.org/wiki/Panth%C3%A9on",
@@ -260,6 +536,18 @@
     "author_or_organization": "Wikipedia contributors",
     "source_type": "reference",
     "accessed_at": "2026-07-16",
+    "review_status": "reviewed",
+    "content_license": null
+  },
+  {
+    "id": "src_pantheon_roma_cenni",
+    "source_record_id": "recZdeVjpLaMQjMo2",
+    "url": "https://direzionemuseiroma.cultura.gov.it/pantheon/cenni-storici/",
+    "bibliographic_locator": "Cenni storici • primo paragrafo",
+    "title": "Pantheon • Cenni storici",
+    "author_or_organization": "Direzione Musei nazionali della città di Roma",
+    "source_type": "institutional",
+    "accessed_at": "2026-12-17",
     "review_status": "reviewed",
     "content_license": null
   },
@@ -300,6 +588,18 @@
     "content_license": null
   },
   {
+    "id": "src_park_hill_sheffield_archives",
+    "source_record_id": "rechVKb3jERZQnZGF",
+    "url": "https://www.sheffield.gov.uk/sites/default/files/docs/libraries-and-archives/archives-and-local-studies/research/Park_Hill_and_Hyde_Park_Study_Guide_v_1-12.pdf#page=32",
+    "bibliographic_locator": "Housing Development Committee • 22 October 1959 • Park Hill (Part 1)",
+    "title": "Sources for the Study of Park Hill and Hyde Park Flats",
+    "author_or_organization": "Sheffield City Archives and Local Studies Library",
+    "source_type": "institutional",
+    "accessed_at": "2026-12-17",
+    "review_status": "reviewed",
+    "content_license": null
+  },
+  {
     "id": "src_parthenon_wikipedia",
     "source_record_id": "recjESQElUcZUujyf",
     "url": "https://en.wikipedia.org/wiki/Parthenon",
@@ -312,6 +612,30 @@
     "content_license": null
   },
   {
+    "id": "src_parthenon_ysma",
+    "source_record_id": "rece5vDZdx9m4K6ON",
+    "url": "https://www.ysma.gr/en/monuments/parthenon/",
+    "bibliographic_locator": "Construction of the temple and completion of pedimental sculpture",
+    "title": "Parthenon",
+    "author_or_organization": "Acropolis Restoration Service (YSMA)",
+    "source_type": "institutional",
+    "accessed_at": "2026-12-17",
+    "review_status": "reviewed",
+    "content_license": null
+  },
+  {
+    "id": "src_pompidou_bilan_1981",
+    "source_record_id": "recN2dLoXhgg8bNkO",
+    "url": "https://www.centrepompidou.fr/fileadmin/user_upload/Bilans_d_activite/bilan-activite-1981.pdf",
+    "bibliographic_locator": "Repères historiques • p. 9, 1969–1977",
+    "title": "Bilan d’activité 1981",
+    "author_or_organization": "Centre national d’art et de culture Georges-Pompidou",
+    "source_type": "institutional",
+    "accessed_at": "2026-12-17",
+    "review_status": "reviewed",
+    "content_license": null
+  },
+  {
     "id": "src_preston_bus_station_historic_england",
     "source_record_id": "recY9RmrtCs4l6nVR",
     "url": "https://historicengland.org.uk/listing/the-list/list-entry/1416042",
@@ -320,6 +644,18 @@
     "author_or_organization": "Historic England",
     "source_type": "institutional",
     "accessed_at": "2026-07-22",
+    "review_status": "reviewed",
+    "content_license": null
+  },
+  {
+    "id": "src_preston_he_education",
+    "source_record_id": "recjJVmPQDIXgIq1l",
+    "url": "https://historicengland.org.uk/education/schools-resources/educational-images/preston-central-bus-station-and-car-park-preston-lancashire-jlp01-08-082563",
+    "bibliographic_locator": "Education Image • opening description",
+    "title": "Preston Central Bus Station and car park, Preston, Lancashire",
+    "author_or_organization": "Historic England",
+    "source_type": "institutional",
+    "accessed_at": "2026-12-17",
     "review_status": "reviewed",
     "content_license": null
   },
@@ -348,6 +684,18 @@
     "content_license": null
   },
   {
+    "id": "src_rotonda_palladio_41",
+    "source_record_id": "recbCNzr3WV27Yh45",
+    "url": "https://mediateca.palladiomuseum.org/palladio/opera.php?id=41",
+    "bibliographic_locator": "Opera 41 • Progetto, Costruzione, descrizione",
+    "title": "Villa Almerico Capra detta “la Rotonda”, Vicenza",
+    "author_or_organization": "Palladio Museum",
+    "source_type": "institutional",
+    "accessed_at": "2026-12-17",
+    "review_status": "reviewed",
+    "content_license": null
+  },
+  {
     "id": "src_royal_national_theatre_wikipedia",
     "source_record_id": "recdcaESi1KoeEcMs",
     "url": "https://en.wikipedia.org/wiki/Royal_National_Theatre",
@@ -372,6 +720,42 @@
     "content_license": null
   },
   {
+    "id": "src_santiago_unesco_347",
+    "source_record_id": "rec01VCpEZ8jzgcg5",
+    "url": "https://whc.unesco.org/en/list/347/",
+    "bibliographic_locator": "Property 347 • Criterion (i)",
+    "title": "Santiago de Compostela (Old Town)",
+    "author_or_organization": "UNESCO World Heritage Centre",
+    "source_type": "institutional",
+    "accessed_at": "2026-12-17",
+    "review_status": "reviewed",
+    "content_license": null
+  },
+  {
+    "id": "src_savoye_cmn_dix_dates",
+    "source_record_id": "rec9t9SrT3CTvoRXp",
+    "url": "https://www.villa-savoye.fr/content/download/9903048/file_fr/DP%20Natures%20int%C3%A9rieures%20HD.pdf?inLanguage=fre-FR&version=7#page=28",
+    "bibliographic_locator": "Natures intérieures • La villa Savoye en dix dates, 1928, 1929, 1931",
+    "title": "La villa Savoye en dix dates",
+    "author_or_organization": "Centre des monuments nationaux",
+    "source_type": "institutional",
+    "accessed_at": "2026-12-17",
+    "review_status": "reviewed",
+    "content_license": null
+  },
+  {
+    "id": "src_st_peters_basilica_faq",
+    "source_record_id": "recI7SItVJ1gDOtAM",
+    "url": "https://www.basilicasanpietro.va/en/faq/when-was-st-peters-basilica-built",
+    "bibliographic_locator": "FAQ • construction of the current basilica",
+    "title": "When was Saint Peter’s Basilica built?",
+    "author_or_organization": "Basilica di San Pietro",
+    "source_type": "institutional",
+    "accessed_at": "2026-12-17",
+    "review_status": "reviewed",
+    "content_license": null
+  },
+  {
     "id": "src_st_peters_basilica_wikipedia",
     "source_record_id": "recdFbUmncwt9Rih0",
     "url": "https://en.wikipedia.org/wiki/St._Peter%27s_Basilica",
@@ -380,6 +764,18 @@
     "author_or_organization": "Wikipedia contributors",
     "source_type": "reference",
     "accessed_at": "2026-07-16",
+    "review_status": "reviewed",
+    "content_license": null
+  },
+  {
+    "id": "src_stonehenge_english_heritage_building",
+    "source_record_id": "recna6rzFvY4r25Qm",
+    "url": "https://www.english-heritage.org.uk/visit/places/stonehenge/history-and-stories/building-stonehenge/?lang=en",
+    "bibliographic_locator": "Opening paragraphs • circular enclosure and central stone settings",
+    "title": "Building Stonehenge",
+    "author_or_organization": "English Heritage",
+    "source_type": "institutional",
+    "accessed_at": "2026-12-17",
     "review_status": "reviewed",
     "content_license": null
   },
@@ -404,6 +800,42 @@
     "author_or_organization": "UNESCO World Heritage Centre",
     "source_type": "institutional",
     "accessed_at": "2026-07-22",
+    "review_status": "reviewed",
+    "content_license": null
+  },
+  {
+    "id": "src_sydney_utzon_competition",
+    "source_record_id": "rechFd3h2uNO24Keh",
+    "url": "https://www.sydneyoperahouse.com/our-story/jorn-utzon",
+    "bibliographic_locator": "Competition • announcement on 29 January 1957",
+    "title": "Jørn Utzon AC",
+    "author_or_organization": "Sydney Opera House",
+    "source_type": "institutional",
+    "accessed_at": "2026-12-17",
+    "review_status": "reviewed",
+    "content_license": null
+  },
+  {
+    "id": "src_ur_penn_museum_1090",
+    "source_record_id": "recUtkAnjQg8jflTU",
+    "url": "https://collections.penn.museum/collections/videos/video/1090",
+    "bibliographic_locator": "Video 1090 • Film Description, second paragraph",
+    "title": "Cultural Heritage Project in Iraq – Part One",
+    "author_or_organization": "Penn Museum",
+    "source_type": "institutional",
+    "accessed_at": "2026-12-17",
+    "review_status": "reviewed",
+    "content_license": null
+  },
+  {
+    "id": "src_versailles_glaces",
+    "source_record_id": "rec2uCzyhqrx99wAa",
+    "url": "https://www.chateauversailles.fr/decouvrir/domaine/chateau/galerie-glaces",
+    "bibliographic_locator": "La galerie des Glaces • dates des travaux",
+    "title": "La galerie des Glaces",
+    "author_or_organization": "Château de Versailles",
+    "source_type": "institutional",
+    "accessed_at": "2026-12-17",
     "review_status": "reviewed",
     "content_license": null
   },

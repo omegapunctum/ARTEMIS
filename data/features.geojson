@@ -37,7 +37,8 @@
         "image_url": "https://upload.wikimedia.org/wikipedia/commons/e/e7/Great_Pyramid_of_Giza_-_Pyramid_of_Khufu.jpg",
         "source_url": "https://en.wikipedia.org/wiki/Great_Pyramid_of_Giza",
         "source_ids": [
-          "src_great_pyramid_wikipedia"
+          "src_great_pyramid_wikipedia",
+          "src_khufu_egypt_ministry"
         ],
         "source_refs": [
           {
@@ -46,6 +47,13 @@
               "general_reference"
             ],
             "is_primary": true
+          },
+          {
+            "source_id": "src_khufu_egypt_ministry",
+            "roles": [
+              "date_evidence"
+            ],
+            "is_primary": false
           }
         ],
         "media_ids": [
@@ -106,7 +114,8 @@
         "image_url": "https://upload.wikimedia.org/wikipedia/commons/7/76/Chrysler_Building_by_David_Shankbone_Retouched.jpg",
         "source_url": "https://en.wikipedia.org/wiki/Chrysler_Building",
         "source_ids": [
-          "src_chrysler_building_wikipedia"
+          "src_chrysler_building_wikipedia",
+          "src_chrysler_lpc_2587"
         ],
         "source_refs": [
           {
@@ -115,6 +124,13 @@
               "general_reference"
             ],
             "is_primary": true
+          },
+          {
+            "source_id": "src_chrysler_lpc_2587",
+            "roles": [
+              "date_evidence"
+            ],
+            "is_primary": false
           }
         ],
         "media_ids": [
@@ -175,9 +191,17 @@
         "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/Casa_Batllo_Overview_Barcelona_Spain_cut.jpg/960px-Casa_Batllo_Overview_Barcelona_Spain_cut.jpg",
         "source_url": "https://www.casabatllo.es/en/",
         "source_ids": [
+          "src_casa_batllo_historia",
           "src_casa_batllo_official"
         ],
         "source_refs": [
+          {
+            "source_id": "src_casa_batllo_historia",
+            "roles": [
+              "date_evidence"
+            ],
+            "is_primary": false
+          },
           {
             "source_id": "src_casa_batllo_official",
             "roles": [
@@ -244,9 +268,17 @@
         "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a3/Versaillespanoraama2.jpg/1280px-Versaillespanoraama2.jpg",
         "source_url": "https://en.wikipedia.org/wiki/Palace_of_Versailles",
         "source_ids": [
+          "src_versailles_glaces",
           "src_versailles_wikipedia"
         ],
         "source_refs": [
+          {
+            "source_id": "src_versailles_glaces",
+            "roles": [
+              "date_evidence"
+            ],
+            "is_primary": false
+          },
           {
             "source_id": "src_versailles_wikipedia",
             "roles": [
@@ -312,7 +344,8 @@
         "image_url": "https://upload.wikimedia.org/wikipedia/commons/8/89/Park_Hill_May_2025.jpg",
         "source_url": "https://historicengland.org.uk/listing/the-list/list-entry/1246881",
         "source_ids": [
-          "src_park_hill_historic_england"
+          "src_park_hill_historic_england",
+          "src_park_hill_sheffield_archives"
         ],
         "source_refs": [
           {
@@ -324,6 +357,13 @@
               "general_reference"
             ],
             "is_primary": true
+          },
+          {
+            "source_id": "src_park_hill_sheffield_archives",
+            "roles": [
+              "description_evidence"
+            ],
+            "is_primary": false
           }
         ],
         "media_ids": [
@@ -393,9 +433,17 @@
         "image_url": "https://upload.wikimedia.org/wikipedia/commons/4/41/The_National_Theatre%2C_South_Bank%2C_London_-_geograph.org.uk_-_1861458.jpg",
         "source_url": "https://en.wikipedia.org/wiki/Royal_National_Theatre",
         "source_ids": [
+          "src_national_theatre_he_archive",
           "src_royal_national_theatre_wikipedia"
         ],
         "source_refs": [
+          {
+            "source_id": "src_national_theatre_he_archive",
+            "roles": [
+              "date_evidence"
+            ],
+            "is_primary": false
+          },
           {
             "source_id": "src_royal_national_theatre_wikipedia",
             "roles": [
@@ -464,7 +512,8 @@
         "image_url": "https://upload.wikimedia.org/wikipedia/commons/4/4f/Preston_Bus_Station_-_geograph.org.uk_-_1182121.jpg",
         "source_url": "https://historicengland.org.uk/listing/the-list/list-entry/1416042",
         "source_ids": [
-          "src_preston_bus_station_historic_england"
+          "src_preston_bus_station_historic_england",
+          "src_preston_he_education"
         ],
         "source_refs": [
           {
@@ -476,6 +525,13 @@
               "general_reference"
             ],
             "is_primary": true
+          },
+          {
+            "source_id": "src_preston_he_education",
+            "roles": [
+              "date_evidence"
+            ],
+            "is_primary": false
           }
         ],
         "media_ids": [
@@ -543,9 +599,17 @@
         "image_url": "https://upload.wikimedia.org/wikipedia/commons/4/4a/Hagia_Sophia_%28228968325%29.jpeg",
         "source_url": "https://en.wikipedia.org/wiki/Hagia_Sophia",
         "source_ids": [
+          "src_hagia_sophia_met",
           "src_hagia_sophia_wikipedia"
         ],
         "source_refs": [
+          {
+            "source_id": "src_hagia_sophia_met",
+            "roles": [
+              "date_evidence"
+            ],
+            "is_primary": false
+          },
           {
             "source_id": "src_hagia_sophia_wikipedia",
             "roles": [
@@ -611,7 +675,8 @@
         "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/58/Erechtheion%2C_Athens_-_Joy_of_Museum.jpg/1280px-Erechtheion%2C_Athens_-_Joy_of_Museum.jpg",
         "source_url": "https://www.theacropolismuseum.gr/en/other-monuments-periklean-building-programme/erechtheion",
         "source_ids": [
-          "src_erechtheion_acropolis_museum"
+          "src_erechtheion_acropolis_museum",
+          "src_erechtheion_ysma"
         ],
         "source_refs": [
           {
@@ -623,6 +688,13 @@
               "general_reference"
             ],
             "is_primary": true
+          },
+          {
+            "source_id": "src_erechtheion_ysma",
+            "roles": [
+              "date_evidence"
+            ],
+            "is_primary": false
           }
         ],
         "media_ids": [
@@ -691,7 +763,8 @@
         "image_url": "https://upload.wikimedia.org/wikipedia/commons/d/da/The_Parthenon_in_Athens.jpg",
         "source_url": "https://en.wikipedia.org/wiki/Parthenon",
         "source_ids": [
-          "src_parthenon_wikipedia"
+          "src_parthenon_wikipedia",
+          "src_parthenon_ysma"
         ],
         "source_refs": [
           {
@@ -700,6 +773,13 @@
               "general_reference"
             ],
             "is_primary": true
+          },
+          {
+            "source_id": "src_parthenon_ysma",
+            "roles": [
+              "date_evidence"
+            ],
+            "is_primary": false
           }
         ],
         "media_ids": [
@@ -761,9 +841,17 @@
         "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Temple_of_Apollo_at_Bassai_from_the_S_by_Paul_des_Granges_%281869%29_-_crop.jpg/1280px-Temple_of_Apollo_at_Bassai_from_the_S_by_Paul_des_Granges_%281869%29_-_crop.jpg",
         "source_url": "https://whc.unesco.org/en/list/392/",
         "source_ids": [
+          "src_bassae_icomos_392",
           "src_bassae_unesco"
         ],
         "source_refs": [
+          {
+            "source_id": "src_bassae_icomos_392",
+            "roles": [
+              "description_evidence"
+            ],
+            "is_primary": false
+          },
           {
             "source_id": "src_bassae_unesco",
             "roles": [
@@ -840,7 +928,8 @@
         "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Berlin_J%C3%BCdisches_Museum_und_der_Libeskind-Bau_%28cropped%29.jpg/1280px-Berlin_J%C3%BCdisches_Museum_und_der_Libeskind-Bau_%28cropped%29.jpg",
         "source_url": "https://www.jmberlin.de/en/libeskind-building",
         "source_ids": [
-          "src_jewish_museum_berlin_official"
+          "src_jewish_museum_berlin_official",
+          "src_jmberlin_libeskind_design"
         ],
         "source_refs": [
           {
@@ -849,6 +938,13 @@
               "general_reference"
             ],
             "is_primary": true
+          },
+          {
+            "source_id": "src_jmberlin_libeskind_design",
+            "roles": [
+              "date_evidence"
+            ],
+            "is_primary": false
           }
         ],
         "media_ids": [
@@ -908,9 +1004,18 @@
         "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6d/Exterior_of_Canterbury_Cathedral%2C_August_2022.jpg/1280px-Exterior_of_Canterbury_Cathedral%2C_August_2022.jpg",
         "source_url": "https://whc.unesco.org/en/list/496/",
         "source_ids": [
-          "src_canterbury_cathedral_unesco"
+          "src_canterbury_bell_harry",
+          "src_canterbury_cathedral_unesco",
+          "src_canterbury_kent_dke11095"
         ],
         "source_refs": [
+          {
+            "source_id": "src_canterbury_bell_harry",
+            "roles": [
+              "date_evidence"
+            ],
+            "is_primary": false
+          },
           {
             "source_id": "src_canterbury_cathedral_unesco",
             "roles": [
@@ -920,6 +1025,13 @@
               "general_reference"
             ],
             "is_primary": true
+          },
+          {
+            "source_id": "src_canterbury_kent_dke11095",
+            "roles": [
+              "date_evidence"
+            ],
+            "is_primary": false
           }
         ],
         "media_ids": [
@@ -988,9 +1100,17 @@
         "image_url": "https://upload.wikimedia.org/wikipedia/commons/8/84/Chartres_JBU01.JPG",
         "source_url": "https://whc.unesco.org/en/list/81/",
         "source_ids": [
+          "src_chartres_dates",
           "src_chartres_unesco"
         ],
         "source_refs": [
+          {
+            "source_id": "src_chartres_dates",
+            "roles": [
+              "date_evidence"
+            ],
+            "is_primary": false
+          },
           {
             "source_id": "src_chartres_unesco",
             "roles": [
@@ -1017,7 +1137,12 @@
         "coordinates_confidence": "exact",
         "coordinates_source": "UNESCO",
         "sequence_order": null,
-        "tags": [],
+        "tags": [
+          "architecture",
+          "gothic",
+          "cathedral",
+          "france"
+        ],
         "validated": true,
         "date_valid": true,
         "has_geometry": true
@@ -1060,6 +1185,7 @@
         "source_url": "https://www.wikidata.org/wiki/Q106934",
         "source_ids": [
           "src_amiens_cmn_history",
+          "src_amiens_unesco_162",
           "src_q106934"
         ],
         "source_refs": [
@@ -1067,6 +1193,13 @@
             "source_id": "src_amiens_cmn_history",
             "roles": [
               "date_evidence",
+              "description_evidence"
+            ],
+            "is_primary": false
+          },
+          {
+            "source_id": "src_amiens_unesco_162",
+            "roles": [
               "description_evidence"
             ],
             "is_primary": false
@@ -1095,7 +1228,12 @@
         "coordinates_confidence": "approximate",
         "coordinates_source": null,
         "sequence_order": null,
-        "tags": [],
+        "tags": [
+          "architecture",
+          "gothic",
+          "cathedral",
+          "france"
+        ],
         "validated": true,
         "date_valid": true,
         "has_geometry": true
@@ -1137,7 +1275,9 @@
         "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/Cologne_Germany_Exterior-view-of-Cologne-Cathedral-05.jpg/960px-Cologne_Germany_Exterior-view-of-Cologne-Cathedral-05.jpg",
         "source_url": "https://whc.unesco.org/en/list/292/",
         "source_ids": [
-          "src_cologne_cathedral_unesco"
+          "src_cologne_cathedral_unesco",
+          "src_cologne_dom_history",
+          "src_cologne_dombauhuette_dates"
         ],
         "source_refs": [
           {
@@ -1149,6 +1289,20 @@
               "general_reference"
             ],
             "is_primary": true
+          },
+          {
+            "source_id": "src_cologne_dom_history",
+            "roles": [
+              "date_evidence"
+            ],
+            "is_primary": false
+          },
+          {
+            "source_id": "src_cologne_dombauhuette_dates",
+            "roles": [
+              "date_evidence"
+            ],
+            "is_primary": false
           }
         ],
         "media_ids": [
@@ -1216,10 +1370,18 @@
         "image_url": "https://upload.wikimedia.org/wikipedia/commons/0/04/KingsCollegeCambridgeChapelFront.jpg",
         "source_url": "https://www.wikidata.org/wiki/Q1263246",
         "source_ids": [
+          "src_kings_chapel_he_1139003",
           "src_kings_chapel_history",
           "src_q1263246"
         ],
         "source_refs": [
+          {
+            "source_id": "src_kings_chapel_he_1139003",
+            "roles": [
+              "date_evidence"
+            ],
+            "is_primary": false
+          },
           {
             "source_id": "src_kings_chapel_history",
             "roles": [
@@ -1252,7 +1414,11 @@
         "coordinates_confidence": "approximate",
         "coordinates_source": null,
         "sequence_order": null,
-        "tags": [],
+        "tags": [
+          "architecture",
+          "gothic",
+          "england"
+        ],
         "validated": true,
         "date_valid": true,
         "has_geometry": true
@@ -1295,7 +1461,8 @@
         "image_url": null,
         "source_url": "https://en.wikipedia.org/wiki/Centre_Pompidou",
         "source_ids": [
-          "src_centre_pompidou_wikipedia"
+          "src_centre_pompidou_wikipedia",
+          "src_pompidou_bilan_1981"
         ],
         "source_refs": [
           {
@@ -1304,6 +1471,13 @@
               "general_reference"
             ],
             "is_primary": true
+          },
+          {
+            "source_id": "src_pompidou_bilan_1981",
+            "roles": [
+              "date_evidence"
+            ],
+            "is_primary": false
           }
         ],
         "media_ids": [],
@@ -1355,9 +1529,17 @@
         "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/Dawn_Charles_V_Palace_Alhambra_Granada_Andalusia_Spain.jpg/1280px-Dawn_Charles_V_Palace_Alhambra_Granada_Andalusia_Spain.jpg",
         "source_url": "https://en.wikipedia.org/wiki/Alhambra",
         "source_ids": [
+          "src_alhambra_martin_2019",
           "src_alhambra_wikipedia"
         ],
         "source_refs": [
+          {
+            "source_id": "src_alhambra_martin_2019",
+            "roles": [
+              "date_evidence"
+            ],
+            "is_primary": false
+          },
           {
             "source_id": "src_alhambra_wikipedia",
             "roles": [
@@ -1423,9 +1605,17 @@
         "image_url": "https://upload.wikimedia.org/wikipedia/commons/6/6b/Ziggarat_of_Ur_001.jpg",
         "source_url": "https://en.wikipedia.org/wiki/Ziggurat_of_Ur",
         "source_ids": [
+          "src_ur_penn_museum_1090",
           "src_ziggurat_ur_wikipedia"
         ],
         "source_refs": [
+          {
+            "source_id": "src_ur_penn_museum_1090",
+            "roles": [
+              "date_evidence"
+            ],
+            "is_primary": false
+          },
           {
             "source_id": "src_ziggurat_ur_wikipedia",
             "roles": [
@@ -1491,7 +1681,8 @@
         "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3a/Au%C3%9Fenansichten_des_Bauhaus-Geb%C3%A4udes_in_Dessau_06.jpg/1280px-Au%C3%9Fenansichten_des_Bauhaus-Geb%C3%A4udes_in_Dessau_06.jpg",
         "source_url": "https://whc.unesco.org/en/list/729/",
         "source_ids": [
-          "src_bauhaus_dessau_unesco"
+          "src_bauhaus_dessau_unesco",
+          "src_bauhaus_dessau_venues"
         ],
         "source_refs": [
           {
@@ -1503,6 +1694,13 @@
               "general_reference"
             ],
             "is_primary": true
+          },
+          {
+            "source_id": "src_bauhaus_dessau_venues",
+            "roles": [
+              "date_evidence"
+            ],
+            "is_primary": false
           }
         ],
         "media_ids": [
@@ -1571,9 +1769,17 @@
         "image_url": null,
         "source_url": "https://en.wikipedia.org/wiki/Villa_Savoye",
         "source_ids": [
+          "src_savoye_cmn_dix_dates",
           "src_villa_savoye_wikipedia"
         ],
         "source_refs": [
+          {
+            "source_id": "src_savoye_cmn_dix_dates",
+            "roles": [
+              "date_evidence"
+            ],
+            "is_primary": false
+          },
           {
             "source_id": "src_villa_savoye_wikipedia",
             "roles": [
@@ -1633,7 +1839,8 @@
         "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7c/Sydney_Opera_House_-_Dec_2008.jpg/1280px-Sydney_Opera_House_-_Dec_2008.jpg",
         "source_url": "https://whc.unesco.org/en/list/166/",
         "source_ids": [
-          "src_sydney_opera_house_unesco"
+          "src_sydney_opera_house_unesco",
+          "src_sydney_utzon_competition"
         ],
         "source_refs": [
           {
@@ -1645,6 +1852,13 @@
               "general_reference"
             ],
             "is_primary": true
+          },
+          {
+            "source_id": "src_sydney_utzon_competition",
+            "roles": [
+              "date_evidence"
+            ],
+            "is_primary": false
           }
         ],
         "media_ids": [
@@ -1712,9 +1926,17 @@
         "image_url": "https://upload.wikimedia.org/wikipedia/commons/8/80/Pantheon_of_Paris_007.JPG",
         "source_url": "https://en.wikipedia.org/wiki/Panth%C3%A9on",
         "source_ids": [
+          "src_pantheon_paris_cmn_chronologie",
           "src_pantheon_paris_wikipedia"
         ],
         "source_refs": [
+          {
+            "source_id": "src_pantheon_paris_cmn_chronologie",
+            "roles": [
+              "date_evidence"
+            ],
+            "is_primary": false
+          },
           {
             "source_id": "src_pantheon_paris_wikipedia",
             "roles": [
@@ -1783,7 +2005,8 @@
         "image_url": null,
         "source_url": "https://www.burjkhalifa.ae/en/",
         "source_ids": [
-          "src_burj_khalifa_official"
+          "src_burj_khalifa_official",
+          "src_burj_som"
         ],
         "source_refs": [
           {
@@ -1792,6 +2015,13 @@
               "general_reference"
             ],
             "is_primary": true
+          },
+          {
+            "source_id": "src_burj_som",
+            "roles": [
+              "date_evidence"
+            ],
+            "is_primary": false
           }
         ],
         "media_ids": [],
@@ -1843,9 +2073,17 @@
         "image_url": "https://upload.wikimedia.org/wikipedia/commons/3/3c/Stonehenge2007_07_30.jpg",
         "source_url": "https://whc.unesco.org/en/list/373/",
         "source_ids": [
+          "src_stonehenge_english_heritage_building",
           "src_stonehenge_unesco"
         ],
         "source_refs": [
+          {
+            "source_id": "src_stonehenge_english_heritage_building",
+            "roles": [
+              "date_evidence"
+            ],
+            "is_primary": false
+          },
           {
             "source_id": "src_stonehenge_unesco",
             "roles": [
@@ -1911,7 +2149,8 @@
         "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/69/Santa_Maria_del_Fiore_Cathedral_Florence_04_2024_0801.jpg/960px-Santa_Maria_del_Fiore_Cathedral_Florence_04_2024_0801.jpg",
         "source_url": "https://duomo.firenze.it/en/discover/dome",
         "source_ids": [
-          "src_brunelleschi_dome_opera_duomo"
+          "src_brunelleschi_dome_opera_duomo",
+          "src_dome_smarthistory"
         ],
         "source_refs": [
           {
@@ -1923,6 +2162,13 @@
               "general_reference"
             ],
             "is_primary": true
+          },
+          {
+            "source_id": "src_dome_smarthistory",
+            "roles": [
+              "date_evidence"
+            ],
+            "is_primary": false
           }
         ],
         "media_ids": [
@@ -1991,9 +2237,17 @@
         "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f5/Basilica_di_San_Pietro_in_Vaticano_September_2015-1a.jpg/1280px-Basilica_di_San_Pietro_in_Vaticano_September_2015-1a.jpg",
         "source_url": "https://en.wikipedia.org/wiki/St._Peter%27s_Basilica",
         "source_ids": [
+          "src_st_peters_basilica_faq",
           "src_st_peters_basilica_wikipedia"
         ],
         "source_refs": [
+          {
+            "source_id": "src_st_peters_basilica_faq",
+            "roles": [
+              "date_evidence"
+            ],
+            "is_primary": false
+          },
           {
             "source_id": "src_st_peters_basilica_wikipedia",
             "roles": [
@@ -2063,9 +2317,17 @@
         "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/86/07-Villa-Rotonda-Palladio.jpg/1280px-07-Villa-Rotonda-Palladio.jpg",
         "source_url": "https://www.villalarotonda.it/en/",
         "source_ids": [
+          "src_rotonda_palladio_41",
           "src_villa_rotonda_official"
         ],
         "source_refs": [
+          {
+            "source_id": "src_rotonda_palladio_41",
+            "roles": [
+              "date_evidence"
+            ],
+            "is_primary": false
+          },
           {
             "source_id": "src_villa_rotonda_official",
             "roles": [
@@ -2143,9 +2405,25 @@
         "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/df/Maison_Carree_in_Nimes_%289%29.jpg/1280px-Maison_Carree_in_Nimes_%289%29.jpg",
         "source_url": "https://whc.unesco.org/en/list/1569/",
         "source_ids": [
+          "src_maison_carree_drac",
+          "src_maison_carree_icomos_2018",
           "src_maison_carree_unesco"
         ],
         "source_refs": [
+          {
+            "source_id": "src_maison_carree_drac",
+            "roles": [
+              "date_evidence"
+            ],
+            "is_primary": false
+          },
+          {
+            "source_id": "src_maison_carree_icomos_2018",
+            "roles": [
+              "date_evidence"
+            ],
+            "is_primary": false
+          },
           {
             "source_id": "src_maison_carree_unesco",
             "roles": [
@@ -2223,7 +2501,8 @@
         "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/53/Colosseum_in_Rome%2C_Italy_-_April_2007.jpg/1280px-Colosseum_in_Rome%2C_Italy_-_April_2007.jpg",
         "source_url": "https://colosseo.it/en/area/the-colosseum/",
         "source_ids": [
-          "src_colosseum_official"
+          "src_colosseum_official",
+          "src_colosseum_parco_carta"
         ],
         "source_refs": [
           {
@@ -2235,6 +2514,13 @@
               "general_reference"
             ],
             "is_primary": true
+          },
+          {
+            "source_id": "src_colosseum_parco_carta",
+            "roles": [
+              "date_evidence"
+            ],
+            "is_primary": false
           }
         ],
         "media_ids": [
@@ -2302,9 +2588,17 @@
         "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7b/Pantheon_%28Rome%29_-_Right_side_and_front.jpg/1280px-Pantheon_%28Rome%29_-_Right_side_and_front.jpg",
         "source_url": "https://en.wikipedia.org/wiki/Pantheon,_Rome",
         "source_ids": [
+          "src_pantheon_roma_cenni",
           "src_pantheon_rome_wikipedia"
         ],
         "source_refs": [
+          {
+            "source_id": "src_pantheon_roma_cenni",
+            "roles": [
+              "date_evidence"
+            ],
+            "is_primary": false
+          },
           {
             "source_id": "src_pantheon_rome_wikipedia",
             "roles": [
@@ -2373,7 +2667,8 @@
         "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a9/Santiago_cathedral_2021.jpg/960px-Santiago_cathedral_2021.jpg",
         "source_url": "https://catedraldesantiago.es/en/cathedral/",
         "source_ids": [
-          "src_santiago_cathedral_official"
+          "src_santiago_cathedral_official",
+          "src_santiago_unesco_347"
         ],
         "source_refs": [
           {
@@ -2382,6 +2677,13 @@
               "general_reference"
             ],
             "is_primary": true
+          },
+          {
+            "source_id": "src_santiago_unesco_347",
+            "roles": [
+              "description_evidence"
+            ],
+            "is_primary": false
           }
         ],
         "media_ids": [
