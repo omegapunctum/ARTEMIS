@@ -176,7 +176,7 @@
       "influence_radius_km": 2,
       "validated": true,
       "source_license": "CC BY-SA",
-      "description": "Храм с ансамблем витражей (2500 кв. м) и системным использованием аркбутанов.",
+      "description": "После пожара 1194 года основной корпус Шартрского собора возвели примерно к 1230 году. Собор освятили 17 октября 1260 года. Королевский портал сохранился от более раннего здания.",
       "tags": [
         "architecture",
         "gothic",
@@ -194,7 +194,7 @@
         "recDPsJ0vTwfhhcu0"
       ],
       "is_active": true,
-      "date_end": "1252",
+      "date_end": "1260",
       "coordinates_confidence": "exact",
       "id": "dc4b7dde-e7b6-4a71-8bf2-0b7056266635",
       "FeatureMedia": [
@@ -206,7 +206,7 @@
       "layer_id": [
         "recyseSDjnvVbf4kd"
       ],
-      "title_short": "Совершенный образец высокой готики",
+      "title_short": "От пожара 1194 года до освящения собора в 1260 году",
       "latitude": 48.4478,
       "CONTINUUM — Архитектура": [
         "recrOgPC0vot999OS",
@@ -365,7 +365,7 @@
       "influence_radius_km": 1,
       "validated": true,
       "source_license": "CC BY-SA",
-      "description": "Храм с неармированным бетонным куполом (43,3 м) и окулусом. Шедевр римской инженерии.",
+      "description": "Пантеон перекрыт бетонным куполом с круглым отверстием в центре. Римский музей относит восстановление храма при Адриане к 118–125 годам. По другой датировке, основанной на кирпичных клеймах, строительство нынешнего здания началось ещё при Траяне.",
       "image_url": "https://commons.wikimedia.org/wiki/File:Pantheon_Rome_2017.jpg",
       "id_status": "ok",
       "source_url": "https://en.wikipedia.org/wiki/Pantheon,_Rome",
@@ -374,10 +374,11 @@
       "name_en": "Pantheon (Rome)",
       "FeatureSources": [
         "recfrEdnGWXSEczhv",
-        "recftmhaboTpGssic"
+        "recftmhaboTpGssic",
+        "recppZcl35oWtVX32"
       ],
       "is_active": true,
-      "date_end": "0128",
+      "date_end": "0125",
       "coordinates_confidence": "exact",
       "id": "e2a3b4c5-1238-4f91-b0d2-e3f4a5b6c7d8",
       "FeatureMedia": [
@@ -389,7 +390,7 @@
       "layer_id": [
         "recfoIIqDhG0Y4Xho"
       ],
-      "title_short": "«Храм всех богов» с величайшим куполом древности",
+      "title_short": "Работы при Адриане по датировке римского музея",
       "latitude": 41.8986,
       "CONTINUUM — Архитектура": [
         "recNADIXwzFgxn0sX"
@@ -812,7 +813,7 @@
       "influence_radius_km": 2,
       "validated": true,
       "source_license": "CC BY-SA",
-      "description": "Пятинефная базилика высокой готики с монументальным западным фасадом. Средневековая кампания началась в 1248 году и остановилась в 1473-м; завершение XIX века сохранило исходный готический замысел.",
+      "description": "Собор заложили в 1248 году. В 1473 году остановились работы на западном фасаде. На других участках строительство продолжалось. Мастерская относит перерыв в основных работах примерно к 1520 году. В 1842–1880 годах собор достроили по средневековому замыслу.",
       "Relations": [
         "recTGXAVcWTUcHeXM"
       ],
@@ -832,7 +833,9 @@
       "FeatureSources": [
         "rec0E2HTTwO9HIiVz",
         "recKWux6LfWzVUZhn",
-        "rec6XtTzESdA5p4tF"
+        "rec6XtTzESdA5p4tF",
+        "recmQ1sI5MLDLzeY2",
+        "recDRBGAXKGDwfBiF"
       ],
       "is_active": true,
       "date_end": "1473",
@@ -847,7 +850,7 @@
       "layer_id": [
         "recyseSDjnvVbf4kd"
       ],
-      "title_short": "Высокая готика, продолженная по средневековому замыслу в XIX веке",
+      "title_short": "От закладки собора до остановки работ на западном фасаде",
       "latitude": 50.9413,
       "CONTINUUM — Архитектура": [
         "recBtqlW8yNtyaAzo",
@@ -1084,7 +1087,7 @@
       "influence_radius_km": 1,
       "validated": true,
       "source_license": "CC BY-SA",
-      "description": "Амфитеатр Флавиев, возведённый в I веке н. э. Ярусные аркады, сложная система проходов и подземных помещений организовывали движение больших потоков зрителей и постановочные зрелища.",
+      "description": "По хронологии археологического парка Веспасиан начал строительство в 72 году н. э. В 80 году Тит открыл амфитеатр, а в 82 году Домициан завершил работы. Подземные помещения служили для подготовки зрелищ.",
       "Relations": [
         "receESeEjvCXhdqhW"
       ],
@@ -1106,7 +1109,7 @@
         "rec6pe1HOGtZERerk"
       ],
       "is_active": true,
-      "date_end": "0080",
+      "date_end": "0082",
       "coordinates_confidence": "exact",
       "id": "44de5bf1-a716-46e6-8494-0e42ba5dab1c",
       "FeatureMedia": [
@@ -1118,13 +1121,13 @@
       "layer_id": [
         "recfoIIqDhG0Y4Xho"
       ],
-      "title_short": "Амфитеатр Флавиев и инженерная машина массовых зрелищ",
+      "title_short": "Строительство и открытие амфитеатра Флавиев",
       "latitude": 41.8902,
       "CONTINUUM — Архитектура": [
         "recCyJWJuAvRvQi6z",
         "recfqcjzRvxwyrt5T"
       ],
-      "date_start": "0070",
+      "date_start": "0072",
       "layer_type": "architecture"
     }
   },

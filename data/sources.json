@@ -300,6 +300,30 @@
     "content_license": null
   },
   {
+    "id": "src_cologne_nanocathedral_d14",
+    "source_record_id": "rechSXInvxCmzTz8S",
+    "url": "https://www.nanocathedral.eu/wp-content/uploads/2017/02/Nanocathedral-D1.4-Report-on-decay-phenomena-min.pdf#page=40",
+    "bibliographic_locator": "D1.4 • S. Peter and Mary Cathedral – Cologne, Introduction, second paragraph",
+    "title": "Report on decay phenomena • Cologne",
+    "author_or_organization": "Nano-Cathedral, Horizon 2020",
+    "source_type": "institutional",
+    "accessed_at": "2026-12-18",
+    "review_status": "reviewed",
+    "content_license": null
+  },
+  {
+    "id": "src_cologne_nomination_292bis",
+    "source_record_id": "reckTVswPQbUocoGH",
+    "url": "https://whc.unesco.org/uploads/nominations/292bis.pdf#page=16",
+    "bibliographic_locator": "292bis • nomination, History, p. 5 • ICOMOS, History and Description, p. 16",
+    "title": "Cologne Cathedral • Nomination file and advisory evaluation",
+    "author_or_organization": "World Heritage Centre • ICOMOS",
+    "source_type": "institutional",
+    "accessed_at": "2026-12-18",
+    "review_status": "reviewed",
+    "content_license": null
+  },
+  {
     "id": "src_colosseum_official",
     "source_record_id": "reccxn8klheoUXOQj",
     "url": "https://colosseo.it/en/area/the-colosseum/",
@@ -560,6 +584,18 @@
     "author_or_organization": "Wikipedia contributors",
     "source_type": "reference",
     "accessed_at": "2026-07-16",
+    "review_status": "reviewed",
+    "content_license": null
+  },
+  {
+    "id": "src_pantheon_taylor_aja_2017",
+    "source_record_id": "recGqKc0pGlOlgNk8",
+    "url": "https://ajaonline.org/book-review/3535/",
+    "bibliographic_locator": "121.4 (October 2017) • discussion of Lise Hetland’s analysis of brick stamps",
+    "title": "The Pantheon: From Antiquity to the Present • Book review",
+    "author_or_organization": "Rabun Taylor, American Journal of Archaeology",
+    "source_type": "reference",
+    "accessed_at": "2026-12-18",
     "review_status": "reviewed",
     "content_license": null
   },

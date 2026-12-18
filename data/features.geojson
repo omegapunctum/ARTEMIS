@@ -1091,12 +1091,12 @@
         "name_en": "Chartres Cathedral",
         "date_start": "1194",
         "date_construction_end": null,
-        "date_end": "1252",
+        "date_end": "1260",
         "longitude": 1.4878,
         "latitude": 48.4478,
         "influence_radius_km": 2,
-        "title_short": "Совершенный образец высокой готики",
-        "description": "Храм с ансамблем витражей (2500 кв. м) и системным использованием аркбутанов.",
+        "title_short": "От пожара 1194 года до освящения собора в 1260 году",
+        "description": "После пожара 1194 года основной корпус Шартрского собора возвели примерно к 1230 году. Собор освятили 17 октября 1260 года. Королевский портал сохранился от более раннего здания.",
         "image_url": "https://upload.wikimedia.org/wikipedia/commons/8/84/Chartres_JBU01.JPG",
         "source_url": "https://whc.unesco.org/en/list/81/",
         "source_ids": [
@@ -1270,14 +1270,16 @@
         "longitude": 6.9583,
         "latitude": 50.9413,
         "influence_radius_km": 2,
-        "title_short": "Высокая готика, продолженная по средневековому замыслу в XIX веке",
-        "description": "Пятинефная базилика высокой готики с монументальным западным фасадом. Средневековая кампания началась в 1248 году и остановилась в 1473-м; завершение XIX века сохранило исходный готический замысел.",
+        "title_short": "От закладки собора до остановки работ на западном фасаде",
+        "description": "Собор заложили в 1248 году. В 1473 году остановились работы на западном фасаде. На других участках строительство продолжалось. Мастерская относит перерыв в основных работах примерно к 1520 году. В 1842–1880 годах собор достроили по средневековому замыслу.",
         "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/Cologne_Germany_Exterior-view-of-Cologne-Cathedral-05.jpg/960px-Cologne_Germany_Exterior-view-of-Cologne-Cathedral-05.jpg",
         "source_url": "https://whc.unesco.org/en/list/292/",
         "source_ids": [
           "src_cologne_cathedral_unesco",
           "src_cologne_dom_history",
-          "src_cologne_dombauhuette_dates"
+          "src_cologne_dombauhuette_dates",
+          "src_cologne_nanocathedral_d14",
+          "src_cologne_nomination_292bis"
         ],
         "source_refs": [
           {
@@ -1299,6 +1301,20 @@
           },
           {
             "source_id": "src_cologne_dombauhuette_dates",
+            "roles": [
+              "date_evidence"
+            ],
+            "is_primary": false
+          },
+          {
+            "source_id": "src_cologne_nanocathedral_d14",
+            "roles": [
+              "date_evidence"
+            ],
+            "is_primary": false
+          },
+          {
+            "source_id": "src_cologne_nomination_292bis",
             "roles": [
               "date_evidence"
             ],
@@ -2490,14 +2506,14 @@
         "layer_type": "architecture",
         "name_ru": "Колизей",
         "name_en": "Colosseum",
-        "date_start": "0070",
+        "date_start": "0072",
         "date_construction_end": null,
-        "date_end": "0080",
+        "date_end": "0082",
         "longitude": 12.4922,
         "latitude": 41.8902,
         "influence_radius_km": 1,
-        "title_short": "Амфитеатр Флавиев и инженерная машина массовых зрелищ",
-        "description": "Амфитеатр Флавиев, возведённый в I веке н. э. Ярусные аркады, сложная система проходов и подземных помещений организовывали движение больших потоков зрителей и постановочные зрелища.",
+        "title_short": "Строительство и открытие амфитеатра Флавиев",
+        "description": "По хронологии археологического парка Веспасиан начал строительство в 72 году н. э. В 80 году Тит открыл амфитеатр, а в 82 году Домициан завершил работы. Подземные помещения служили для подготовки зрелищ.",
         "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/53/Colosseum_in_Rome%2C_Italy_-_April_2007.jpg/1280px-Colosseum_in_Rome%2C_Italy_-_April_2007.jpg",
         "source_url": "https://colosseo.it/en/area/the-colosseum/",
         "source_ids": [
@@ -2579,17 +2595,18 @@
         "name_en": "Pantheon (Rome)",
         "date_start": "0118",
         "date_construction_end": null,
-        "date_end": "0128",
+        "date_end": "0125",
         "longitude": 12.4769,
         "latitude": 41.8986,
         "influence_radius_km": 1,
-        "title_short": "«Храм всех богов» с величайшим куполом древности",
-        "description": "Храм с неармированным бетонным куполом (43,3 м) и окулусом. Шедевр римской инженерии.",
+        "title_short": "Работы при Адриане по датировке римского музея",
+        "description": "Пантеон перекрыт бетонным куполом с круглым отверстием в центре. Римский музей относит восстановление храма при Адриане к 118–125 годам. По другой датировке, основанной на кирпичных клеймах, строительство нынешнего здания началось ещё при Траяне.",
         "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7b/Pantheon_%28Rome%29_-_Right_side_and_front.jpg/1280px-Pantheon_%28Rome%29_-_Right_side_and_front.jpg",
         "source_url": "https://en.wikipedia.org/wiki/Pantheon,_Rome",
         "source_ids": [
           "src_pantheon_roma_cenni",
-          "src_pantheon_rome_wikipedia"
+          "src_pantheon_rome_wikipedia",
+          "src_pantheon_taylor_aja_2017"
         ],
         "source_refs": [
           {
@@ -2605,6 +2622,13 @@
               "general_reference"
             ],
             "is_primary": true
+          },
+          {
+            "source_id": "src_pantheon_taylor_aja_2017",
+            "roles": [
+              "date_evidence"
+            ],
+            "is_primary": false
           }
         ],
         "media_ids": [
