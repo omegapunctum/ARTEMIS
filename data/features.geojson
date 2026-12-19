@@ -594,8 +594,8 @@
         "longitude": 28.9801,
         "latitude": 41.0086,
         "influence_radius_km": 1,
-        "title_short": "Шедевр «Золотого века» Византии",
-        "description": "Первая реализация купола на пандантивах. Символ слияния античной инженерии и восточного мистицизма.",
+        "title_short": "Возведение основного корпуса при императоре Юстиниане",
+        "description": "Архитекторы Анфимий из Тралл и Исидор из Милета перекрыли центральное пространство храма куполом на четырёх арках. В 558 году первый купол обрушился. В 562 году его восстановили на большей высоте.",
         "image_url": "https://upload.wikimedia.org/wikipedia/commons/4/4a/Hagia_Sophia_%28228968325%29.jpeg",
         "source_url": "https://en.wikipedia.org/wiki/Hagia_Sophia",
         "source_ids": [
@@ -970,6 +970,208 @@
     },
     {
       "type": "Feature",
+      "id": "7b905aa3-cb1f-4d49-ad3e-f3873fb871f4",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.3597222222222225,
+          48.93555555555555
+        ]
+      },
+      "properties": {
+        "id": "7b905aa3-cb1f-4d49-ad3e-f3873fb871f4",
+        "canonical_publish_id": "7b905aa3-cb1f-4d49-ad3e-f3873fb871f4",
+        "source_record_id": "recNcHmQvDyPsKoXy",
+        "legacy_ids": [
+          "recNcHmQvDyPsKoXy"
+        ],
+        "airtable_record_id": "recNcHmQvDyPsKoXy",
+        "external_id": "Q184407",
+        "source_draft_id": null,
+        "origin_key": "Q184407",
+        "layer_id": "gothic_europe",
+        "layer_type": "architecture",
+        "name_ru": "Базилика Сен-Дени",
+        "name_en": "Basilica of Saint-Denis",
+        "date_start": "1130",
+        "date_construction_end": null,
+        "date_end": "1144",
+        "longitude": 2.3597222222222225,
+        "latitude": 48.93555555555555,
+        "influence_radius_km": null,
+        "title_short": "Западный фасад и восточная часть при аббате Сугерии",
+        "description": "При аббате Сугерии сначала перестроили западный фасад, затем возвели восточную часть с обходом хора. В XIII веке строители возвели новый неф и трансепт и перестроили верхнюю часть хора.",
+        "image_url": "https://upload.wikimedia.org/wikipedia/commons/0/08/Basilique_St_Denis_fa%C3%A7ade_ouest_St_Denis_Seine_St_Denis_1.jpg",
+        "source_url": "https://www.wikidata.org/wiki/Q184407",
+        "source_ids": [
+          "src_q184407",
+          "src_saint_denis_nef",
+          "src_saint_denis_pa00079952",
+          "src_saint_denis_suger"
+        ],
+        "source_refs": [
+          {
+            "source_id": "src_q184407",
+            "roles": [
+              "coordinate_evidence",
+              "general_reference"
+            ],
+            "is_primary": true
+          },
+          {
+            "source_id": "src_saint_denis_nef",
+            "roles": [
+              "date_evidence",
+              "description_evidence"
+            ],
+            "is_primary": false
+          },
+          {
+            "source_id": "src_saint_denis_pa00079952",
+            "roles": [
+              "description_evidence",
+              "general_reference"
+            ],
+            "is_primary": false
+          },
+          {
+            "source_id": "src_saint_denis_suger",
+            "roles": [
+              "date_evidence",
+              "description_evidence"
+            ],
+            "is_primary": false
+          }
+        ],
+        "media_ids": [
+          "media_saint_denis_chabe01"
+        ],
+        "media_refs": [
+          {
+            "media_id": "media_saint_denis_chabe01",
+            "display_role": "primary",
+            "sort_order": 1
+          }
+        ],
+        "relation_ids": [],
+        "source_license": "CC0",
+        "coordinates_confidence": "approximate",
+        "coordinates_source": null,
+        "sequence_order": null,
+        "tags": [
+          "architecture",
+          "gothic",
+          "cathedral",
+          "france"
+        ],
+        "validated": true,
+        "date_valid": true,
+        "has_geometry": true
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "bf3bafda-ed16-4cca-ad20-2318c14d7f4e",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.3497222222222223,
+          48.85305555555556
+        ]
+      },
+      "properties": {
+        "id": "bf3bafda-ed16-4cca-ad20-2318c14d7f4e",
+        "canonical_publish_id": "bf3bafda-ed16-4cca-ad20-2318c14d7f4e",
+        "source_record_id": "recUVAFBfkrucfxku",
+        "legacy_ids": [
+          "recUVAFBfkrucfxku"
+        ],
+        "airtable_record_id": "recUVAFBfkrucfxku",
+        "external_id": "Q2981",
+        "source_draft_id": null,
+        "origin_key": "Q2981",
+        "layer_id": "gothic_europe",
+        "layer_type": "architecture",
+        "name_ru": "Собор Парижской Богоматери",
+        "name_en": "Notre-Dame de Paris",
+        "date_start": "1163",
+        "date_construction_end": null,
+        "date_end": "1250",
+        "longitude": 2.3497222222222223,
+        "latitude": 48.85305555555556,
+        "influence_radius_km": null,
+        "title_short": "Первая кампания от закладки собора до возведения башен",
+        "description": "Сначала строители возвели хор с двойным обходом, затем работали над нефом и западным фасадом. После возведения башен строительство продолжалось. В XIX веке собор реставрировали Жан-Батист Лассюс и Эжен Виолле-ле-Дюк.",
+        "image_url": "https://upload.wikimedia.org/wikipedia/commons/3/3a/Notre_Dame%2C_west_face_01.jpg",
+        "source_url": "https://www.wikidata.org/wiki/Q2981",
+        "source_ids": [
+          "src_notre_dame_paris_architecture",
+          "src_notre_dame_paris_histoire",
+          "src_notre_dame_paris_pa00086250",
+          "src_q2981"
+        ],
+        "source_refs": [
+          {
+            "source_id": "src_notre_dame_paris_architecture",
+            "roles": [
+              "date_evidence",
+              "description_evidence"
+            ],
+            "is_primary": false
+          },
+          {
+            "source_id": "src_notre_dame_paris_histoire",
+            "roles": [
+              "date_evidence",
+              "description_evidence"
+            ],
+            "is_primary": false
+          },
+          {
+            "source_id": "src_notre_dame_paris_pa00086250",
+            "roles": [
+              "date_evidence",
+              "description_evidence"
+            ],
+            "is_primary": false
+          },
+          {
+            "source_id": "src_q2981",
+            "roles": [
+              "coordinate_evidence",
+              "general_reference"
+            ],
+            "is_primary": true
+          }
+        ],
+        "media_ids": [
+          "media_paris_hjmitchell"
+        ],
+        "media_refs": [
+          {
+            "media_id": "media_paris_hjmitchell",
+            "display_role": "primary",
+            "sort_order": 1
+          }
+        ],
+        "relation_ids": [],
+        "source_license": "CC0",
+        "coordinates_confidence": "approximate",
+        "coordinates_source": null,
+        "sequence_order": null,
+        "tags": [
+          "architecture",
+          "gothic",
+          "cathedral",
+          "france"
+        ],
+        "validated": true,
+        "date_valid": true,
+        "has_geometry": true
+      }
+    },
+    {
+      "type": "Feature",
       "id": "81dce408-f483-4bf3-b1a2-2f4e52864517",
       "geometry": {
         "type": "Point",
@@ -1150,6 +1352,116 @@
     },
     {
       "type": "Feature",
+      "id": "8d47baf5-2368-4b6d-94d3-bb828ff6fc85",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          4.034166666666667,
+          49.25388888888889
+        ]
+      },
+      "properties": {
+        "id": "8d47baf5-2368-4b6d-94d3-bb828ff6fc85",
+        "canonical_publish_id": "8d47baf5-2368-4b6d-94d3-bb828ff6fc85",
+        "source_record_id": "recoNuC2xi5vy9Z8c",
+        "legacy_ids": [
+          "recoNuC2xi5vy9Z8c"
+        ],
+        "airtable_record_id": "recoNuC2xi5vy9Z8c",
+        "external_id": "Q206823",
+        "source_draft_id": null,
+        "origin_key": "Q206823",
+        "layer_id": "gothic_europe",
+        "layer_type": "architecture",
+        "name_ru": "Реймсский собор",
+        "name_en": "Reims Cathedral",
+        "date_start": "1211",
+        "date_construction_end": null,
+        "date_end": "1241",
+        "longitude": 4.034166666666667,
+        "latitude": 49.25388888888889,
+        "influence_radius_km": null,
+        "title_short": "От начала готической перестройки до завершения расширения хора",
+        "description": "После пожара прежнего собора в Реймсе начали строить новое здание. К 1241 году завершили расширение хора. Около 1250 года началось удлинение нефа на запад.",
+        "image_url": "https://upload.wikimedia.org/wikipedia/commons/f/f1/Facade_de_Notre_Dame_de_Reims.png",
+        "source_url": "https://www.wikidata.org/wiki/Q206823",
+        "source_ids": [
+          "src_q206823",
+          "src_reims_cmn",
+          "src_reims_histoire",
+          "src_reims_memoire",
+          "src_reims_pa00078776"
+        ],
+        "source_refs": [
+          {
+            "source_id": "src_q206823",
+            "roles": [
+              "coordinate_evidence",
+              "general_reference"
+            ],
+            "is_primary": true
+          },
+          {
+            "source_id": "src_reims_cmn",
+            "roles": [
+              "date_evidence",
+              "description_evidence"
+            ],
+            "is_primary": false
+          },
+          {
+            "source_id": "src_reims_histoire",
+            "roles": [
+              "date_evidence",
+              "description_evidence"
+            ],
+            "is_primary": false
+          },
+          {
+            "source_id": "src_reims_memoire",
+            "roles": [
+              "date_evidence",
+              "description_evidence"
+            ],
+            "is_primary": false
+          },
+          {
+            "source_id": "src_reims_pa00078776",
+            "roles": [
+              "description_evidence",
+              "general_reference"
+            ],
+            "is_primary": false
+          }
+        ],
+        "media_ids": [
+          "media_reims_bakker"
+        ],
+        "media_refs": [
+          {
+            "media_id": "media_reims_bakker",
+            "display_role": "primary",
+            "sort_order": 1
+          }
+        ],
+        "relation_ids": [],
+        "source_license": "CC0",
+        "coordinates_confidence": "approximate",
+        "coordinates_source": null,
+        "sequence_order": null,
+        "tags": [
+          "architecture",
+          "gothic",
+          "cathedral",
+          "france"
+        ],
+        "validated": true,
+        "date_valid": true,
+        "has_geometry": true
+      }
+    },
+    {
+      "type": "Feature",
       "id": "0e38f9d1-5c22-48ae-89dc-0937f48b1204",
       "geometry": {
         "type": "Point",
@@ -1233,6 +1545,107 @@
           "gothic",
           "cathedral",
           "france"
+        ],
+        "validated": true,
+        "date_valid": true,
+        "has_geometry": true
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "c7a97556-e871-46b6-b4b5-ae58a0190977",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.7980555555555555,
+          51.065
+        ]
+      },
+      "properties": {
+        "id": "c7a97556-e871-46b6-b4b5-ae58a0190977",
+        "canonical_publish_id": "c7a97556-e871-46b6-b4b5-ae58a0190977",
+        "source_record_id": "reckOZLnvNjuEbmoA",
+        "legacy_ids": [
+          "reckOZLnvNjuEbmoA"
+        ],
+        "airtable_record_id": "reckOZLnvNjuEbmoA",
+        "external_id": "Q390150",
+        "source_draft_id": null,
+        "origin_key": "Q390150",
+        "layer_id": "gothic_europe",
+        "layer_type": "architecture",
+        "name_ru": "Солсберийский собор",
+        "name_en": "Salisbury Cathedral",
+        "date_start": "1220",
+        "date_construction_end": null,
+        "date_end": "1258",
+        "longitude": -1.7980555555555555,
+        "latitude": 51.065,
+        "influence_radius_km": null,
+        "title_short": "От закладки на новом месте до освящения 1258 года",
+        "description": "При переносе собора из Старого Сарума выбрали новое место в долине. В 1225 году строители завершили восточную часть, а в 1258 году собор освятили. Шпиль относится к следующему столетию.",
+        "image_url": "https://upload.wikimedia.org/wikipedia/commons/6/61/Salisbury_Cathedral%27s_spire_and_west_facade.jpg",
+        "source_url": "https://www.wikidata.org/wiki/Q390150",
+        "source_ids": [
+          "src_q390150",
+          "src_salisbury_1023581",
+          "src_salisbury_move",
+          "src_salisbury_spire"
+        ],
+        "source_refs": [
+          {
+            "source_id": "src_q390150",
+            "roles": [
+              "coordinate_evidence",
+              "general_reference"
+            ],
+            "is_primary": true
+          },
+          {
+            "source_id": "src_salisbury_1023581",
+            "roles": [
+              "date_evidence",
+              "description_evidence"
+            ],
+            "is_primary": false
+          },
+          {
+            "source_id": "src_salisbury_move",
+            "roles": [
+              "date_evidence",
+              "description_evidence"
+            ],
+            "is_primary": false
+          },
+          {
+            "source_id": "src_salisbury_spire",
+            "roles": [
+              "date_evidence",
+              "description_evidence"
+            ],
+            "is_primary": false
+          }
+        ],
+        "media_ids": [
+          "media_salisbury_bannister"
+        ],
+        "media_refs": [
+          {
+            "media_id": "media_salisbury_bannister",
+            "display_role": "primary",
+            "sort_order": 1
+          }
+        ],
+        "relation_ids": [],
+        "source_license": "CC0",
+        "coordinates_confidence": "approximate",
+        "coordinates_source": null,
+        "sequence_order": null,
+        "tags": [
+          "architecture",
+          "gothic",
+          "cathedral",
+          "england"
         ],
         "validated": true,
         "date_valid": true,
@@ -2160,13 +2573,15 @@
         "longitude": 11.256,
         "latitude": 43.7731,
         "influence_radius_km": 1,
-        "title_short": "Крупнейший каменный свод, возведённый без сплошных деревянных кружал",
+        "title_short": "Возведение двух оболочек купола по проекту Брунеллески",
         "description": "Восьмигранный двойной купол, построенный Филиппо Брунеллески в 1420–1436 годах. Система оболочек, горизонтальных связей и кирпичной кладки «ёлочкой» позволила возвести свод без сплошной временной опалубки.",
         "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/69/Santa_Maria_del_Fiore_Cathedral_Florence_04_2024_0801.jpg/960px-Santa_Maria_del_Fiore_Cathedral_Florence_04_2024_0801.jpg",
         "source_url": "https://duomo.firenze.it/en/discover/dome",
         "source_ids": [
           "src_brunelleschi_dome_opera_duomo",
-          "src_dome_smarthistory"
+          "src_dome_smarthistory",
+          "src_florence_ball",
+          "src_florence_lantern"
         ],
         "source_refs": [
           {
@@ -2183,6 +2598,22 @@
             "source_id": "src_dome_smarthistory",
             "roles": [
               "date_evidence"
+            ],
+            "is_primary": false
+          },
+          {
+            "source_id": "src_florence_ball",
+            "roles": [
+              "date_evidence",
+              "description_evidence"
+            ],
+            "is_primary": false
+          },
+          {
+            "source_id": "src_florence_lantern",
+            "roles": [
+              "date_evidence",
+              "description_evidence"
             ],
             "is_primary": false
           }
@@ -2248,13 +2679,15 @@
         "longitude": 12.4533,
         "latitude": 41.9022,
         "influence_radius_km": 1,
-        "title_short": "Величайший собор христианского мира",
-        "description": "Плод работы Браманте, Рафаэля и Микеланджело. Купол стал образцом для западной архитектуры.",
+        "title_short": "Строительство нынешней базилики Святого Петра",
+        "description": "В 1506 году папа Юлий II заложил новую базилику. Микеланджело довёл строительство купола до барабана. Над ним Джакомо делла Порта и Доменико Фонтана возвели свод. Фасад построил Карло Мадерно.",
         "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f5/Basilica_di_San_Pietro_in_Vaticano_September_2015-1a.jpg/1280px-Basilica_di_San_Pietro_in_Vaticano_September_2015-1a.jpg",
         "source_url": "https://en.wikipedia.org/wiki/St._Peter%27s_Basilica",
         "source_ids": [
           "src_st_peters_basilica_faq",
-          "src_st_peters_basilica_wikipedia"
+          "src_st_peters_basilica_wikipedia",
+          "src_vatican_basilica",
+          "src_vatican_dome"
         ],
         "source_refs": [
           {
@@ -2270,6 +2703,22 @@
               "general_reference"
             ],
             "is_primary": true
+          },
+          {
+            "source_id": "src_vatican_basilica",
+            "roles": [
+              "date_evidence",
+              "description_evidence"
+            ],
+            "is_primary": false
+          },
+          {
+            "source_id": "src_vatican_dome",
+            "roles": [
+              "date_evidence",
+              "description_evidence"
+            ],
+            "is_primary": false
           }
         ],
         "media_ids": [
@@ -2686,12 +3135,13 @@
         "longitude": -8.5442,
         "latitude": 42.8806,
         "influence_radius_km": 1,
-        "title_short": "Главный паломнический собор средневековой Европы",
-        "description": "Классическая романская базилика над гробницей апостола. Портик Славы мастера Матео.",
+        "title_short": "От начала строительства романского собора до освящения",
+        "description": "В 1168 году Фердинанд II поручил мастеру Матео завершить работы. Надпись на Портике Славы датирует установку его перемычек 1188 годом. Базилику освятили в 1211 году.",
         "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a9/Santiago_cathedral_2021.jpg/960px-Santiago_cathedral_2021.jpg",
         "source_url": "https://catedraldesantiago.es/en/cathedral/",
         "source_ids": [
           "src_santiago_cathedral_official",
+          "src_santiago_portico",
           "src_santiago_unesco_347"
         ],
         "source_refs": [
@@ -2701,6 +3151,14 @@
               "general_reference"
             ],
             "is_primary": true
+          },
+          {
+            "source_id": "src_santiago_portico",
+            "roles": [
+              "date_evidence",
+              "description_evidence"
+            ],
+            "is_primary": false
           },
           {
             "source_id": "src_santiago_unesco_347",
@@ -2726,6 +3184,97 @@
         "coordinates_source": "Official Site",
         "sequence_order": null,
         "tags": [],
+        "validated": true,
+        "date_valid": true,
+        "has_geometry": true
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "2163fb66-8f2b-499b-a3dd-39f9ab46a46a",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.576215,
+          54.773475
+        ]
+      },
+      "properties": {
+        "id": "2163fb66-8f2b-499b-a3dd-39f9ab46a46a",
+        "canonical_publish_id": "2163fb66-8f2b-499b-a3dd-39f9ab46a46a",
+        "source_record_id": "recOSIhFL1Ypkbghg",
+        "legacy_ids": [
+          "recOSIhFL1Ypkbghg"
+        ],
+        "airtable_record_id": "recOSIhFL1Ypkbghg",
+        "external_id": "Q746207",
+        "source_draft_id": null,
+        "origin_key": "Q746207",
+        "layer_id": "romanesque_europe",
+        "layer_type": "architecture",
+        "name_ru": "Даремский собор",
+        "name_en": "Durham Cathedral",
+        "date_start": "1093",
+        "date_construction_end": null,
+        "date_end": "1130",
+        "longitude": -1.576215,
+        "latitude": 54.773475,
+        "influence_radius_km": null,
+        "title_short": "Строительство основного корпуса по датировке Historic England",
+        "description": "Нормандский романский неф и раннеготическая капелла Девяти алтарей принадлежат разным этапам истории одного собора. Капелла расширила восточную часть здания в XIII веке.",
+        "image_url": "https://upload.wikimedia.org/wikipedia/commons/3/3a/Durham_Cathedral.JPG",
+        "source_url": "https://www.wikidata.org/wiki/Q746207",
+        "source_ids": [
+          "src_durham_1161023",
+          "src_durham_nine_altars",
+          "src_q746207"
+        ],
+        "source_refs": [
+          {
+            "source_id": "src_durham_1161023",
+            "roles": [
+              "date_evidence",
+              "description_evidence"
+            ],
+            "is_primary": false
+          },
+          {
+            "source_id": "src_durham_nine_altars",
+            "roles": [
+              "date_evidence",
+              "description_evidence"
+            ],
+            "is_primary": false
+          },
+          {
+            "source_id": "src_q746207",
+            "roles": [
+              "coordinate_evidence",
+              "general_reference"
+            ],
+            "is_primary": true
+          }
+        ],
+        "media_ids": [
+          "media_durham_nurho"
+        ],
+        "media_refs": [
+          {
+            "media_id": "media_durham_nurho",
+            "display_role": "primary",
+            "sort_order": 1
+          }
+        ],
+        "relation_ids": [],
+        "source_license": "CC0",
+        "coordinates_confidence": "approximate",
+        "coordinates_source": null,
+        "sequence_order": null,
+        "tags": [
+          "architecture",
+          "cathedral",
+          "england"
+        ],
         "validated": true,
         "date_valid": true,
         "has_geometry": true

@@ -132,7 +132,7 @@
       "influence_radius_km": 1,
       "validated": true,
       "source_license": "CC BY-SA",
-      "description": "Плод работы Браманте, Рафаэля и Микеланджело. Купол стал образцом для западной архитектуры.",
+      "description": "В 1506 году папа Юлий II заложил новую базилику. Микеланджело довёл строительство купола до барабана. Над ним Джакомо делла Порта и Доменико Фонтана возвели свод. Фасад построил Карло Мадерно.",
       "image_url": "https://commons.wikimedia.org/wiki/File:St_Peter%27s_Basilica_at_Night.jpg",
       "id_status": "ok",
       "source_url": "https://en.wikipedia.org/wiki/St._Peter%27s_Basilica",
@@ -141,7 +141,9 @@
       "name_en": "St. Peter's Basilica",
       "FeatureSources": [
         "rec5Dp9SjSSq2gSAJ",
-        "recCSC81dEaqaApY5"
+        "recCSC81dEaqaApY5",
+        "recadODAtbw6CTdJS",
+        "recm4lUdZcbJGopuw"
       ],
       "is_active": true,
       "date_end": "1626",
@@ -156,10 +158,14 @@
       "layer_id": [
         "recd5a9BoEUWzKe26"
       ],
-      "title_short": "Величайший собор христианского мира",
+      "title_short": "Строительство нынешней базилики Святого Петра",
       "latitude": 41.9022,
       "CONTINUUM — Архитектура": [
-        "recckHedQvhikiyfd"
+        "recckHedQvhikiyfd",
+        "recfgb9ti3Ev1HxWy",
+        "rec7k6Lk2lAU6IbnC",
+        "recexmgIt0xVi9m41",
+        "recsCCKy8sngKO5Do"
       ],
       "date_start": "1506",
       "layer_type": "architecture"
@@ -406,7 +412,7 @@
       "influence_radius_km": 1,
       "validated": true,
       "source_license": "CC BY-SA",
-      "description": "Классическая романская базилика над гробницей апостола. Портик Славы мастера Матео.",
+      "description": "В 1168 году Фердинанд II поручил мастеру Матео завершить работы. Надпись на Портике Славы датирует установку его перемычек 1188 годом. Базилику освятили в 1211 году.",
       "image_url": "https://commons.wikimedia.org/wiki/File:Cathedral_of_Santiago_de_Compostela_Obradoiro.jpg",
       "id_status": "ok",
       "source_url": "https://catedraldesantiago.es/en/cathedral/",
@@ -415,7 +421,8 @@
       "name_en": "Santiago de Compostela Cathedral",
       "FeatureSources": [
         "rec9PDgO39wCCRKIj",
-        "recptScA5P7YiDf2M"
+        "recptScA5P7YiDf2M",
+        "recdDcsgU5KWAsCE6"
       ],
       "is_active": true,
       "date_end": "1211",
@@ -430,10 +437,13 @@
       "layer_id": [
         "recOvzuZeUOl81TVz"
       ],
-      "title_short": "Главный паломнический собор средневековой Европы",
+      "title_short": "От начала строительства романского собора до освящения",
       "latitude": 42.8806,
       "CONTINUUM — Архитектура": [
-        "recGtdK01R2xntQTg"
+        "recGtdK01R2xntQTg",
+        "rec5E8FLf5XvOD2fJ",
+        "recprPcxq0m5WDK7f",
+        "recsyPMgKD41WLynQ"
       ],
       "date_start": "1075",
       "layer_type": "architecture"
@@ -465,7 +475,9 @@
       "name_en": "Brunelleschi’s Dome (Florence Cathedral)",
       "FeatureSources": [
         "rece7MEZHcLeDuZab",
-        "rectzNBgzGy4OjVth"
+        "rectzNBgzGy4OjVth",
+        "recExq6UaFItYm29m",
+        "recaH9TlgFaL9vgUH"
       ],
       "is_active": true,
       "date_end": "1436",
@@ -480,10 +492,14 @@
       "layer_id": [
         "recd5a9BoEUWzKe26"
       ],
-      "title_short": "Крупнейший каменный свод, возведённый без сплошных деревянных кружал",
+      "title_short": "Возведение двух оболочек купола по проекту Брунеллески",
       "latitude": 43.7731,
       "CONTINUUM — Архитектура": [
-        "recLTQVYLA0LlNcyP"
+        "recLTQVYLA0LlNcyP",
+        "recBE8Zst4RdnUX9C",
+        "reckCsQ1wDAW0zNCW",
+        "recXsspk3TkEWuamg",
+        "recA1kxvpFWA5xFxv"
       ],
       "date_start": "1420",
       "layer_type": "architecture"
@@ -621,6 +637,98 @@
     }
   },
   {
+    "id": "recNcHmQvDyPsKoXy",
+    "createdTime": "2026-12-19T03:55:29.000Z",
+    "fields": {
+      "validated": true,
+      "source_license": "CC0",
+      "description": "При аббате Сугерии сначала перестроили западный фасад, затем возвели восточную часть с обходом хора. В XIII веке строители возвели новый неф и трансепт и перестроили верхнюю часть хора.",
+      "tags": [
+        "architecture",
+        "gothic",
+        "cathedral",
+        "france"
+      ],
+      "id_status": "ok",
+      "source_url": "https://www.wikidata.org/wiki/Q184407",
+      "external_id": "Q184407",
+      "longitude": 2.3597222222222225,
+      "name_ru": "Базилика Сен-Дени",
+      "name_en": "Basilica of Saint-Denis",
+      "FeatureSources": [
+        "recjaRge5VEsuJSaY",
+        "recg3glQ116tbPzbh",
+        "recnlJSuzFAFDuSht",
+        "recVC5E1BeilCcIPc"
+      ],
+      "is_active": true,
+      "date_end": "1144",
+      "coordinates_confidence": "approximate",
+      "id": "7b905aa3-cb1f-4d49-ad3e-f3873fb871f4",
+      "FeatureMedia": [
+        "reck86HZZyEvxF8Wj"
+      ],
+      "layer_id": [
+        "recyseSDjnvVbf4kd"
+      ],
+      "title_short": "Западный фасад и восточная часть при аббате Сугерии",
+      "latitude": 48.93555555555555,
+      "CONTINUUM — Архитектура": [
+        "recUaUCpZ6bKaE3yC",
+        "recQYy42MUtfTEO4K",
+        "rec3dat05LtX8oD6i",
+        "rec2JOAMXcvCJrERd",
+        "recY3oSrJfpvTsSM6"
+      ],
+      "date_start": "1130",
+      "layer_type": "architecture"
+    }
+  },
+  {
+    "id": "recOSIhFL1Ypkbghg",
+    "createdTime": "2026-12-19T03:55:47.000Z",
+    "fields": {
+      "validated": true,
+      "source_license": "CC0",
+      "description": "Нормандский романский неф и раннеготическая капелла Девяти алтарей принадлежат разным этапам истории одного собора. Капелла расширила восточную часть здания в XIII веке.",
+      "tags": [
+        "architecture",
+        "cathedral",
+        "england"
+      ],
+      "id_status": "ok",
+      "source_url": "https://www.wikidata.org/wiki/Q746207",
+      "external_id": "Q746207",
+      "longitude": -1.576215,
+      "name_ru": "Даремский собор",
+      "name_en": "Durham Cathedral",
+      "FeatureSources": [
+        "rec92AHxwl6scNNce",
+        "recFZAsOFDixFoJaJ",
+        "recE0V9gtKvQba69j"
+      ],
+      "is_active": true,
+      "date_end": "1130",
+      "coordinates_confidence": "approximate",
+      "id": "2163fb66-8f2b-499b-a3dd-39f9ab46a46a",
+      "FeatureMedia": [
+        "reccQGGoRwu4qtDnq"
+      ],
+      "layer_id": [
+        "recOvzuZeUOl81TVz"
+      ],
+      "title_short": "Строительство основного корпуса по датировке Historic England",
+      "latitude": 54.773475,
+      "CONTINUUM — Архитектура": [
+        "recXTMGyY73LmQeYF",
+        "recTHRSbCE10cFrIG",
+        "recB1rR3mPQeWyY7l"
+      ],
+      "date_start": "1093",
+      "layer_type": "architecture"
+    }
+  },
+  {
     "id": "recS69tE4CQPTy105",
     "createdTime": "2026-03-30T09:16:13.000Z",
     "fields": {
@@ -657,6 +765,56 @@
         "rech0fZw8j4G2EzMC"
       ],
       "date_start": "1238",
+      "layer_type": "architecture"
+    }
+  },
+  {
+    "id": "recUVAFBfkrucfxku",
+    "createdTime": "2026-12-19T03:55:47.000Z",
+    "fields": {
+      "validated": true,
+      "source_license": "CC0",
+      "description": "Сначала строители возвели хор с двойным обходом, затем работали над нефом и западным фасадом. После возведения башен строительство продолжалось. В XIX веке собор реставрировали Жан-Батист Лассюс и Эжен Виолле-ле-Дюк.",
+      "tags": [
+        "architecture",
+        "gothic",
+        "cathedral",
+        "france"
+      ],
+      "id_status": "ok",
+      "source_url": "https://www.wikidata.org/wiki/Q2981",
+      "external_id": "Q2981",
+      "longitude": 2.3497222222222223,
+      "name_ru": "Собор Парижской Богоматери",
+      "name_en": "Notre-Dame de Paris",
+      "FeatureSources": [
+        "recz6lYEY9LVsqNRS",
+        "recUqbT4ijMysPuLp",
+        "recFTUUDOoM10jPWn",
+        "recdh30znoyhE5uru"
+      ],
+      "is_active": true,
+      "date_end": "1250",
+      "coordinates_confidence": "approximate",
+      "id": "bf3bafda-ed16-4cca-ad20-2318c14d7f4e",
+      "FeatureMedia": [
+        "rec7ETRiYbAx5kBbr"
+      ],
+      "layer_id": [
+        "recyseSDjnvVbf4kd"
+      ],
+      "title_short": "Первая кампания от закладки собора до возведения башен",
+      "latitude": 48.85305555555556,
+      "CONTINUUM — Архитектура": [
+        "recQAQldxZI605jP3",
+        "recias1zYOTq2a6F4",
+        "recoU0YAuSBG67gaz",
+        "recUDB8hN0gESw75V",
+        "rec2hLfhshtVX0qRP",
+        "recYNYhrE5u6jyREu",
+        "recbov9M4Aqhdn4lq"
+      ],
+      "date_start": "1163",
       "layer_type": "architecture"
     }
   },
@@ -1184,6 +1342,53 @@
     }
   },
   {
+    "id": "reckOZLnvNjuEbmoA",
+    "createdTime": "2026-12-19T03:55:47.000Z",
+    "fields": {
+      "validated": true,
+      "source_license": "CC0",
+      "description": "При переносе собора из Старого Сарума выбрали новое место в долине. В 1225 году строители завершили восточную часть, а в 1258 году собор освятили. Шпиль относится к следующему столетию.",
+      "tags": [
+        "architecture",
+        "gothic",
+        "cathedral",
+        "england"
+      ],
+      "id_status": "ok",
+      "source_url": "https://www.wikidata.org/wiki/Q390150",
+      "external_id": "Q390150",
+      "longitude": -1.7980555555555555,
+      "name_ru": "Солсберийский собор",
+      "name_en": "Salisbury Cathedral",
+      "FeatureSources": [
+        "rec16rwBu41f5n1oK",
+        "recKB7IYTJnof8p6m",
+        "recyiSVyiJ6XA2180",
+        "recJwThiWEOJuUfU2"
+      ],
+      "is_active": true,
+      "date_end": "1258",
+      "coordinates_confidence": "approximate",
+      "id": "c7a97556-e871-46b6-b4b5-ae58a0190977",
+      "FeatureMedia": [
+        "recJ8g6ILiHmePByv"
+      ],
+      "layer_id": [
+        "recyseSDjnvVbf4kd"
+      ],
+      "title_short": "От закладки на новом месте до освящения 1258 года",
+      "latitude": 51.065,
+      "CONTINUUM — Архитектура": [
+        "recu1P22vE051jfuO",
+        "rec8Jd0UuW8gfwLUx",
+        "recURgJ3eG3fkSN2C",
+        "rec2giUoP5jEuSe0A"
+      ],
+      "date_start": "1220",
+      "layer_type": "architecture"
+    }
+  },
+  {
     "id": "recmLwS8nYaR2dYEF",
     "createdTime": "2026-03-30T09:18:21.000Z",
     "fields": {
@@ -1222,6 +1427,56 @@
         "recWke9PXmZvPnnX9"
       ],
       "date_start": "1904",
+      "layer_type": "architecture"
+    }
+  },
+  {
+    "id": "recoNuC2xi5vy9Z8c",
+    "createdTime": "2026-12-19T03:55:29.000Z",
+    "fields": {
+      "validated": true,
+      "source_license": "CC0",
+      "description": "После пожара прежнего собора в Реймсе начали строить новое здание. К 1241 году завершили расширение хора. Около 1250 года началось удлинение нефа на запад.",
+      "tags": [
+        "architecture",
+        "gothic",
+        "cathedral",
+        "france"
+      ],
+      "id_status": "ok",
+      "source_url": "https://www.wikidata.org/wiki/Q206823",
+      "external_id": "Q206823",
+      "longitude": 4.034166666666667,
+      "name_ru": "Реймсский собор",
+      "name_en": "Reims Cathedral",
+      "FeatureSources": [
+        "recDkCgsHZKCUytKP",
+        "recuPwQoN5JlSeNPV",
+        "rec7d7t2MIP4rV2Ou",
+        "recabJyeMICaDpl15",
+        "recci1bTKSf1iKBmZ"
+      ],
+      "is_active": true,
+      "date_end": "1241",
+      "coordinates_confidence": "approximate",
+      "id": "8d47baf5-2368-4b6d-94d3-bb828ff6fc85",
+      "FeatureMedia": [
+        "rec6J3o1eO3PhNj4S"
+      ],
+      "layer_id": [
+        "recyseSDjnvVbf4kd"
+      ],
+      "title_short": "От начала готической перестройки до завершения расширения хора",
+      "latitude": 49.25388888888889,
+      "CONTINUUM — Архитектура": [
+        "recfJCeI98Alnslzn",
+        "recGhiGxuHoyqPHex",
+        "rec405hvHqoQ0RLf0",
+        "recdZ9f4DXHUSLPpn",
+        "reckii4J1OyjBkuig",
+        "recCCPiX37Mzo2sa2"
+      ],
+      "date_start": "1211",
       "layer_type": "architecture"
     }
   },
@@ -1472,7 +1727,7 @@
       "influence_radius_km": 1,
       "validated": true,
       "source_license": "CC BY-SA",
-      "description": "Первая реализация купола на пандантивах. Символ слияния античной инженерии и восточного мистицизма.",
+      "description": "Архитекторы Анфимий из Тралл и Исидор из Милета перекрыли центральное пространство храма куполом на четырёх арках. В 558 году первый купол обрушился. В 562 году его восстановили на большей высоте.",
       "image_url": "https://commons.wikimedia.org/wiki/File:Hagia_Sophia_Mars_2013.jpg",
       "id_status": "ok",
       "source_url": "https://en.wikipedia.org/wiki/Hagia_Sophia",
@@ -1496,10 +1751,13 @@
       "layer_id": [
         "recw3ji9ZL9VpwG5F"
       ],
-      "title_short": "Шедевр «Золотого века» Византии",
+      "title_short": "Возведение основного корпуса при императоре Юстиниане",
       "latitude": 41.0086,
       "CONTINUUM — Архитектура": [
-        "recbDFKuBGw2FWhGw"
+        "recbDFKuBGw2FWhGw",
+        "rec27bZjIq5UBgRQu",
+        "recC74IuzMIv921rX",
+        "recUtzmAS2wtnJXq1"
       ],
       "date_start": "0532",
       "layer_type": "architecture"

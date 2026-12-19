@@ -1,19 +1,19 @@
 {
-  "timestamp": "2026-12-19T03:09:52Z",
+  "timestamp": "2026-12-19T11:17:56Z",
   "source": "airtable",
-  "records_total_source": 33,
-  "records_exported": 33,
-  "records_geojson": 33,
+  "records_total_source": 38,
+  "records_exported": 38,
+  "records_geojson": 38,
   "records_rejected": 0,
   "layers_total_source": 26,
   "layers_published": 19,
   "enabled_empty_layers_excluded": 7,
-  "sources_total_source": 79,
-  "sources_reviewed": 78,
-  "media_total_source": 30,
-  "media_reviewed": 30,
-  "feature_source_links_total": 75,
-  "feature_media_links_total": 30,
+  "sources_total_source": 104,
+  "sources_reviewed": 103,
+  "media_total_source": 35,
+  "media_reviewed": 35,
+  "feature_source_links_total": 100,
+  "feature_media_links_total": 35,
   "relations_total_source": 12,
   "relations_reviewed": 12,
   "relation_source_links_total": 21,
@@ -35,5 +35,5 @@
     "blocking_errors": 0,
     "warnings": 12
   },
-  "duration_seconds": 11.605
+  "duration_seconds": 4.617
 }
