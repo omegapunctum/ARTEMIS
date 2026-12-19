@@ -7,6 +7,9 @@ on:
       - "data/**"
       - "fixtures/world_model/**"
       - "scripts/export_airtable.py"
+      - "scripts/architecture_pilot.json"
+      - "scripts/architecture_pilot.py"
+      - "tests/test_architecture_pilot.py"
       - "scripts/semantic_data_gate.py"
       - "scripts/content_profile.py"
       - "scripts/validate_world_model_fixtures.py"
@@ -19,6 +22,9 @@ on:
       - "data/**"
       - "fixtures/world_model/**"
       - "scripts/export_airtable.py"
+      - "scripts/architecture_pilot.json"
+      - "scripts/architecture_pilot.py"
+      - "tests/test_architecture_pilot.py"
       - "scripts/semantic_data_gate.py"
       - "scripts/content_profile.py"
       - "scripts/validate_world_model_fixtures.py"
@@ -46,6 +52,9 @@ jobs:
       - name: Install dependencies
         run: |
           pip install -r requirements.txt pytest
+
+      - name: Test shared catalog and pilot isolation on this revision
+        run: python -m pytest -q tests/test_architecture_pilot.py tests/test_export_airtable.py tests/test_content_profile.py
 
       - name: Validate READY world-model package
         run: |

@@ -232,31 +232,9 @@ def _unique_index(items: list[dict[str, Any]], key: str, artifact: str) -> dict[
     return result
 
 
-def validate_semantic_release(root: Path) -> dict[str, int | str]:
-    """Validate cross-artifact semantic publish readiness for checked-in data."""
-    feature_collection = _load_json(root, "data/features.geojson", dict)
-    features = feature_collection.get("features")
-    _require(isinstance(features, list) and bool(features), "data/features.geojson features must be non-empty")
-    layers = _load_json(root, "data/layers.json", list)
-    sources = _load_json(root, "data/sources.json", list)
-    media = _load_json(root, "data/media.json", list)
-    relations = _load_json(root, "data/relations.json", list)
-    rejected = _load_json(root, "data/rejected.json", list)
-    report = _load_json(root, "data/validation_report.json", dict)
-    meta = _load_json(root, "data/export_meta.json", dict)
-
-    _require(report.get("schema_version") == 2, "validation_report.json must use schema_version 2")
-    blocking_errors = report.get("blocking_errors")
-    warnings = report.get("warnings")
-    _require(isinstance(blocking_errors, list), "validation_report.blocking_errors must be an array")
-    _require(isinstance(warnings, list), "validation_report.warnings must be an array")
-    _require(report.get("blocking_errors_count") == len(blocking_errors), "blocking error count mismatch")
-    _require(report.get("warnings_count") == len(warnings), "warning count mismatch")
-    _require(report.get("errors") == blocking_errors, "legacy validation_report.errors alias drift")
-    _require(report.get("errors_count") == len(blocking_errors), "legacy validation_report.errors_count drift")
-    _require(not blocking_errors, f"semantic validation has {len(blocking_errors)} blocking error(s)")
-    _require(not rejected, "data/rejected.json contains release-blocking records")
-
+def validate_graph(features: list, layers: list, sources: list, media: list, relations: list) -> None:
+    """Shared integrity rules, independent of the pilot's quantitative budgets."""
+    _require(bool(features), "Empty feature graph")
     source_by_id = _unique_index(sources, "id", "data/sources.json")
     for source_id, source in source_by_id.items():
         _require(source.get("review_status") == "reviewed", f"Source {source_id} is not reviewed")
@@ -372,6 +350,34 @@ def validate_semantic_release(root: Path) -> dict[str, int | str]:
     _require(set(relation_by_id) == {relation_id for ids in feature_relation_projection.values() for relation_id in ids}, "Feature relation_ids contain missing or unprojected Relations")
     for feature_id, relation_ids in expected_projection.items():
         _require(feature_relation_projection[feature_id] == relation_ids, f"Feature {feature_id} relation projection drift")
+
+
+def validate_semantic_release(root: Path) -> dict[str, int | str]:
+    """Validate cross-artifact semantic publish readiness for checked-in data."""
+    feature_collection = _load_json(root, "data/features.geojson", dict)
+    features = feature_collection.get("features")
+    _require(isinstance(features, list) and bool(features), "data/features.geojson features must be non-empty")
+    layers = _load_json(root, "data/layers.json", list)
+    sources = _load_json(root, "data/sources.json", list)
+    media = _load_json(root, "data/media.json", list)
+    relations = _load_json(root, "data/relations.json", list)
+    rejected = _load_json(root, "data/rejected.json", list)
+    report = _load_json(root, "data/validation_report.json", dict)
+    meta = _load_json(root, "data/export_meta.json", dict)
+
+    _require(report.get("schema_version") == 2, "validation_report.json must use schema_version 2")
+    blocking_errors = report.get("blocking_errors")
+    warnings = report.get("warnings")
+    _require(isinstance(blocking_errors, list), "validation_report.blocking_errors must be an array")
+    _require(isinstance(warnings, list), "validation_report.warnings must be an array")
+    _require(report.get("blocking_errors_count") == len(blocking_errors), "blocking error count mismatch")
+    _require(report.get("warnings_count") == len(warnings), "warning count mismatch")
+    _require(report.get("errors") == blocking_errors, "legacy validation_report.errors alias drift")
+    _require(report.get("errors_count") == len(blocking_errors), "legacy validation_report.errors_count drift")
+    _require(not blocking_errors, f"semantic validation has {len(blocking_errors)} blocking error(s)")
+    _require(not rejected, "data/rejected.json contains release-blocking records")
+
+    validate_graph(features, layers, sources, media, relations)
 
     warning_keys = Counter((str(item.get("reason") or ""), str(item.get("id") or "")) for item in warnings if isinstance(item, dict))
     expected_warnings = collect_semantic_quality_warnings(features)
