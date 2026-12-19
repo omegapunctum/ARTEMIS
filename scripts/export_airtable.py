@@ -12,7 +12,7 @@
   - AIRTABLE_TABLE: имя таблицы (например Features)
 
 Выходные файлы:
-  - data/features.json        : сырые записи Airtable (records)
+  - data/features.json        : pilot records without out-of-scope backlinks
   - data/features.geojson     : GeoJSON FeatureCollection
   - data/id_aliases.json      : versioned legacy id -> canonical UUID map
   - data/sources.json         : reviewed canonical Sources
@@ -47,15 +47,19 @@ import sys
 import time
 from urllib.parse import urlparse
 from pathlib import Path
-from typing import Any, Dict, Iterable, List, Optional, Tuple
+from typing import NamedTuple, Any, Dict, Iterable, List, Optional, Tuple
 
 try:
     from scripts.semantic_data_gate import collect_semantic_quality_warnings, select_publishable_layers
 except ModuleNotFoundError:  # Direct `python scripts/export_airtable.py` execution.
     from semantic_data_gate import collect_semantic_quality_warnings, select_publishable_layers
 try:
+    from scripts import architecture_pilot as pilot
+    from scripts.semantic_data_gate import validate_graph
     from scripts.content_profile import build_content_profile
 except ModuleNotFoundError:  # Direct `python scripts/export_airtable.py` execution.
+    import architecture_pilot as pilot
+    from semantic_data_gate import validate_graph
     from content_profile import build_content_profile
 
 # Установка зависимости: pip install requests
@@ -128,6 +132,7 @@ def parse_args() -> argparse.Namespace:
         action="store_true",
         help="Включать записи с is_active=False (по умолчанию такие записи пропускаются)",
     )
+    parser.add_argument("--check-catalog", action="store_true", help="Audit the full catalog without writing files")
     parser.add_argument("--commit", action="store_true", help="После экспорта выполнить git add/commit")
     parser.add_argument("--self-test", action="store_true", help="Запустить минимальную самопроверку и выйти")
     return parser.parse_args()
@@ -1995,93 +2000,21 @@ def sort_mapped_records(mapped_records: List[Dict[str, Any]]) -> List[Dict[str, 
 
     return sorted(mapped_records, key=key)
     
-def main() -> int:
-    started_at = time.time()
-    args = parse_args()
+class Graph(NamedTuple):
+    features: list
+    layers: list
+    sources: list
+    media: list
+    relations: list
+    rejected: list
+    warnings: list
+    errors: list
 
-    if args.self_test:
-        return run_self_test()
 
-    token = os.getenv("AIRTABLE_TOKEN")
-    base = args.base or os.getenv("AIRTABLE_BASE")
-    table = args.table or os.getenv("AIRTABLE_TABLE")
-
-    dry_run = bool(args.dry_run)
-    if not dry_run and (not token or not base or not table):
-        dry_run = True
-        print("Не заданы AIRTABLE_TOKEN/AIRTABLE_BASE/AIRTABLE_TABLE — включён dry-run.")
-
-    if not dry_run and not REQUESTS_AVAILABLE:
-        print("Не найден модуль 'requests'. Установите его: pip install requests", file=sys.stderr)
-        return 1
-
-    out_dir = Path(args.out_dir)
-    # В dry-run пишем в _test_* файлы, чтобы не затирать рабочие данные.
-    prefix = "_test_" if dry_run else ""
-    raw_path = out_dir / f"{prefix}features.json"
-    geojson_path = out_dir / f"{prefix}features.geojson"
-    id_aliases_path = out_dir / f"{prefix}id_aliases.json"
-    id_aliases_seed_path = out_dir / "id_aliases.json"
-    rejected_path = out_dir / f"{prefix}rejected.json"
-    layers_path = out_dir / f"{prefix}layers.json"
-    sources_path = out_dir / f"{prefix}sources.json"
-    media_path = out_dir / f"{prefix}media.json"
-    relations_path = out_dir / f"{prefix}relations.json"
-    validation_report_path = out_dir / f"{prefix}validation_report.json"
-    export_meta_path = out_dir / f"{prefix}export_meta.json"
-    content_profile_path = out_dir / f"{prefix}content_profile.json"
-    error_log_path = out_dir / f"{prefix}export_errors.log"
-
-    records: List[Dict[str, Any]]
-    layer_records: List[Dict[str, Any]]
-    source_records: List[Dict[str, Any]]
-    media_records: List[Dict[str, Any]]
-    feature_source_records: List[Dict[str, Any]]
-    feature_media_records: List[Dict[str, Any]]
-    relation_records: List[Dict[str, Any]]
-    relation_source_records: List[Dict[str, Any]]
-    try:
-        if dry_run:
-            records = generate_mock_records()
-            layer_records = generate_mock_layers_records()
-            source_records = generate_mock_sources_records()
-            media_records = generate_mock_media_records()
-            feature_source_records = generate_mock_feature_sources_records()
-            feature_media_records = generate_mock_feature_media_records()
-            relation_records = generate_mock_relations_records()
-            relation_source_records = generate_mock_relation_sources_records()
-            if args.max_records is not None:
-                records = records[: args.max_records]
-            print("Dry-run: mock data generated")
-        else:
-            assert token is not None and base is not None and table is not None
-            records = fetch_airtable_records(token, base, table, args.max_records)
-            layer_records = fetch_airtable_records(token, base, LAYERS_TABLE_NAME, None)
-            source_records = fetch_airtable_records(token, base, SOURCES_TABLE_NAME, None)
-            media_records = fetch_airtable_records(token, base, MEDIA_TABLE_NAME, None)
-            feature_source_records = fetch_airtable_records(token, base, FEATURE_SOURCES_TABLE_NAME, None)
-            feature_media_records = fetch_airtable_records(token, base, FEATURE_MEDIA_TABLE_NAME, None)
-            relation_records = fetch_airtable_records(token, base, RELATIONS_TABLE_NAME, None)
-            relation_source_records = fetch_airtable_records(token, base, RELATION_SOURCES_TABLE_NAME, None)
-    except PermissionError as exc:
-        print(str(exc), file=sys.stderr)
-        return 2
-    except RuntimeError as exc:
-        print(f"Критическая ошибка: {exc}", file=sys.stderr)
-        return 1
-    except Exception as exc:  # noqa: BLE001
-        print(f"Непредвиденная ошибка: {exc}", file=sys.stderr)
-        return 1
-
-    print(f"Загружено Features: {len(records)}")
-    print(f"Загружено Layers: {len(layer_records)}")
-    print(f"Загружено Sources: {len(source_records)}")
-    print(f"Загружено Media: {len(media_records)}")
-    print(f"Загружено FeatureSources: {len(feature_source_records)}")
-    print(f"Загружено FeatureMedia: {len(feature_media_records)}")
-    print(f"Загружено Relations: {len(relation_records)}")
-    print(f"Загружено RelationSources: {len(relation_source_records)}")
-
+def prepare_graph(snapshot: pilot.Snapshot, include_inactive: bool = False) -> Graph:
+    """Use the original ETL rules for both scopes, without any file writes."""
+    (records, layer_records, source_records, media_records, feature_source_records,
+     feature_media_records, relation_records, relation_source_records) = snapshot
     warnings: List[Dict[str, Any]] = []
     errors: List[Dict[str, Any]] = []
     candidate_records: List[Dict[str, Any]] = []
@@ -2135,7 +2068,7 @@ def main() -> int:
         mapped["etl_status"] = "pending"
         mapped["etl_error"] = None
 
-        if not args.include_inactive and mapped.get("is_active") is False:
+        if not include_inactive and mapped.get("is_active") is False:
             mapped["etl_status"] = "rejected"
             mapped["etl_error"] = "inactive"
             rejected_features.append(
@@ -2263,14 +2196,159 @@ def main() -> int:
     warnings.extend(layer_warnings)
     warnings.extend(collect_semantic_quality_warnings(valid_features))
 
+    return Graph(valid_features, published_layers, reviewed_sources, reviewed_media,
+                 reviewed_relations, rejected_features, warnings, errors)
+
+
+def checked_features(graph: Graph, aliases: dict) -> dict:
+    geo = build_geojson_features(graph.features, graph.warnings, graph.errors, aliases)
+    if graph.errors or graph.rejected:
+        raise ValueError(f"{len(graph.errors)} errors, {len(graph.rejected)} rejected")
+    validate_graph(geo["features"], graph.layers, graph.sources, graph.media, graph.relations)
+    return geo
+
+
+def audit_catalog(snapshot: pilot.Snapshot) -> bool:
+    """Audit the shared graph. Only aggregate diagnostics may leave this scope."""
+    graph = prepare_graph(snapshot)
     try:
-        existing_id_aliases = load_id_aliases(id_aliases_seed_path)
-        id_aliases = build_id_aliases(valid_features, existing_id_aliases)
-    except (OSError, ValueError, json.JSONDecodeError) as exc:
-        print(f"Критическая ошибка id alias map: {exc}", file=sys.stderr)
+        checked_features(graph, {})
+    except ValueError:
+        print("::warning::Shared catalog failed integrity checks. "
+              f"Features={len(snapshot.features)}, rejected={len(graph.rejected)}, "
+              f"errors={aggregate_issues(graph.errors)}", file=sys.stderr)
+        return False
+    print(f"Shared catalog OK: features={len(graph.features)}, layers={len(graph.layers)}, "
+          f"sources={len(graph.sources)}, media={len(graph.media)}, relations={len(graph.relations)}, "
+          f"warnings={aggregate_issues(graph.warnings)}")
+    return True
+
+
+def main() -> int:
+    started_at = time.time()
+    args = parse_args()
+
+    if args.self_test:
+        return run_self_test()
+
+    token = os.getenv("AIRTABLE_TOKEN")
+    base = args.base or os.getenv("AIRTABLE_BASE")
+    table = args.table or os.getenv("AIRTABLE_TABLE")
+
+    dry_run = bool(args.dry_run)
+    if not dry_run and (not token or not base or not table):
+        dry_run = True
+        print("Не заданы AIRTABLE_TOKEN/AIRTABLE_BASE/AIRTABLE_TABLE — включён dry-run.")
+
+    if args.check_catalog and (dry_run or args.commit):
+        print("Catalog audit requires Airtable credentials and cannot commit.", file=sys.stderr)
+        return 1
+    if not dry_run and (args.max_records is not None or args.include_inactive):
+        print("Partial or inactive exports cannot establish pilot membership.", file=sys.stderr)
         return 1
 
-    geojson = build_geojson_features(valid_features, warnings, errors, id_aliases["aliases"])
+    if not dry_run and not REQUESTS_AVAILABLE:
+        print("Не найден модуль 'requests'. Установите его: pip install requests", file=sys.stderr)
+        return 1
+
+    out_dir = Path(args.out_dir)
+    # В dry-run пишем в _test_* файлы, чтобы не затирать рабочие данные.
+    prefix = "_test_" if dry_run else ""
+    raw_path = out_dir / f"{prefix}features.json"
+    geojson_path = out_dir / f"{prefix}features.geojson"
+    id_aliases_path = out_dir / f"{prefix}id_aliases.json"
+    id_aliases_seed_path = out_dir / "id_aliases.json"
+    rejected_path = out_dir / f"{prefix}rejected.json"
+    layers_path = out_dir / f"{prefix}layers.json"
+    sources_path = out_dir / f"{prefix}sources.json"
+    media_path = out_dir / f"{prefix}media.json"
+    relations_path = out_dir / f"{prefix}relations.json"
+    validation_report_path = out_dir / f"{prefix}validation_report.json"
+    export_meta_path = out_dir / f"{prefix}export_meta.json"
+    content_profile_path = out_dir / f"{prefix}content_profile.json"
+    error_log_path = out_dir / f"{prefix}export_errors.log"
+
+    records: List[Dict[str, Any]]
+    layer_records: List[Dict[str, Any]]
+    source_records: List[Dict[str, Any]]
+    media_records: List[Dict[str, Any]]
+    feature_source_records: List[Dict[str, Any]]
+    feature_media_records: List[Dict[str, Any]]
+    relation_records: List[Dict[str, Any]]
+    relation_source_records: List[Dict[str, Any]]
+    try:
+        if dry_run:
+            records = generate_mock_records()
+            layer_records = generate_mock_layers_records()
+            source_records = generate_mock_sources_records()
+            media_records = generate_mock_media_records()
+            feature_source_records = generate_mock_feature_sources_records()
+            feature_media_records = generate_mock_feature_media_records()
+            relation_records = generate_mock_relations_records()
+            relation_source_records = generate_mock_relation_sources_records()
+            if args.max_records is not None:
+                records = records[: args.max_records]
+            print("Dry-run: mock data generated")
+        else:
+            assert token is not None and base is not None and table is not None
+            records = fetch_airtable_records(token, base, table, args.max_records)
+            layer_records = fetch_airtable_records(token, base, LAYERS_TABLE_NAME, None)
+            source_records = fetch_airtable_records(token, base, SOURCES_TABLE_NAME, None)
+            media_records = fetch_airtable_records(token, base, MEDIA_TABLE_NAME, None)
+            feature_source_records = fetch_airtable_records(token, base, FEATURE_SOURCES_TABLE_NAME, None)
+            feature_media_records = fetch_airtable_records(token, base, FEATURE_MEDIA_TABLE_NAME, None)
+            relation_records = fetch_airtable_records(token, base, RELATIONS_TABLE_NAME, None)
+            relation_source_records = fetch_airtable_records(token, base, RELATION_SOURCES_TABLE_NAME, None)
+    except PermissionError as exc:
+        print(str(exc), file=sys.stderr)
+        return 2
+    except RuntimeError as exc:
+        print(f"Критическая ошибка: {exc}", file=sys.stderr)
+        return 1
+    except Exception as exc:  # noqa: BLE001
+        print(f"Непредвиденная ошибка: {exc}", file=sys.stderr)
+        return 1
+
+    print(f"Загружено Features: {len(records)}")
+    print(f"Загружено Layers: {len(layer_records)}")
+    print(f"Загружено Sources: {len(source_records)}")
+    print(f"Загружено Media: {len(media_records)}")
+    print(f"Загружено FeatureSources: {len(feature_source_records)}")
+    print(f"Загружено FeatureMedia: {len(feature_media_records)}")
+    print(f"Загружено Relations: {len(relation_records)}")
+    print(f"Загружено RelationSources: {len(relation_source_records)}")
+
+    snapshot = pilot.Snapshot(records, layer_records, source_records, media_records,
+                              feature_source_records, feature_media_records,
+                              relation_records, relation_source_records)
+    try:
+        existing_id_aliases = load_id_aliases(id_aliases_seed_path)
+        if not dry_run:
+            catalog_ok = audit_catalog(snapshot)
+            if args.check_catalog:
+                return 0 if catalog_ok else 1
+            members = pilot.load_members()
+            snapshot = pilot.project(snapshot, members)
+            existing_id_aliases["aliases"] = {
+                alias: target for alias, target in existing_id_aliases["aliases"].items()
+                if target in members
+            }
+        graph = prepare_graph(snapshot, args.include_inactive)
+        id_aliases = build_id_aliases(graph.features, existing_id_aliases)
+        if dry_run:
+            geojson = build_geojson_features(graph.features, graph.warnings, graph.errors, id_aliases["aliases"])
+        else:
+            geojson = checked_features(graph, id_aliases["aliases"])
+            if {r["id"] for r in geojson["features"]} != members:
+                raise ValueError("Incomplete pilot projection")
+    except (OSError, ValueError) as exc:
+        print(f"Export blocked: {exc}", file=sys.stderr)
+        return 1
+
+    (records, layer_records, source_records, media_records, feature_source_records,
+     feature_media_records, relation_records, relation_source_records) = snapshot
+    (valid_features, published_layers, reviewed_sources, reviewed_media,
+     reviewed_relations, rejected_features, warnings, errors) = graph
     total_records = len(records)
     exported_records = len(valid_features)
     geojson_records = len(geojson["features"])
@@ -2327,6 +2405,10 @@ def main() -> int:
         relations=reviewed_relations,
         semantic_status=semantic_status,
     )
+
+    if not dry_run and not content_profile["readiness"]["passed"]:
+        print("Pilot criteria failed:", content_profile["readiness"]["failed_check_ids"], file=sys.stderr)
+        return 1
 
     try:
         write_json(raw_path, records)
@@ -2385,27 +2467,3 @@ def main() -> int:
 
 if __name__ == "__main__":
     sys.exit(main())
-
-# --- Пример запуска ---
-# AIRTABLE_TOKEN=pat_xxx AIRTABLE_BASE=appHmf8ubeUF9 AIRTABLE_TABLE=Features python3 scripts/export_airtable.py
-# python3 scripts/export_airtable.py --dry-run --out-dir data --max-records 20
-#
-# --- Чеклист после запуска ---
-# 1) Созданы data/features.json, data/features.geojson, data/layers.json, data/export_meta.json (или data/_test_* в dry-run).
-# 2) В data/*export_errors.log есть JSON Lines с ключами record_id/field/error/value.
-# 3) features.geojson имеет influence_radius_km и has_geometry в properties.
-# 4) В выводе есть строка: Успешно: N | Ошибок: M | Source total: T.
-#
-# --- Как тестировать ---
-# 1) Dry-run:
-#    python scripts/export_airtable.py --dry-run --out-dir data --max-records 5
-#    Проверить: data/_test_features.geojson, data/_test_export_meta.json, data/_test_export_errors.log
-# 2) С реальным Airtable (если есть env):
-#    AIRTABLE_TOKEN=... AIRTABLE_BASE=... python scripts/export_airtable.py --out-dir data --max-records 50
-#    Проверить: data/features.geojson, data/export_meta.json и вывод "Успешно: ..."
-# 3) Проверить, что features.geojson.features[*].properties содержит поля:
-#    - influence_radius_km
-#    - has_geometry
-# 4) Проверить флаг --include-inactive:
-#    а) по умолчанию: записи с is_active=False пропускаются
-#    б) с --include-inactive: экспортируются все записи
