@@ -12,6 +12,42 @@
     "content_license": null
   },
   {
+    "id": "src_alhambra_carlos_v",
+    "source_record_id": "recyu3A55Q1Xd7SBa",
+    "url": "https://www.alhambra-patronato.es/edificios-lugares/palacio-de-carlos-v",
+    "bibliographic_locator": "Pedro Machuca, columnata alta, recuperación del edificio",
+    "title": "Palacio de Carlos V",
+    "author_or_organization": "Patronato de la Alhambra y Generalife",
+    "source_type": "institutional",
+    "accessed_at": "2026-12-19",
+    "review_status": "reviewed",
+    "content_license": null
+  },
+  {
+    "id": "src_alhambra_granada",
+    "source_record_id": "recUBlVEotX92bryd",
+    "url": "https://www.alhambra-patronato.es/wp-content/uploads/2021/06/Guerra-de-Granada_cap1_Principio-del-fin_2.pdf#page=1",
+    "bibliographic_locator": "Cap. 1, p. 1, 2 de enero de 1492",
+    "title": "La Guerra de Granada — El principio del fin",
+    "author_or_organization": "Patronato de la Alhambra y Generalife",
+    "source_type": "institutional",
+    "accessed_at": "2026-12-19",
+    "review_status": "reviewed",
+    "content_license": null
+  },
+  {
+    "id": "src_alhambra_leones",
+    "source_record_id": "reccaIWIaP0OhTg84",
+    "url": "https://www.alhambra-patronato.es/edificios-lugares/patio-de-los-leones",
+    "bibliographic_locator": "Muhammad V, segundo mandato",
+    "title": "Patio de los Leones",
+    "author_or_organization": "Patronato de la Alhambra y Generalife",
+    "source_type": "institutional",
+    "accessed_at": "2026-12-19",
+    "review_status": "reviewed",
+    "content_license": null
+  },
+  {
     "id": "src_alhambra_martin_2019",
     "source_record_id": "rec0JBznaFfadWizh",
     "url": "https://cuadernosdelaalhambra.alhambra-patronato.es/index.php/cdalhambra/article/download/2/10/#page=8",
@@ -20,6 +56,18 @@
     "author_or_organization": "Adelaida Martín Martín",
     "source_type": "reference",
     "accessed_at": "2026-12-17",
+    "review_status": "reviewed",
+    "content_license": null
+  },
+  {
+    "id": "src_alhambra_plano",
+    "source_record_id": "recVN7if2mXf1UO5x",
+    "url": "https://www.alhambra-patronato.es/wp-content/uploads/2021/03/plano-alhambra.pdf#page=1",
+    "bibliographic_locator": "Cronología, 1238",
+    "title": "Plano de la Alhambra y el Generalife",
+    "author_or_organization": "Patronato de la Alhambra y Generalife",
+    "source_type": "institutional",
+    "accessed_at": "2026-12-19",
     "review_status": "reviewed",
     "content_license": null
   },
@@ -84,6 +132,18 @@
     "content_license": null
   },
   {
+    "id": "src_bauhaus_dessau_building",
+    "source_record_id": "rec9fWZu2j0kYUg3z",
+    "url": "https://bauhaus-dessau.de/en/venues/bauhaus-building/",
+    "bibliographic_locator": "Building history, 4 December 1926",
+    "title": "Bauhaus Building",
+    "author_or_organization": "Stiftung Bauhaus Dessau",
+    "source_type": "institutional",
+    "accessed_at": "2026-12-19",
+    "review_status": "reviewed",
+    "content_license": null
+  },
+  {
     "id": "src_bauhaus_dessau_unesco",
     "source_record_id": "recjsPk15rTg6yK6u",
     "url": "https://whc.unesco.org/en/list/729/",
@@ -108,6 +168,42 @@
     "content_license": null
   },
   {
+    "id": "src_bourges_merimee",
+    "source_record_id": "recLASo1T06fBVbuG",
+    "url": "https://pop.culture.gouv.fr/notice/merimee/PA00096656",
+    "bibliographic_locator": "POP, Mérimée, PA00096656",
+    "title": "Cathédrale Saint-Étienne",
+    "author_or_organization": "Ministère de la Culture",
+    "source_type": "institutional",
+    "accessed_at": "2026-12-19",
+    "review_status": "reviewed",
+    "content_license": null
+  },
+  {
+    "id": "src_bourges_plan_2020",
+    "source_record_id": "recXcCMn8mcReMvQx",
+    "url": "https://whc.unesco.org/document/190948#page=15",
+    "bibliographic_locator": "Chronologie, p. 15–16",
+    "title": "Cathédrale de Bourges — Plan de gestion 2020–2024",
+    "author_or_organization": "Cathédrale de Bourges · Centre du patrimoine mondial de l’UNESCO",
+    "source_type": "institutional",
+    "accessed_at": "2026-12-19",
+    "review_status": "reviewed",
+    "content_license": null
+  },
+  {
+    "id": "src_bourges_wikidata",
+    "source_record_id": "recM7LSIeuYQbZZGy",
+    "url": "https://www.wikidata.org/wiki/Q207985",
+    "bibliographic_locator": "Q207985, P625",
+    "title": "Bourges Cathedral (Q207985)",
+    "author_or_organization": "Wikidata",
+    "source_type": "reference",
+    "accessed_at": "2026-12-19",
+    "review_status": "reviewed",
+    "content_license": null
+  },
+  {
     "id": "src_brunelleschi_dome_opera_duomo",
     "source_record_id": "recZGIZTChsmodwnn",
     "url": "https://duomo.firenze.it/en/discover/dome",
@@ -116,6 +212,18 @@
     "author_or_organization": "Opera di Santa Maria del Fiore",
     "source_type": "official",
     "accessed_at": "2026-07-22",
+    "review_status": "reviewed",
+    "content_license": null
+  },
+  {
+    "id": "src_burj_khalifa_milestones",
+    "source_record_id": "recxtXfVnKNqRqSoP",
+    "url": "https://www.burjkhalifa.ae/en/assets/FACT-SHEET.pdf#page=5",
+    "bibliographic_locator": "p. 5, Milestones",
+    "title": "Burj Khalifa — Fact Sheet",
+    "author_or_organization": "Emaar Properties",
+    "source_type": "institutional",
+    "accessed_at": "2026-12-19",
     "review_status": "reviewed",
     "content_license": null
   },
@@ -180,6 +288,18 @@
     "content_license": null
   },
   {
+    "id": "src_canterbury_learning_fire",
+    "source_record_id": "recBpnIKj39ClQbAS",
+    "url": "https://learning.canterbury-cathedral.org/how-did-they-build-that/building-the-cathedral/",
+    "bibliographic_locator": "Building the Cathedral, fire of 1174",
+    "title": "Building the Cathedral",
+    "author_or_organization": "Canterbury Cathedral",
+    "source_type": "institutional",
+    "accessed_at": "2026-12-19",
+    "review_status": "reviewed",
+    "content_license": null
+  },
+  {
     "id": "src_casa_batllo_historia",
     "source_record_id": "recy0l7fJhVjiAY5N",
     "url": "https://www.casabatllo.es/en/antoni-gaudi/casa-batllo/history/",
@@ -224,6 +344,18 @@
     "author_or_organization": "Cathédrale Notre-Dame de Chartres",
     "source_type": "institutional",
     "accessed_at": "2026-12-17",
+    "review_status": "reviewed",
+    "content_license": null
+  },
+  {
+    "id": "src_chartres_millenaire",
+    "source_record_id": "recF8tOwsX1PJYnvz",
+    "url": "https://www.cathedrale-chartres.org/wp-content/uploads/2024/09/Dossier-de-presse-Millenaire.pdf",
+    "bibliographic_locator": "p. 10, Les grandes dates de l’histoire de la cathédrale, 1507–1513",
+    "title": "Dossier de presse — Millénaire de la cathédrale",
+    "author_or_organization": "Cathédrale Notre-Dame de Chartres",
+    "source_type": "institutional",
+    "accessed_at": "2026-12-19",
     "review_status": "reviewed",
     "content_license": null
   },
@@ -296,6 +428,18 @@
     "author_or_organization": "Kölner Dombauhütte",
     "source_type": "institutional",
     "accessed_at": "2026-12-17",
+    "review_status": "reviewed",
+    "content_license": null
+  },
+  {
+    "id": "src_cologne_dombaumeister",
+    "source_record_id": "reca3ZdlIE5w2dyep",
+    "url": "https://www.dombaumeisterev.de/en/cathedral/cologne-cathedral",
+    "bibliographic_locator": "Building History, paragraph 2",
+    "title": "Cologne cathedral",
+    "author_or_organization": "Dombaumeister e.V.",
+    "source_type": "institutional",
+    "accessed_at": "2026-12-19",
     "review_status": "reviewed",
     "content_license": null
   },
@@ -396,6 +540,18 @@
     "content_license": null
   },
   {
+    "id": "src_erechtheion_node_1292",
+    "source_record_id": "recsWd0TA7Lcu0Ibz",
+    "url": "https://www.theacropolismuseum.gr/en/node/1292",
+    "bibliographic_locator": "Node 1292, historical description, 421–406 BC",
+    "title": "Erechtheion’s",
+    "author_or_organization": "Acropolis Museum",
+    "source_type": "institutional",
+    "accessed_at": "2026-12-19",
+    "review_status": "reviewed",
+    "content_license": null
+  },
+  {
     "id": "src_erechtheion_ysma",
     "source_record_id": "reclQ2zuC64RKxyEb",
     "url": "https://www.ysma.gr/en/monuments/erechtheion/",
@@ -480,6 +636,30 @@
     "content_license": null
   },
   {
+    "id": "src_jmberlin_completion",
+    "source_record_id": "recFh16eEyikS6hO3",
+    "url": "https://objekte.jmberlin.de/gobject/jmb-obj-509878",
+    "bibliographic_locator": "Sammlung online, jmb-obj-509878, Fertigstellung und Eröffnung des Libeskind-Baus",
+    "title": "Druckerzeugnisse zu Veranstaltungen des Jüdischen Museums Berlin 1999",
+    "author_or_organization": "Jüdisches Museum Berlin",
+    "source_type": "institutional",
+    "accessed_at": "2026-12-19",
+    "review_status": "reviewed",
+    "content_license": null
+  },
+  {
+    "id": "src_jmberlin_cornerstone",
+    "source_record_id": "rechE4ONV5OrPYux5",
+    "url": "https://www.jmberlin.de/en/objects-from-our-museums-history-1",
+    "bibliographic_locator": "1971–1992, laying of the cornerstone",
+    "title": "Objects from Our Museum’s History",
+    "author_or_organization": "Jüdisches Museum Berlin",
+    "source_type": "institutional",
+    "accessed_at": "2026-12-19",
+    "review_status": "reviewed",
+    "content_license": null
+  },
+  {
     "id": "src_jmberlin_libeskind_design",
     "source_record_id": "rec2dF9BCvTp30UB2",
     "url": "https://www.jmberlin.de/sites/default/files/media/documents/07_architektur_gestaltung_nda_en_ba.pdf",
@@ -548,6 +728,18 @@
     "author_or_organization": "ICOMOS",
     "source_type": "institutional",
     "accessed_at": "2026-12-17",
+    "review_status": "reviewed",
+    "content_license": null
+  },
+  {
+    "id": "src_maison_carree_icomos_2023",
+    "source_record_id": "recBjRt8W3p31EbUg",
+    "url": "https://whc.unesco.org/archive/2023/whc23-45com-inf8B1-en.pdf#page=611",
+    "bibliographic_locator": "WHC/23/45.COM/INF.8B1, p. 611, Maison Carrée, Description and history",
+    "title": "ICOMOS Evaluations of nominations of cultural and mixed properties to the World Heritage List",
+    "author_or_organization": "ICOMOS",
+    "source_type": "institutional",
+    "accessed_at": "2026-12-19",
     "review_status": "reviewed",
     "content_license": null
   },
@@ -684,6 +876,30 @@
     "content_license": null
   },
   {
+    "id": "src_paris_pantheon_dossier",
+    "source_record_id": "recWjMq1uvcBTVu3w",
+    "url": "https://www.paris-pantheon.fr/var/cmn_inter/storage/original/application/f3d0175024ca9879253b4d90354c0807.pdf#page=2",
+    "bibliographic_locator": "p. 2, repères chronologiques, 1764 et 1790",
+    "title": "Panthéon — dossier enseignant",
+    "author_or_organization": "Centre des monuments nationaux",
+    "source_type": "institutional",
+    "accessed_at": "2026-12-19",
+    "review_status": "reviewed",
+    "content_license": null
+  },
+  {
+    "id": "src_paris_pantheon_history",
+    "source_record_id": "rec4Bw0e2TJEfXR9Y",
+    "url": "https://www.paris-pantheon.fr/decouvrir/histoire-du-pantheon",
+    "bibliographic_locator": "Mirabeau, 1791 et funérailles de Victor Hugo, 1885",
+    "title": "Histoire du Panthéon",
+    "author_or_organization": "Centre des monuments nationaux",
+    "source_type": "institutional",
+    "accessed_at": "2026-12-19",
+    "review_status": "reviewed",
+    "content_license": null
+  },
+  {
     "id": "src_park_hill_brutalism_historic_england",
     "source_record_id": "recML23esScW14Ybp",
     "url": "https://historicengland.org.uk/advice/planning/housing/heritage-works-for-housing/process/stakeholder-engagement/",
@@ -752,6 +968,18 @@
     "author_or_organization": "Centre national d’art et de culture Georges-Pompidou",
     "source_type": "institutional",
     "accessed_at": "2026-12-17",
+    "review_status": "reviewed",
+    "content_license": null
+  },
+  {
+    "id": "src_pompidou_structure",
+    "source_record_id": "recKOSl4zhhQehHOJ",
+    "url": "https://www.centrepompidou.fr/fr/offre-aux-professionnels/enseignants/dossiers-ressources-sur-lart/larchitecture-du-centre-pompidou/structure-et-modules",
+    "bibliographic_locator": "Photographies du chantier, excavation et poutres maîtresses",
+    "title": "Structure et modules",
+    "author_or_organization": "Centre Pompidou",
+    "source_type": "institutional",
+    "accessed_at": "2026-12-19",
     "review_status": "reviewed",
     "content_license": null
   },
@@ -1104,6 +1332,42 @@
     "content_license": null
   },
   {
+    "id": "src_sydney_construction",
+    "source_record_id": "recS0HGNBigG88TNk",
+    "url": "https://www.sydneyoperahouse.com/our-story/construction-begins",
+    "bibliographic_locator": "Ceremony of 2 March 1959 and completion of Stage One",
+    "title": "Construction begins",
+    "author_or_organization": "Sydney Opera House",
+    "source_type": "institutional",
+    "accessed_at": "2026-12-19",
+    "review_status": "reviewed",
+    "content_license": null
+  },
+  {
+    "id": "src_sydney_nomination_166rev",
+    "source_record_id": "reccZmTco6XYNuSqH",
+    "url": "https://whc.unesco.org/uploads/nominations/166rev.pdf",
+    "bibliographic_locator": "Nomination 166rev, History and development, Stages 1–3 and Historical Timeline",
+    "title": "Sydney Opera House — World Heritage nomination",
+    "author_or_organization": "Australian Government · UNESCO World Heritage Centre",
+    "source_type": "institutional",
+    "accessed_at": "2026-12-19",
+    "review_status": "reviewed",
+    "content_license": null
+  },
+  {
+    "id": "src_sydney_opening_1973",
+    "source_record_id": "rec6RveVC5GAtwQ6l",
+    "url": "https://www.sydneyoperahouse.com/our-story/50-years-extraordinary-moments",
+    "bibliographic_locator": "Opening of the Opera House, 20 October 1973",
+    "title": "50 years of extraordinary moments",
+    "author_or_organization": "Sydney Opera House",
+    "source_type": "institutional",
+    "accessed_at": "2026-12-19",
+    "review_status": "reviewed",
+    "content_license": null
+  },
+  {
     "id": "src_sydney_opera_house_unesco",
     "source_record_id": "recm3kwKQRSa5nnIe",
     "url": "https://whc.unesco.org/en/list/166/",
@@ -1128,6 +1392,54 @@
     "content_license": null
   },
   {
+    "id": "src_taj_mahal_asi",
+    "source_record_id": "rec9b2FBjPBleyR6U",
+    "url": "https://www.asi.nic.in/pages/WorldHeritageAgra",
+    "bibliographic_locator": "World Heritage Sites, Agra, Taj Mahal",
+    "title": "Taj Mahal, Agra",
+    "author_or_organization": "Archaeological Survey of India",
+    "source_type": "institutional",
+    "accessed_at": "2026-12-19",
+    "review_status": "reviewed",
+    "content_license": null
+  },
+  {
+    "id": "src_taj_mahal_unesco",
+    "source_record_id": "recpO9ykY7hbDzaFE",
+    "url": "https://whc.unesco.org/en/list/252/",
+    "bibliographic_locator": "List 252, Description and Outstanding Universal Value, Brief synthesis §1",
+    "title": "Taj Mahal",
+    "author_or_organization": "UNESCO World Heritage Centre",
+    "source_type": "institutional",
+    "accessed_at": "2026-12-19",
+    "review_status": "reviewed",
+    "content_license": null
+  },
+  {
+    "id": "src_taj_mahal_up",
+    "source_record_id": "recjwy2Fky8LLyqmx",
+    "url": "https://tajmahal.gov.in/creation-history-of-taj-mahal.aspx",
+    "bibliographic_locator": "History, paragraph on the principal mausoleum and outlying buildings",
+    "title": "Creation History of Taj Mahal",
+    "author_or_organization": "Department of Tourism, Government of Uttar Pradesh",
+    "source_type": "institutional",
+    "accessed_at": "2026-12-19",
+    "review_status": "reviewed",
+    "content_license": null
+  },
+  {
+    "id": "src_taj_mahal_wikidata",
+    "source_record_id": "rec5GOual6OOojdzE",
+    "url": "https://www.wikidata.org/wiki/Q9141",
+    "bibliographic_locator": "Q9141, P625",
+    "title": "Taj Mahal (Q9141)",
+    "author_or_organization": "Wikidata",
+    "source_type": "reference",
+    "accessed_at": "2026-12-19",
+    "review_status": "reviewed",
+    "content_license": null
+  },
+  {
     "id": "src_ur_penn_museum_1090",
     "source_record_id": "recUtkAnjQg8jflTU",
     "url": "https://collections.penn.museum/collections/videos/video/1090",
@@ -1136,6 +1448,18 @@
     "author_or_organization": "Penn Museum",
     "source_type": "institutional",
     "accessed_at": "2026-12-17",
+    "review_status": "reviewed",
+    "content_license": null
+  },
+  {
+    "id": "src_ur_smarthistory",
+    "source_record_id": "recapHeozCRU7Agid",
+    "url": "https://smarthistory.org/ziggurat-of-ur/",
+    "bibliographic_locator": "Artwork Details and caption, c. 2100 B.C.E.",
+    "title": "Ziggurat of Ur",
+    "author_or_organization": "Senta German · Smarthistory",
+    "source_type": "institutional",
+    "accessed_at": "2026-12-19",
     "review_status": "reviewed",
     "content_license": null
   },
@@ -1164,6 +1488,18 @@
     "content_license": null
   },
   {
+    "id": "src_versailles_chapel",
+    "source_record_id": "recjt8r541tmPtQzR",
+    "url": "https://en.chateauversailles.fr/discover/estate/palace/royal-chapel",
+    "bibliographic_locator": "The design and completion of the Royal Chapel",
+    "title": "The Royal Chapel",
+    "author_or_organization": "Château de Versailles",
+    "source_type": "institutional",
+    "accessed_at": "2026-12-19",
+    "review_status": "reviewed",
+    "content_license": null
+  },
+  {
     "id": "src_versailles_glaces",
     "source_record_id": "rec2uCzyhqrx99wAa",
     "url": "https://www.chateauversailles.fr/decouvrir/domaine/chateau/galerie-glaces",
@@ -1172,6 +1508,30 @@
     "author_or_organization": "Château de Versailles",
     "source_type": "institutional",
     "accessed_at": "2026-12-17",
+    "review_status": "reviewed",
+    "content_license": null
+  },
+  {
+    "id": "src_versailles_history",
+    "source_record_id": "reczZYr6mRMCM1gmL",
+    "url": "https://en.chateauversailles.fr/discover/history",
+    "bibliographic_locator": "Louis XIII and the origins of Versailles",
+    "title": "The history of the Palace of Versailles",
+    "author_or_organization": "Château de Versailles",
+    "source_type": "institutional",
+    "accessed_at": "2026-12-19",
+    "review_status": "reviewed",
+    "content_license": null
+  },
+  {
+    "id": "src_versailles_residence",
+    "source_record_id": "rec7xrpUfxY5vYi4Q",
+    "url": "https://en.chateauversailles.fr/royal-silks-europe/palace-versailles",
+    "bibliographic_locator": "Royal Silks, Royal Residence, opening paragraph",
+    "title": "Palace of Versailles",
+    "author_or_organization": "Château de Versailles",
+    "source_type": "institutional",
+    "accessed_at": "2026-12-19",
     "review_status": "reviewed",
     "content_license": null
   },

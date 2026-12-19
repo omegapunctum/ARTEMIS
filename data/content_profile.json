@@ -42,8 +42,8 @@
     "reference_research_slices": "5-10"
   },
   "actual": {
-    "features": 38,
-    "published_layers": 19,
+    "features": 40,
+    "published_layers": 20,
     "comparison_cohorts": 6,
     "cohorts": [
       {
@@ -56,7 +56,7 @@
       },
       {
         "layer_id": "gothic_europe",
-        "feature_count": 9
+        "feature_count": 10
       },
       {
         "layer_id": "modernism_global",
@@ -71,21 +71,21 @@
         "feature_count": 3
       }
     ],
-    "singleton_layers": 12,
-    "reviewed_sources": 103,
-    "reviewed_media": 35,
+    "singleton_layers": 13,
+    "reviewed_sources": 133,
+    "reviewed_media": 37,
     "reviewed_relations": 12,
     "relation_connected_features": 17,
-    "relation_connected_feature_ratio": 0.4474,
+    "relation_connected_feature_ratio": 0.425,
     "feature_source_coverage": {
-      "covered": 38,
-      "total": 38,
+      "covered": 40,
+      "total": 40,
       "ratio": 1.0
     },
     "primary_media_coverage": {
-      "covered": 35,
-      "total": 38,
-      "ratio": 0.9211
+      "covered": 37,
+      "total": 40,
+      "ratio": 0.925
     },
     "relation_evidence_coverage": {
       "covered": 12,
@@ -104,7 +104,7 @@
       {
         "id": "features",
         "passed": true,
-        "current": 38,
+        "current": 40,
         "requirement": "30-40"
       },
       {
@@ -128,7 +128,7 @@
       {
         "id": "primary_media_coverage",
         "passed": true,
-        "current": 0.9211,
+        "current": 0.925,
         "requirement": ">=90%"
       },
       {

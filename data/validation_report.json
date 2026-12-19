@@ -1,11 +1,11 @@
 {
   "schema_version": 2,
   "status": "ready_with_warnings",
-  "total_records": 38,
-  "valid_records": 38,
+  "total_records": 40,
+  "valid_records": 40,
   "skipped_records": 0,
   "blocking_errors_count": 0,
-  "warnings_count": 12,
+  "warnings_count": 11,
   "blocking_errors": [],
   "errors_count": 0,
   "warnings": [
@@ -100,17 +100,6 @@
         "start": -3100,
         "end": -1600,
         "span_years": 1500
-      }
-    },
-    {
-      "id": "<dataset>",
-      "record_id": "<dataset>",
-      "field": "tags",
-      "warning": "missing_classification_depth",
-      "reason": "missing_classification_depth",
-      "severity": "warning",
-      "value": {
-        "feature_count": 18
       }
     }
   ],

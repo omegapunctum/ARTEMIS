@@ -71,7 +71,12 @@
         "coordinates_confidence": "exact",
         "coordinates_source": "Britannica",
         "sequence_order": null,
-        "tags": [],
+        "tags": [
+          "architecture",
+          "ancient",
+          "pyramid",
+          "egypt"
+        ],
         "validated": true,
         "date_valid": true,
         "has_geometry": true
@@ -148,7 +153,13 @@
         "coordinates_confidence": "exact",
         "coordinates_source": "PBS",
         "sequence_order": null,
-        "tags": [],
+        "tags": [
+          "architecture",
+          "skyscraper",
+          "new_york",
+          "usa",
+          "20th_century"
+        ],
         "validated": true,
         "date_valid": true,
         "has_geometry": true
@@ -225,7 +236,13 @@
         "coordinates_confidence": "exact",
         "coordinates_source": "UNESCO",
         "sequence_order": null,
-        "tags": [],
+        "tags": [
+          "architecture",
+          "art_nouveau",
+          "gaudi",
+          "barcelona",
+          "spain"
+        ],
         "validated": true,
         "date_valid": true,
         "has_geometry": true
@@ -263,19 +280,46 @@
         "longitude": 2.1203,
         "latitude": 48.8048,
         "influence_radius_km": 15,
-        "title_short": "Резиденция «Короля-Солнца» и символ абсолютизма",
-        "description": "Грандиозный ансамбль с Зеркальной галереей и регулярными садами Ленотра. Модель барокко.",
+        "title_short": "Преобразование Версаля при Людовике XIV",
+        "description": "Людовик XIV расширил дворец своего отца и в 1682 году разместил здесь двор и правительство. Зеркальная галерея и Королевская капелла относятся к разным этапам этих работ. В 1715 году закончилось правление Людовика XIV.",
         "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a3/Versaillespanoraama2.jpg/1280px-Versaillespanoraama2.jpg",
         "source_url": "https://en.wikipedia.org/wiki/Palace_of_Versailles",
         "source_ids": [
+          "src_versailles_chapel",
           "src_versailles_glaces",
+          "src_versailles_history",
+          "src_versailles_residence",
           "src_versailles_wikipedia"
         ],
         "source_refs": [
           {
+            "source_id": "src_versailles_chapel",
+            "roles": [
+              "date_evidence",
+              "description_evidence"
+            ],
+            "is_primary": false
+          },
+          {
             "source_id": "src_versailles_glaces",
             "roles": [
               "date_evidence"
+            ],
+            "is_primary": false
+          },
+          {
+            "source_id": "src_versailles_history",
+            "roles": [
+              "date_evidence",
+              "description_evidence"
+            ],
+            "is_primary": false
+          },
+          {
+            "source_id": "src_versailles_residence",
+            "roles": [
+              "date_evidence",
+              "description_evidence"
             ],
             "is_primary": false
           },
@@ -302,7 +346,13 @@
         "coordinates_confidence": "exact",
         "coordinates_source": "UNESCO",
         "sequence_order": null,
-        "tags": [],
+        "tags": [
+          "architecture",
+          "baroque",
+          "palace",
+          "versailles",
+          "france"
+        ],
         "validated": true,
         "date_valid": true,
         "has_geometry": true
@@ -470,7 +520,14 @@
         "coordinates_confidence": "exact",
         "coordinates_source": "Dezeen",
         "sequence_order": null,
-        "tags": [],
+        "tags": [
+          "architecture",
+          "brutalism",
+          "theatre",
+          "concrete",
+          "london",
+          "england"
+        ],
         "validated": true,
         "date_valid": true,
         "has_geometry": true
@@ -633,7 +690,14 @@
         "coordinates_confidence": "exact",
         "coordinates_source": "UNESCO",
         "sequence_order": null,
-        "tags": [],
+        "tags": [
+          "architecture",
+          "byzantine",
+          "dome",
+          "justinian",
+          "istanbul",
+          "turkey"
+        ],
         "validated": true,
         "date_valid": true,
         "has_geometry": true
@@ -676,6 +740,7 @@
         "source_url": "https://www.theacropolismuseum.gr/en/other-monuments-periklean-building-programme/erechtheion",
         "source_ids": [
           "src_erechtheion_acropolis_museum",
+          "src_erechtheion_node_1292",
           "src_erechtheion_ysma"
         ],
         "source_refs": [
@@ -688,6 +753,13 @@
               "general_reference"
             ],
             "is_primary": true
+          },
+          {
+            "source_id": "src_erechtheion_node_1292",
+            "roles": [
+              "date_evidence"
+            ],
+            "is_primary": false
           },
           {
             "source_id": "src_erechtheion_ysma",
@@ -799,7 +871,15 @@
         "coordinates_confidence": "exact",
         "coordinates_source": "Saylor",
         "sequence_order": null,
-        "tags": [],
+        "tags": [
+          "architecture",
+          "ancient",
+          "temple",
+          "doric",
+          "greece",
+          "athens",
+          "acropolis"
+        ],
         "validated": true,
         "date_valid": true,
         "has_geometry": true
@@ -929,6 +1009,8 @@
         "source_url": "https://www.jmberlin.de/en/libeskind-building",
         "source_ids": [
           "src_jewish_museum_berlin_official",
+          "src_jmberlin_completion",
+          "src_jmberlin_cornerstone",
           "src_jmberlin_libeskind_design"
         ],
         "source_refs": [
@@ -938,6 +1020,20 @@
               "general_reference"
             ],
             "is_primary": true
+          },
+          {
+            "source_id": "src_jmberlin_completion",
+            "roles": [
+              "date_evidence"
+            ],
+            "is_primary": false
+          },
+          {
+            "source_id": "src_jmberlin_cornerstone",
+            "roles": [
+              "date_evidence"
+            ],
+            "is_primary": false
           },
           {
             "source_id": "src_jmberlin_libeskind_design",
@@ -962,7 +1058,14 @@
         "coordinates_confidence": "exact",
         "coordinates_source": "Official Site",
         "sequence_order": null,
-        "tags": [],
+        "tags": [
+          "architecture",
+          "museum",
+          "libeskind",
+          "deconstructivism",
+          "berlin",
+          "germany"
+        ],
         "validated": true,
         "date_valid": true,
         "has_geometry": true
@@ -1208,7 +1311,8 @@
         "source_ids": [
           "src_canterbury_bell_harry",
           "src_canterbury_cathedral_unesco",
-          "src_canterbury_kent_dke11095"
+          "src_canterbury_kent_dke11095",
+          "src_canterbury_learning_fire"
         ],
         "source_refs": [
           {
@@ -1230,6 +1334,13 @@
           },
           {
             "source_id": "src_canterbury_kent_dke11095",
+            "roles": [
+              "date_evidence"
+            ],
+            "is_primary": false
+          },
+          {
+            "source_id": "src_canterbury_learning_fire",
             "roles": [
               "date_evidence"
             ],
@@ -1303,11 +1414,19 @@
         "source_url": "https://whc.unesco.org/en/list/81/",
         "source_ids": [
           "src_chartres_dates",
+          "src_chartres_millenaire",
           "src_chartres_unesco"
         ],
         "source_refs": [
           {
             "source_id": "src_chartres_dates",
+            "roles": [
+              "date_evidence"
+            ],
+            "is_primary": false
+          },
+          {
+            "source_id": "src_chartres_millenaire",
             "roles": [
               "date_evidence"
             ],
@@ -1338,6 +1457,97 @@
         "source_license": "CC BY-SA",
         "coordinates_confidence": "exact",
         "coordinates_source": "UNESCO",
+        "sequence_order": null,
+        "tags": [
+          "architecture",
+          "gothic",
+          "cathedral",
+          "france"
+        ],
+        "validated": true,
+        "date_valid": true,
+        "has_geometry": true
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "7f9f8eaf-fe89-48dd-ba8c-d42985c494eb",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.3991666666666664,
+          47.08222222222223
+        ]
+      },
+      "properties": {
+        "id": "7f9f8eaf-fe89-48dd-ba8c-d42985c494eb",
+        "canonical_publish_id": "7f9f8eaf-fe89-48dd-ba8c-d42985c494eb",
+        "source_record_id": "recACyI6LNfXHLfEC",
+        "legacy_ids": [
+          "recACyI6LNfXHLfEC"
+        ],
+        "airtable_record_id": "recACyI6LNfXHLfEC",
+        "external_id": "Q207985",
+        "source_draft_id": null,
+        "origin_key": "Q207985",
+        "layer_id": "gothic_europe",
+        "layer_type": "architecture",
+        "name_ru": "Буржский собор",
+        "name_en": "Bourges Cathedral",
+        "date_start": "1195",
+        "date_construction_end": null,
+        "date_end": "1230",
+        "longitude": 2.3991666666666664,
+        "latitude": 47.08222222222223,
+        "influence_radius_km": null,
+        "title_short": "Возведение основных конструкций собора Святого Стефана",
+        "description": "В Бурже основные конструкции готического собора возвели за две строительные кампании. Собор освятили в 1324 году. После обрушения северной башни в 1506 году её выстроили заново.",
+        "image_url": "https://upload.wikimedia.org/wikipedia/commons/1/15/Fa%C3%A7ade_occidentale_cath%C3%A9drale_Saint-%C3%89tienne_Bourges_02.jpg",
+        "source_url": "https://www.wikidata.org/wiki/Q207985",
+        "source_ids": [
+          "src_bourges_merimee",
+          "src_bourges_plan_2020",
+          "src_bourges_wikidata"
+        ],
+        "source_refs": [
+          {
+            "source_id": "src_bourges_merimee",
+            "roles": [
+              "description_evidence"
+            ],
+            "is_primary": false
+          },
+          {
+            "source_id": "src_bourges_plan_2020",
+            "roles": [
+              "date_evidence",
+              "description_evidence"
+            ],
+            "is_primary": false
+          },
+          {
+            "source_id": "src_bourges_wikidata",
+            "roles": [
+              "coordinate_evidence",
+              "general_reference"
+            ],
+            "is_primary": true
+          }
+        ],
+        "media_ids": [
+          "media_bourges_giogo"
+        ],
+        "media_refs": [
+          {
+            "media_id": "media_bourges_giogo",
+            "display_role": "primary",
+            "sort_order": 1
+          }
+        ],
+        "relation_ids": [],
+        "source_license": "CC0",
+        "coordinates_confidence": "approximate",
+        "coordinates_source": null,
         "sequence_order": null,
         "tags": [
           "architecture",
@@ -1691,6 +1901,7 @@
           "src_cologne_cathedral_unesco",
           "src_cologne_dom_history",
           "src_cologne_dombauhuette_dates",
+          "src_cologne_dombaumeister",
           "src_cologne_nanocathedral_d14",
           "src_cologne_nomination_292bis"
         ],
@@ -1714,6 +1925,13 @@
           },
           {
             "source_id": "src_cologne_dombauhuette_dates",
+            "roles": [
+              "date_evidence"
+            ],
+            "is_primary": false
+          },
+          {
+            "source_id": "src_cologne_dombaumeister",
             "roles": [
               "date_evidence"
             ],
@@ -1891,7 +2109,8 @@
         "source_url": "https://en.wikipedia.org/wiki/Centre_Pompidou",
         "source_ids": [
           "src_centre_pompidou_wikipedia",
-          "src_pompidou_bilan_1981"
+          "src_pompidou_bilan_1981",
+          "src_pompidou_structure"
         ],
         "source_refs": [
           {
@@ -1907,6 +2126,13 @@
               "date_evidence"
             ],
             "is_primary": false
+          },
+          {
+            "source_id": "src_pompidou_structure",
+            "roles": [
+              "date_evidence"
+            ],
+            "is_primary": false
           }
         ],
         "media_ids": [],
@@ -1916,7 +2142,12 @@
         "coordinates_confidence": "exact",
         "coordinates_source": "Pompidou Site",
         "sequence_order": null,
-        "tags": [],
+        "tags": [
+          "architecture",
+          "hi_tech",
+          "paris",
+          "france"
+        ],
         "validated": true,
         "date_valid": true,
         "has_geometry": true
@@ -1949,23 +2180,59 @@
         "name_en": "Alhambra",
         "date_start": "1238",
         "date_construction_end": null,
-        "date_end": "1358",
+        "date_end": "1492",
         "longitude": -3.59,
         "latitude": 37.1775,
         "influence_radius_km": 3,
-        "title_short": "Дворцовый комплекс мусульманской Испании",
-        "description": "Резиденция династии Насридов. Известна резьбой по стукко, мукарнами и Львиным двориком.",
+        "title_short": "Дворцовый город от начала строительства до конца власти Насридов",
+        "description": "В 1238 году в Гранаде началось строительство дворцового города Насридов. Львиный дворец относится ко второму правлению Мухаммада V. После сдачи Гранады в 1492 году ансамбль продолжал меняться. В XVI веке здесь строили дворец Карла V.",
         "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/Dawn_Charles_V_Palace_Alhambra_Granada_Andalusia_Spain.jpg/1280px-Dawn_Charles_V_Palace_Alhambra_Granada_Andalusia_Spain.jpg",
         "source_url": "https://en.wikipedia.org/wiki/Alhambra",
         "source_ids": [
+          "src_alhambra_carlos_v",
+          "src_alhambra_granada",
+          "src_alhambra_leones",
           "src_alhambra_martin_2019",
+          "src_alhambra_plano",
           "src_alhambra_wikipedia"
         ],
         "source_refs": [
           {
+            "source_id": "src_alhambra_carlos_v",
+            "roles": [
+              "date_evidence",
+              "description_evidence"
+            ],
+            "is_primary": false
+          },
+          {
+            "source_id": "src_alhambra_granada",
+            "roles": [
+              "date_evidence",
+              "description_evidence"
+            ],
+            "is_primary": false
+          },
+          {
+            "source_id": "src_alhambra_leones",
+            "roles": [
+              "date_evidence",
+              "description_evidence"
+            ],
+            "is_primary": false
+          },
+          {
             "source_id": "src_alhambra_martin_2019",
             "roles": [
               "date_evidence"
+            ],
+            "is_primary": false
+          },
+          {
+            "source_id": "src_alhambra_plano",
+            "roles": [
+              "date_evidence",
+              "description_evidence"
             ],
             "is_primary": false
           },
@@ -1992,7 +2259,14 @@
         "coordinates_confidence": "exact",
         "coordinates_source": "UNESCO",
         "sequence_order": null,
-        "tags": [],
+        "tags": [
+          "architecture",
+          "islamic",
+          "nasrid",
+          "palace",
+          "granada",
+          "spain"
+        ],
         "validated": true,
         "date_valid": true,
         "has_geometry": true
@@ -2035,11 +2309,19 @@
         "source_url": "https://en.wikipedia.org/wiki/Ziggurat_of_Ur",
         "source_ids": [
           "src_ur_penn_museum_1090",
+          "src_ur_smarthistory",
           "src_ziggurat_ur_wikipedia"
         ],
         "source_refs": [
           {
             "source_id": "src_ur_penn_museum_1090",
+            "roles": [
+              "date_evidence"
+            ],
+            "is_primary": false
+          },
+          {
+            "source_id": "src_ur_smarthistory",
             "roles": [
               "date_evidence"
             ],
@@ -2068,7 +2350,12 @@
         "coordinates_confidence": "exact",
         "coordinates_source": "Britannica",
         "sequence_order": null,
-        "tags": [],
+        "tags": [
+          "architecture",
+          "ancient",
+          "mud_brick",
+          "middle_east"
+        ],
         "validated": true,
         "date_valid": true,
         "has_geometry": true
@@ -2110,10 +2397,18 @@
         "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3a/Au%C3%9Fenansichten_des_Bauhaus-Geb%C3%A4udes_in_Dessau_06.jpg/1280px-Au%C3%9Fenansichten_des_Bauhaus-Geb%C3%A4udes_in_Dessau_06.jpg",
         "source_url": "https://whc.unesco.org/en/list/729/",
         "source_ids": [
+          "src_bauhaus_dessau_building",
           "src_bauhaus_dessau_unesco",
           "src_bauhaus_dessau_venues"
         ],
         "source_refs": [
+          {
+            "source_id": "src_bauhaus_dessau_building",
+            "roles": [
+              "date_evidence"
+            ],
+            "is_primary": false
+          },
           {
             "source_id": "src_bauhaus_dessau_unesco",
             "roles": [
@@ -2226,7 +2521,13 @@
         "coordinates_confidence": "exact",
         "coordinates_source": "Britannica",
         "sequence_order": null,
-        "tags": [],
+        "tags": [
+          "architecture",
+          "villa",
+          "modernism",
+          "le_corbusier",
+          "france"
+        ],
         "validated": true,
         "date_valid": true,
         "has_geometry": true
@@ -2268,10 +2569,34 @@
         "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7c/Sydney_Opera_House_-_Dec_2008.jpg/1280px-Sydney_Opera_House_-_Dec_2008.jpg",
         "source_url": "https://whc.unesco.org/en/list/166/",
         "source_ids": [
+          "src_sydney_construction",
+          "src_sydney_nomination_166rev",
+          "src_sydney_opening_1973",
           "src_sydney_opera_house_unesco",
           "src_sydney_utzon_competition"
         ],
         "source_refs": [
+          {
+            "source_id": "src_sydney_construction",
+            "roles": [
+              "date_evidence"
+            ],
+            "is_primary": false
+          },
+          {
+            "source_id": "src_sydney_nomination_166rev",
+            "roles": [
+              "date_evidence"
+            ],
+            "is_primary": false
+          },
+          {
+            "source_id": "src_sydney_opening_1973",
+            "roles": [
+              "date_evidence"
+            ],
+            "is_primary": false
+          },
           {
             "source_id": "src_sydney_opera_house_unesco",
             "roles": [
@@ -2320,6 +2645,110 @@
     },
     {
       "type": "Feature",
+      "id": "c4f25a2d-d31d-4efc-a9c2-e8cfe272aa23",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.04194444444444,
+          27.175
+        ]
+      },
+      "properties": {
+        "id": "c4f25a2d-d31d-4efc-a9c2-e8cfe272aa23",
+        "canonical_publish_id": "c4f25a2d-d31d-4efc-a9c2-e8cfe272aa23",
+        "source_record_id": "recnzCg4LyB61kGNn",
+        "legacy_ids": [
+          "recnzCg4LyB61kGNn"
+        ],
+        "airtable_record_id": "recnzCg4LyB61kGNn",
+        "external_id": "Q9141",
+        "source_draft_id": null,
+        "origin_key": "Q9141",
+        "layer_id": "mughal_architecture",
+        "layer_type": "architecture",
+        "name_ru": "Тадж-Махал",
+        "name_en": "Taj Mahal",
+        "date_start": "1632",
+        "date_construction_end": null,
+        "date_end": "1648",
+        "longitude": 78.04194444444444,
+        "latitude": 27.175,
+        "influence_radius_km": null,
+        "title_short": "Строительство главного мавзолея в Агре",
+        "description": "Шах-Джахан возвёл мавзолей из белого мрамора в память о Мумтаз-Махал. Источники указывают 1631 или 1632 год как начало работ. Мавзолей завершили в 1648 году, остальные здания и сады — к 1653 году.",
+        "image_url": "https://upload.wikimedia.org/wikipedia/commons/9/91/TAJ_MAHAL_FRONT_VIEW.jpg",
+        "source_url": "https://www.wikidata.org/wiki/Q9141",
+        "source_ids": [
+          "src_taj_mahal_asi",
+          "src_taj_mahal_unesco",
+          "src_taj_mahal_up",
+          "src_taj_mahal_wikidata"
+        ],
+        "source_refs": [
+          {
+            "source_id": "src_taj_mahal_asi",
+            "roles": [
+              "date_evidence",
+              "description_evidence"
+            ],
+            "is_primary": false
+          },
+          {
+            "source_id": "src_taj_mahal_unesco",
+            "roles": [
+              "date_evidence",
+              "description_evidence"
+            ],
+            "is_primary": false
+          },
+          {
+            "source_id": "src_taj_mahal_up",
+            "roles": [
+              "date_evidence",
+              "description_evidence"
+            ],
+            "is_primary": false
+          },
+          {
+            "source_id": "src_taj_mahal_wikidata",
+            "roles": [
+              "coordinate_evidence",
+              "general_reference"
+            ],
+            "is_primary": true
+          }
+        ],
+        "media_ids": [
+          "media_taj_mahal_rkhandelwal104"
+        ],
+        "media_refs": [
+          {
+            "media_id": "media_taj_mahal_rkhandelwal104",
+            "display_role": "primary",
+            "sort_order": 1
+          }
+        ],
+        "relation_ids": [],
+        "source_license": "CC0",
+        "coordinates_confidence": "approximate",
+        "coordinates_source": null,
+        "sequence_order": null,
+        "tags": [
+          "architecture",
+          "islamic",
+          "mughal",
+          "mausoleum",
+          "dome",
+          "marble",
+          "india"
+        ],
+        "validated": true,
+        "date_valid": true,
+        "has_geometry": true
+      }
+    },
+    {
+      "type": "Feature",
       "id": "acfb7492-c49d-4e71-9bbc-bd446b52d32d",
       "geometry": {
         "type": "Point",
@@ -2344,19 +2773,21 @@
         "layer_type": "architecture",
         "name_ru": "Пантеон (Париж)",
         "name_en": "Panthéon (Paris)",
-        "date_start": "1758",
+        "date_start": "1764",
         "date_construction_end": null,
         "date_end": "1790",
         "longitude": 2.3458,
         "latitude": 48.8461,
         "influence_radius_km": 1,
-        "title_short": "Храм Просвещения и национальный мавзолей Франции",
-        "description": "Монументальное здание Суффло, вдохновлённое античностью. Место погребения Гюго, Золя, Кюри.",
+        "title_short": "От закладки церкви Святой Женевьевы до завершения здания",
+        "description": "Проект Жака-Жермена Суффло начали готовить до церемонии закладки. В 1790 году Жан-Батист Ронделе завершил работы. В 1791 году церковь стала национальной усыпальницей. Окончательно эта роль закрепилась в 1885 году.",
         "image_url": "https://upload.wikimedia.org/wikipedia/commons/8/80/Pantheon_of_Paris_007.JPG",
         "source_url": "https://en.wikipedia.org/wiki/Panth%C3%A9on",
         "source_ids": [
           "src_pantheon_paris_cmn_chronologie",
-          "src_pantheon_paris_wikipedia"
+          "src_pantheon_paris_wikipedia",
+          "src_paris_pantheon_dossier",
+          "src_paris_pantheon_history"
         ],
         "source_refs": [
           {
@@ -2372,6 +2803,22 @@
               "general_reference"
             ],
             "is_primary": true
+          },
+          {
+            "source_id": "src_paris_pantheon_dossier",
+            "roles": [
+              "date_evidence",
+              "description_evidence"
+            ],
+            "is_primary": false
+          },
+          {
+            "source_id": "src_paris_pantheon_history",
+            "roles": [
+              "date_evidence",
+              "description_evidence"
+            ],
+            "is_primary": false
           }
         ],
         "media_ids": [
@@ -2391,7 +2838,14 @@
         "coordinates_confidence": "exact",
         "coordinates_source": "Britannica",
         "sequence_order": null,
-        "tags": [],
+        "tags": [
+          "architecture",
+          "neoclassicism",
+          "mausoleum",
+          "dome",
+          "paris",
+          "france"
+        ],
         "validated": true,
         "date_valid": true,
         "has_geometry": true
@@ -2434,10 +2888,18 @@
         "image_url": null,
         "source_url": "https://www.burjkhalifa.ae/en/",
         "source_ids": [
+          "src_burj_khalifa_milestones",
           "src_burj_khalifa_official",
           "src_burj_som"
         ],
         "source_refs": [
+          {
+            "source_id": "src_burj_khalifa_milestones",
+            "roles": [
+              "date_evidence"
+            ],
+            "is_primary": false
+          },
           {
             "source_id": "src_burj_khalifa_official",
             "roles": [
@@ -2460,7 +2922,13 @@
         "coordinates_confidence": "exact",
         "coordinates_source": "Official Site",
         "sequence_order": null,
-        "tags": [],
+        "tags": [
+          "architecture",
+          "skyscraper",
+          "tower",
+          "uae",
+          "21st_century"
+        ],
         "validated": true,
         "date_valid": true,
         "has_geometry": true
@@ -2536,7 +3004,12 @@
         "coordinates_confidence": "exact",
         "coordinates_source": "UNESCO",
         "sequence_order": null,
-        "tags": [],
+        "tags": [
+          "architecture",
+          "prehistoric",
+          "megalith",
+          "england"
+        ],
         "validated": true,
         "date_valid": true,
         "has_geometry": true
@@ -2740,7 +3213,12 @@
         "coordinates_confidence": "exact",
         "coordinates_source": "Vatican",
         "sequence_order": null,
-        "tags": [],
+        "tags": [
+          "architecture",
+          "renaissance",
+          "basilica",
+          "dome"
+        ],
         "validated": true,
         "date_valid": true,
         "has_geometry": true
@@ -2872,6 +3350,7 @@
         "source_ids": [
           "src_maison_carree_drac",
           "src_maison_carree_icomos_2018",
+          "src_maison_carree_icomos_2023",
           "src_maison_carree_unesco"
         ],
         "source_refs": [
@@ -2884,6 +3363,13 @@
           },
           {
             "source_id": "src_maison_carree_icomos_2018",
+            "roles": [
+              "date_evidence"
+            ],
+            "is_primary": false
+          },
+          {
+            "source_id": "src_maison_carree_icomos_2023",
             "roles": [
               "date_evidence"
             ],
@@ -3098,7 +3584,14 @@
         "coordinates_confidence": "exact",
         "coordinates_source": "Britannica",
         "sequence_order": null,
-        "tags": [],
+        "tags": [
+          "architecture",
+          "ancient",
+          "roman",
+          "dome",
+          "rome",
+          "italy"
+        ],
         "validated": true,
         "date_valid": true,
         "has_geometry": true
@@ -3148,6 +3641,7 @@
           {
             "source_id": "src_santiago_cathedral_official",
             "roles": [
+              "date_evidence",
               "general_reference"
             ],
             "is_primary": true
@@ -3183,7 +3677,13 @@
         "coordinates_confidence": "exact",
         "coordinates_source": "Official Site",
         "sequence_order": null,
-        "tags": [],
+        "tags": [
+          "architecture",
+          "romanesque",
+          "cathedral",
+          "pilgrimage",
+          "spain"
+        ],
         "validated": true,
         "date_valid": true,
         "has_geometry": true

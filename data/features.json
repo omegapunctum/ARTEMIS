@@ -7,6 +7,13 @@
       "validated": true,
       "source_license": "CC BY-SA",
       "description": "828-метровый небоскрёб. Форма основана на геометрии цветка и минимизирует ветровые нагрузки.",
+      "tags": [
+        "architecture",
+        "skyscraper",
+        "tower",
+        "uae",
+        "21st_century"
+      ],
       "image_url": "https://commons.wikimedia.org/wiki/File:Burj_Khalifa_Dubai_Skyline.jpg",
       "id_status": "ok",
       "source_url": "https://www.burjkhalifa.ae/en/",
@@ -15,7 +22,8 @@
       "name_en": "Burj Khalifa",
       "FeatureSources": [
         "recbGiph66c595K97",
-        "recuCB6p4EsYQCHl6"
+        "recuCB6p4EsYQCHl6",
+        "recswXGQ2jbL9SPgY"
       ],
       "is_active": true,
       "date_end": "2010",
@@ -46,6 +54,13 @@
       "description": "Воплощение 5 принципов: опоры, крыша-сад, свободный план, ленточные окна, свободный фасад.",
       "Relations": [
         "rec3K1Jbe9cX1eNuG"
+      ],
+      "tags": [
+        "architecture",
+        "villa",
+        "modernism",
+        "le_corbusier",
+        "france"
       ],
       "image_url": "https://commons.wikimedia.org/wiki/File:Villa_Savoye_Front_View.jpg",
       "id_status": "ok",
@@ -133,6 +148,12 @@
       "validated": true,
       "source_license": "CC BY-SA",
       "description": "В 1506 году папа Юлий II заложил новую базилику. Микеланджело довёл строительство купола до барабана. Над ним Джакомо делла Порта и Доменико Фонтана возвели свод. Фасад построил Карло Мадерно.",
+      "tags": [
+        "architecture",
+        "renaissance",
+        "basilica",
+        "dome"
+      ],
       "image_url": "https://commons.wikimedia.org/wiki/File:St_Peter%27s_Basilica_at_Night.jpg",
       "id_status": "ok",
       "source_url": "https://en.wikipedia.org/wiki/St._Peter%27s_Basilica",
@@ -197,7 +218,8 @@
       "name_en": "Chartres Cathedral",
       "FeatureSources": [
         "rec5CdKj6CI0X18Ys",
-        "recDPsJ0vTwfhhcu0"
+        "recDPsJ0vTwfhhcu0",
+        "recw9tWUECCw9k5h8"
       ],
       "is_active": true,
       "date_end": "1260",
@@ -235,6 +257,12 @@
       "validated": true,
       "source_license": "CC BY-SA",
       "description": "Здание «вывернутое наизнанку»: все коммуникации вынесены на фасад и выделены цветом.",
+      "tags": [
+        "architecture",
+        "hi_tech",
+        "paris",
+        "france"
+      ],
       "image_url": "https://commons.wikimedia.org/wiki/File:Centre_Pompidou_Paris_2021.jpg",
       "id_status": "ok",
       "source_url": "https://en.wikipedia.org/wiki/Centre_Pompidou",
@@ -243,7 +271,8 @@
       "name_en": "Centre Pompidou",
       "FeatureSources": [
         "recKqb7AlhEX0DWkq",
-        "recfO2uLB1OAbVvYh"
+        "recfO2uLB1OAbVvYh",
+        "recgTeHgwsxDaaBY2"
       ],
       "is_active": true,
       "date_end": "1977",
@@ -268,15 +297,69 @@
     }
   },
   {
+    "id": "recACyI6LNfXHLfEC",
+    "createdTime": "2026-12-19T12:41:39.000Z",
+    "fields": {
+      "validated": true,
+      "source_license": "CC0",
+      "description": "В Бурже основные конструкции готического собора возвели за две строительные кампании. Собор освятили в 1324 году. После обрушения северной башни в 1506 году её выстроили заново.",
+      "tags": [
+        "architecture",
+        "gothic",
+        "cathedral",
+        "france"
+      ],
+      "id_status": "ok",
+      "source_url": "https://www.wikidata.org/wiki/Q207985",
+      "external_id": "Q207985",
+      "longitude": 2.3991666666666664,
+      "name_ru": "Буржский собор",
+      "name_en": "Bourges Cathedral",
+      "FeatureSources": [
+        "recNU0AH7cRTFj04L",
+        "recUVJEXozLM7VNhK",
+        "rec6ETLFThgxn6nBK"
+      ],
+      "is_active": true,
+      "date_end": "1230",
+      "coordinates_confidence": "approximate",
+      "id": "7f9f8eaf-fe89-48dd-ba8c-d42985c494eb",
+      "FeatureMedia": [
+        "recmAa0A6FeMkEfzs"
+      ],
+      "layer_id": [
+        "recyseSDjnvVbf4kd"
+      ],
+      "title_short": "Возведение основных конструкций собора Святого Стефана",
+      "latitude": 47.08222222222223,
+      "CONTINUUM — Архитектура": [
+        "recCvNBNJ5BUmFdaG",
+        "recqqFbrqYXbKSGh0",
+        "recN6z13ux4uN2SDD",
+        "recwP09fIkgi8CIFJ"
+      ],
+      "date_start": "1195",
+      "layer_type": "architecture"
+    }
+  },
+  {
     "id": "recAJJSQH0dvmnpp0",
     "createdTime": "2026-03-30T09:18:21.000Z",
     "fields": {
       "influence_radius_km": 1,
       "validated": true,
       "source_license": "CC BY-SA",
-      "description": "Монументальное здание Суффло, вдохновлённое античностью. Место погребения Гюго, Золя, Кюри.",
+      "description": "Проект Жака-Жермена Суффло начали готовить до церемонии закладки. В 1790 году Жан-Батист Ронделе завершил работы. В 1791 году церковь стала национальной усыпальницей. Окончательно эта роль закрепилась в 1885 году.",
       "Relations": [
         "recik9bcfkQ4g2Fd5"
+      ],
+      "tags": [
+        "architecture",
+        "neoclassicism",
+        "mausoleum",
+        "dome",
+        "paris",
+        "france"
       ],
       "image_url": "https://commons.wikimedia.org/wiki/File:Pantheon_de_Paris_2019.jpg",
       "id_status": "ok",
@@ -286,7 +369,9 @@
       "name_en": "Panthéon (Paris)",
       "FeatureSources": [
         "recY7q1r3KkQrx12w",
-        "recNgFrmYMZkDcvf6"
+        "recNgFrmYMZkDcvf6",
+        "recB8S0niib8MBtrO",
+        "recCJTlnKM2HT8nFX"
       ],
       "is_active": true,
       "date_end": "1790",
@@ -301,12 +386,16 @@
       "layer_id": [
         "recXiwpjwSqzGVjdK"
       ],
-      "title_short": "Храм Просвещения и национальный мавзолей Франции",
+      "title_short": "От закладки церкви Святой Женевьевы до завершения здания",
       "latitude": 48.8461,
       "CONTINUUM — Архитектура": [
-        "recY2geRttU1NgVgQ"
+        "recY2geRttU1NgVgQ",
+        "rec6sfxmyvS8qWpe1",
+        "recaJM3tX2I52DJF2",
+        "recy3DmgeOKeV2c5I",
+        "recz1u1IPNSsTIW4g"
       ],
-      "date_start": "1758",
+      "date_start": "1764",
       "layer_type": "architecture"
     }
   },
@@ -336,7 +425,8 @@
       "name_en": "Bauhaus Building, Dessau",
       "FeatureSources": [
         "rec49NiCYiAl2C8dk",
-        "recLD8m7qWnL49oad"
+        "recLD8m7qWnL49oad",
+        "recR0SzHZG4AabFh0"
       ],
       "is_active": true,
       "date_end": "1926",
@@ -372,6 +462,14 @@
       "validated": true,
       "source_license": "CC BY-SA",
       "description": "Пантеон перекрыт бетонным куполом с круглым отверстием в центре. Римский музей относит восстановление храма при Адриане к 118–125 годам. По другой датировке, основанной на кирпичных клеймах, строительство нынешнего здания началось ещё при Траяне.",
+      "tags": [
+        "architecture",
+        "ancient",
+        "roman",
+        "dome",
+        "rome",
+        "italy"
+      ],
       "image_url": "https://commons.wikimedia.org/wiki/File:Pantheon_Rome_2017.jpg",
       "id_status": "ok",
       "source_url": "https://en.wikipedia.org/wiki/Pantheon,_Rome",
@@ -413,6 +511,13 @@
       "validated": true,
       "source_license": "CC BY-SA",
       "description": "В 1168 году Фердинанд II поручил мастеру Матео завершить работы. Надпись на Портике Славы датирует установку его перемычек 1188 годом. Базилику освятили в 1211 году.",
+      "tags": [
+        "architecture",
+        "romanesque",
+        "cathedral",
+        "pilgrimage",
+        "spain"
+      ],
       "image_url": "https://commons.wikimedia.org/wiki/File:Cathedral_of_Santiago_de_Compostela_Obradoiro.jpg",
       "id_status": "ok",
       "source_url": "https://catedraldesantiago.es/en/cathedral/",
@@ -513,6 +618,13 @@
       "validated": true,
       "source_license": "CC BY-SA",
       "description": "Стальная корона с треугольными окнами и орнаментами. Символ индустриальной роскоши.",
+      "tags": [
+        "architecture",
+        "skyscraper",
+        "new_york",
+        "usa",
+        "20th_century"
+      ],
       "image_url": "https://commons.wikimedia.org/wiki/File:Chrysler_Building_Midtown_Manhattan.jpg",
       "id_status": "ok",
       "source_url": "https://en.wikipedia.org/wiki/Chrysler_Building",
@@ -552,7 +664,14 @@
       "influence_radius_km": 15,
       "validated": true,
       "source_license": "CC BY-SA",
-      "description": "Грандиозный ансамбль с Зеркальной галереей и регулярными садами Ленотра. Модель барокко.",
+      "description": "Людовик XIV расширил дворец своего отца и в 1682 году разместил здесь двор и правительство. Зеркальная галерея и Королевская капелла относятся к разным этапам этих работ. В 1715 году закончилось правление Людовика XIV.",
+      "tags": [
+        "architecture",
+        "baroque",
+        "palace",
+        "versailles",
+        "france"
+      ],
       "image_url": "https://commons.wikimedia.org/wiki/File:Versailles_Palace_Garden_View.jpg",
       "id_status": "ok",
       "source_url": "https://en.wikipedia.org/wiki/Palace_of_Versailles",
@@ -561,7 +680,10 @@
       "name_en": "Palace of Versailles",
       "FeatureSources": [
         "recdQiabAqPJvFanF",
-        "recbBtIGA7hkpFeZm"
+        "recbBtIGA7hkpFeZm",
+        "rec70idw5959SQAHw",
+        "recvRW6ynoniIlUct",
+        "recPEbidUha0lLLRd"
       ],
       "is_active": true,
       "date_end": "1715",
@@ -576,10 +698,14 @@
       "layer_id": [
         "recMn3l81rTXSOwlU"
       ],
-      "title_short": "Резиденция «Короля-Солнца» и символ абсолютизма",
+      "title_short": "Преобразование Версаля при Людовике XIV",
       "latitude": 48.8048,
       "CONTINUUM — Архитектура": [
-        "recofpv9Ums2U5MHI"
+        "recofpv9Ums2U5MHI",
+        "rec5MMjWsAfhIMTp0",
+        "recsuzHelc36pA8mx",
+        "rec5RtasVk3yhYCGS",
+        "rec9IK9Vhc9wAYPb5"
       ],
       "date_start": "1661",
       "layer_type": "architecture"
@@ -612,7 +738,8 @@
       "name_en": "Erechtheion",
       "FeatureSources": [
         "recaelZohuGuvsiOv",
-        "recMLVcXRK5e3OiPW"
+        "recMLVcXRK5e3OiPW",
+        "recKlE6m8pGAPNXUn"
       ],
       "is_active": true,
       "date_end": "-0406",
@@ -735,7 +862,15 @@
       "influence_radius_km": 3,
       "validated": true,
       "source_license": "CC BY-SA",
-      "description": "Резиденция династии Насридов. Известна резьбой по стукко, мукарнами и Львиным двориком.",
+      "description": "В 1238 году в Гранаде началось строительство дворцового города Насридов. Львиный дворец относится ко второму правлению Мухаммада V. После сдачи Гранады в 1492 году ансамбль продолжал меняться. В XVI веке здесь строили дворец Карла V.",
+      "tags": [
+        "architecture",
+        "islamic",
+        "nasrid",
+        "palace",
+        "granada",
+        "spain"
+      ],
       "image_url": "https://commons.wikimedia.org/wiki/File:Alhambra_Granada_Spain.jpg",
       "id_status": "ok",
       "source_url": "https://en.wikipedia.org/wiki/Alhambra",
@@ -744,10 +879,14 @@
       "name_en": "Alhambra",
       "FeatureSources": [
         "rec1pwSRtknSrDQVo",
-        "recUF7aW2DaT6v9My"
+        "recUF7aW2DaT6v9My",
+        "recCUFg3TMR884b2S",
+        "recGVlm3W0MLo2L9o",
+        "recfEJ5T9QlO8Cdal",
+        "rec0CxSwKuI33aUgV"
       ],
       "is_active": true,
-      "date_end": "1358",
+      "date_end": "1492",
       "coordinates_confidence": "exact",
       "id": "f9e8d7c6-1194-4b1a-9d2c-1b3a4f5e6d7c",
       "FeatureMedia": [
@@ -759,10 +898,16 @@
       "layer_id": [
         "recyYqRibiQRn7aY7"
       ],
-      "title_short": "Дворцовый комплекс мусульманской Испании",
+      "title_short": "Дворцовый город от начала строительства до конца власти Насридов",
       "latitude": 37.1775,
       "CONTINUUM — Архитектура": [
-        "rech0fZw8j4G2EzMC"
+        "rech0fZw8j4G2EzMC",
+        "recNTQN9TWS717cuO",
+        "recLXLbvnR4l2aPwI",
+        "receIthisjC9sdTiT",
+        "recFIHJ9vs7aEzb26",
+        "recM3n5ln0jZkbYsw",
+        "recO0HSyHAevBUE7y"
       ],
       "date_start": "1238",
       "layer_type": "architecture"
@@ -877,6 +1022,14 @@
       "validated": true,
       "source_license": "CC BY-SA",
       "description": "Зигзагообразное здание Либескинда с «пустотами», передающее ощущение исторического разрыва.",
+      "tags": [
+        "architecture",
+        "museum",
+        "libeskind",
+        "deconstructivism",
+        "berlin",
+        "germany"
+      ],
       "image_url": "https://commons.wikimedia.org/wiki/File:J%C3%BCdisches_Museum_Berlin_Libeskind_Bau.jpg",
       "id_status": "ok",
       "source_url": "https://www.jmberlin.de/en/libeskind-building",
@@ -885,7 +1038,9 @@
       "name_en": "Jewish Museum Berlin",
       "FeatureSources": [
         "rec522R9DigFXG4Y1",
-        "receWJcODB5c1x33B"
+        "receWJcODB5c1x33B",
+        "recwwEHLxaMvApZKo",
+        "rec3XgAkpi0W0IKlz"
       ],
       "is_active": true,
       "date_end": "1999",
@@ -935,7 +1090,10 @@
       "name_en": "Sydney Opera House",
       "FeatureSources": [
         "rec0Lfe4LOgOijPfY",
-        "recI7mRkoxKho1a1N"
+        "recI7mRkoxKho1a1N",
+        "recpFPIrktMcDAYOo",
+        "recZ52fTKqGkVb8Lf",
+        "recSUYLXqAItjRXAx"
       ],
       "is_active": true,
       "date_end": "1973",
@@ -993,7 +1151,8 @@
         "recKWux6LfWzVUZhn",
         "rec6XtTzESdA5p4tF",
         "recmQ1sI5MLDLzeY2",
-        "recDRBGAXKGDwfBiF"
+        "recDRBGAXKGDwfBiF",
+        "recF5tkExoc5X7Q5f"
       ],
       "is_active": true,
       "date_end": "1473",
@@ -1124,6 +1283,15 @@
       "validated": true,
       "source_license": "CC BY-SA",
       "description": "Мраморный храм Афины на Акрополе. Использует сложные оптические корректировки линий.",
+      "tags": [
+        "architecture",
+        "ancient",
+        "temple",
+        "doric",
+        "greece",
+        "athens",
+        "acropolis"
+      ],
       "image_url": "https://commons.wikimedia.org/wiki/File:The_Parthenon_Athens.jpg",
       "id_status": "ok",
       "source_url": "https://en.wikipedia.org/wiki/Parthenon",
@@ -1165,6 +1333,12 @@
       "validated": true,
       "source_license": "PD",
       "description": "Доисторический памятник из кольца камней весом до 50 тонн. Включает рвы и курганы, ориентированные на солнцестояние.",
+      "tags": [
+        "architecture",
+        "prehistoric",
+        "megalith",
+        "england"
+      ],
       "image_url": "https://commons.wikimedia.org/wiki/File:Stonehenge_2017_01.jpg",
       "id_status": "ok",
       "source_url": "https://whc.unesco.org/en/list/373/",
@@ -1206,6 +1380,12 @@
       "validated": true,
       "source_license": "CC BY-SA",
       "description": "Крупнейшая египетская пирамида, гробница фараона Хуфу. Состоит из 2,3 млн блоков. Высота 146,6 м.",
+      "tags": [
+        "architecture",
+        "ancient",
+        "pyramid",
+        "egypt"
+      ],
       "image_url": "https://commons.wikimedia.org/wiki/File:Great_Pyramid_of_Giza_2023.jpg",
       "id_status": "ok",
       "source_url": "https://en.wikipedia.org/wiki/Great_Pyramid_of_Giza",
@@ -1317,7 +1497,8 @@
       "FeatureSources": [
         "recEgIYK5x980UnCA",
         "recCJLa2LAkVeST73",
-        "recl8lZD9fSpNyAgb"
+        "recl8lZD9fSpNyAgb",
+        "recfNS4EPLiXSmB66"
       ],
       "is_active": true,
       "date_end": "0100",
@@ -1396,6 +1577,13 @@
       "validated": true,
       "source_license": "CC BY-SA",
       "description": "Реконструкция жилого дома с фасадом из мозаики и балконами-масками. Отсутствие прямых линий.",
+      "tags": [
+        "architecture",
+        "art_nouveau",
+        "gaudi",
+        "barcelona",
+        "spain"
+      ],
       "image_url": "https://commons.wikimedia.org/wiki/File:Casa_Batll%C3%B3_Barcelona_Main.jpg",
       "id_status": "ok",
       "source_url": "https://www.casabatllo.es/en/",
@@ -1427,6 +1615,54 @@
         "recWke9PXmZvPnnX9"
       ],
       "date_start": "1904",
+      "layer_type": "architecture"
+    }
+  },
+  {
+    "id": "recnzCg4LyB61kGNn",
+    "createdTime": "2026-12-19T12:41:39.000Z",
+    "fields": {
+      "validated": true,
+      "source_license": "CC0",
+      "description": "Шах-Джахан возвёл мавзолей из белого мрамора в память о Мумтаз-Махал. Источники указывают 1631 или 1632 год как начало работ. Мавзолей завершили в 1648 году, остальные здания и сады — к 1653 году.",
+      "tags": [
+        "architecture",
+        "islamic",
+        "mughal",
+        "mausoleum",
+        "dome",
+        "marble",
+        "india"
+      ],
+      "id_status": "ok",
+      "source_url": "https://www.wikidata.org/wiki/Q9141",
+      "external_id": "Q9141",
+      "longitude": 78.04194444444444,
+      "name_ru": "Тадж-Махал",
+      "name_en": "Taj Mahal",
+      "FeatureSources": [
+        "recOPXp3Uefr2TPV8",
+        "recJgqcBnribLxfZ2",
+        "rech61FrKk1dUIYj7",
+        "recXL2wCrTNsdNBDa"
+      ],
+      "is_active": true,
+      "date_end": "1648",
+      "coordinates_confidence": "approximate",
+      "id": "c4f25a2d-d31d-4efc-a9c2-e8cfe272aa23",
+      "FeatureMedia": [
+        "recki0lqW6Gic5R4d"
+      ],
+      "layer_id": [
+        "recIRDjZnYKwemKgo"
+      ],
+      "title_short": "Строительство главного мавзолея в Агре",
+      "latitude": 27.175,
+      "CONTINUUM — Архитектура": [
+        "recbcwKvRqQKUc3TL",
+        "recdnoLSFwVtJ80Kf"
+      ],
+      "date_start": "1632",
       "layer_type": "architecture"
     }
   },
@@ -1492,6 +1728,14 @@
       "validated": true,
       "source_license": "CC BY-SA",
       "description": "Многоуровневые бетонные террасы. Использование «грубого бетона» как эстетической основы.",
+      "tags": [
+        "architecture",
+        "brutalism",
+        "theatre",
+        "concrete",
+        "london",
+        "england"
+      ],
       "image_url": "https://commons.wikimedia.org/wiki/File:National_Theatre_South_Bank_2015.jpg",
       "id_status": "ok",
       "source_url": "https://en.wikipedia.org/wiki/Royal_National_Theatre",
@@ -1583,6 +1827,12 @@
       "validated": true,
       "source_license": "CC BY-SA",
       "description": "Трехъярусная пирамидальная платформа из сырцового кирпича. Посвящена богу луны Нанне.",
+      "tags": [
+        "architecture",
+        "ancient",
+        "mud_brick",
+        "middle_east"
+      ],
       "image_url": "https://commons.wikimedia.org/wiki/File:Great_Ziggurat_of_Ur_2021.jpg",
       "id_status": "ok",
       "source_url": "https://www.britannica.com/topic/ziggurat-at-Ur",
@@ -1592,7 +1842,8 @@
       "FeatureSources": [
         "recBwKRdG4maDeI7d",
         "reckBGcyknAxVlXBI",
-        "reczhgpKE1GoVbHZR"
+        "reczhgpKE1GoVbHZR",
+        "recDuXzInrOA6WBxR"
       ],
       "is_active": true,
       "date_end": "-2000",
@@ -1643,7 +1894,8 @@
       "FeatureSources": [
         "recswUItKhouwUgG5",
         "recoPJL66qDrHVkY5",
-        "recf4BZncUMtEGzPv"
+        "recf4BZncUMtEGzPv",
+        "recHL7vhms9eQthPE"
       ],
       "is_active": true,
       "date_end": "1503",
@@ -1728,6 +1980,14 @@
       "validated": true,
       "source_license": "CC BY-SA",
       "description": "Архитекторы Анфимий из Тралл и Исидор из Милета перекрыли центральное пространство храма куполом на четырёх арках. В 558 году первый купол обрушился. В 562 году его восстановили на большей высоте.",
+      "tags": [
+        "architecture",
+        "byzantine",
+        "dome",
+        "justinian",
+        "istanbul",
+        "turkey"
+      ],
       "image_url": "https://commons.wikimedia.org/wiki/File:Hagia_Sophia_Mars_2013.jpg",
       "id_status": "ok",
       "source_url": "https://en.wikipedia.org/wiki/Hagia_Sophia",

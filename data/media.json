@@ -48,6 +48,18 @@
     "review_status": "reviewed"
   },
   {
+    "id": "media_bourges_giogo",
+    "source_record_id": "rec7KwTcwBMbZgTDY",
+    "asset_url": "https://upload.wikimedia.org/wikipedia/commons/1/15/Fa%C3%A7ade_occidentale_cath%C3%A9drale_Saint-%C3%89tienne_Bourges_02.jpg",
+    "source_page_url": "https://commons.wikimedia.org/wiki/File:Fa%C3%A7ade_occidentale_cath%C3%A9drale_Saint-%C3%89tienne_Bourges_02.jpg",
+    "creator": "Giogo",
+    "license": "CC BY-SA",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "attribution_text": "Façade occidentale cathédrale Saint-Étienne Bourges 02.jpg — Giogo, CC BY-SA 4.0, Wikimedia Commons",
+    "media_type": "image",
+    "review_status": "reviewed"
+  },
+  {
     "id": "media_brunelleschi_dome_mariordo_2024",
     "source_record_id": "rec5E3Q1V9Ce80O45",
     "asset_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/69/Santa_Maria_del_Fiore_Cathedral_Florence_04_2024_0801.jpg/960px-Santa_Maria_del_Fiore_Cathedral_Florence_04_2024_0801.jpg",
@@ -380,6 +392,18 @@
     "license": "CC BY-SA",
     "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
     "attribution_text": "Photo by DAVID ILIFF. License: CC BY-SA 3.0, via Wikimedia Commons",
+    "media_type": "image",
+    "review_status": "reviewed"
+  },
+  {
+    "id": "media_taj_mahal_rkhandelwal104",
+    "source_record_id": "reciF7C4pMuIDlVPM",
+    "asset_url": "https://upload.wikimedia.org/wikipedia/commons/9/91/TAJ_MAHAL_FRONT_VIEW.jpg",
+    "source_page_url": "https://commons.wikimedia.org/wiki/File:TAJ_MAHAL_FRONT_VIEW.jpg",
+    "creator": "Rkhandelwal104",
+    "license": "CC BY-SA",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "attribution_text": "TAJ MAHAL FRONT VIEW.jpg — Rkhandelwal104, CC BY-SA 4.0, Wikimedia Commons",
     "media_type": "image",
     "review_status": "reviewed"
   },
