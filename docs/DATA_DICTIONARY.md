@@ -253,6 +253,32 @@ UI обязан маркировать Similarity как «Похожие объ
 
 Implementation status 2026-07-21: executable ETL/release contract merged in #302 (`d4e8b53`). Canonical enforcement owners are `scripts/semantic_data_gate.py`, `scripts/export_airtable.py`, `scripts/release_check.py` and `data/validation_report.json` schema version 2.
 
+### Shared catalog and comparison pilot (2026-12-19)
+
+The shared Features table can grow. The Architecture Atlas comparison export uses the
+40 canonical Feature UUIDs in `scripts/architecture_pilot.json` (v1), including Bourges
+and the Taj Mahal. Only an explicit reviewed roster change can change membership.
+Airtable row order, names, catalog queue codes and backlinks do not confer membership.
+Data corrections to a selected Feature remain live.
+
+The normal `python scripts/export_airtable.py` job reads the eight existing tables
+once. It audits the whole snapshot and reports aggregate counts in the job log.
+`python scripts/export_airtable.py --check-catalog` runs the same graph audit alone,
+returns nonzero on errors and writes nothing. The audit uses the shared mapping and
+integrity checks without the pilot size or warning ceilings. An unrelated catalog
+error is reported separately and does not authorize publishing that object.
+
+All shipped files, including raw Feature records and aliases, are scoped to the
+pilot. Only linked layers, reviewed Feature links, reviewed Relations with **both**
+endpoints in scope and their reviewed evidence are included. Shared sources and
+media survive if reachable. The CONTINUUM timeline backlink stays editorial.
+Export counts refer to the projected inputs. Enabled empty layers elsewhere are
+diagnosed in the catalog audit. Missing, inactive, unvalidated or ambiguous members,
+invalid pilot dependencies and failed comparison criteria block a live export.
+Partial reads and inactive overrides are restricted to mock runs. Existing release
+checks still run before and after the scheduled export. No changes to the timeline,
+Foundation tables, historical fixtures or CONTINUUM publication are implied.
+
 ### Content profile
 
 `data/content_profile.json` schema version 1 is derived technical release evidence for the legacy comparison-corpus envelope. It records current Feature/cohort/Relation counts and Source/Media/link coverage against 30–40 / 6–8 / 12–20.
