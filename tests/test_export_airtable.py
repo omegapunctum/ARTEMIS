@@ -336,6 +336,33 @@ class ExportAirtablePipelineTests(unittest.TestCase):
         }
         return geojson, rejected, validation_report, export_meta
 
+    def test_catalog_coordinate_choices_and_feature_licenses(self):
+        for source, license_name in (
+            ("Wikidata", "CC0"),
+            ("OpenStreetMap", "ODbL"),
+            ("Wikimedia Commons", "CC BY-SA"),
+        ):
+            for field in ("source_license", "source_license_enum"):
+                with self.subTest(source=source, field=field):
+                    row = self._feature_record(record_id="recGeo", coordinates_source=[source])
+                    row["fields"].pop("source_license_enum")
+                    row["fields"][field] = license_name
+                    mapped = map_record(row, [], {"recLayer1": "roman_empire"})
+                    self.assertIsNone(get_etl_error(mapped))
+                    geo, rejected, _, meta = self._run_pipeline([row])
+                    self.assertEqual(rejected, [])
+                    self.assertEqual(meta["errors"], 0)
+                    props = geo["features"][0]["properties"]
+                    self.assertEqual(props["coordinates_source"], source)
+                    self.assertEqual(props["source_license"], license_name)
+
+    def test_unknown_feature_license_is_still_rejected(self):
+        row = self._feature_record(record_id="recBad", coordinates_source=["OpenStreetMap"])
+        row["fields"]["source_license_enum"] = "ODbL-other"
+        geo, rejected, _, _ = self._run_pipeline([row])
+        self.assertEqual(geo["features"], [])
+        self.assertIn("invalid_license", rejected[0]["reasons"])
+
     def test_happy_path_validated_record_is_in_geojson(self):
         record = self._feature_record(record_id="recA")
         geojson, rejected, report, meta = self._run_pipeline([record])
@@ -435,6 +462,14 @@ class ExportAirtableEvidenceTests(unittest.TestCase):
                 "review_status": review_status,
             },
         }
+
+    def test_database_license_cannot_authorize_media(self):
+        row = self._media_record()
+        row["fields"]["license"] = "ODbL"
+        errors = []
+        _, media = map_media([row], [], errors)
+        self.assertEqual(media, [])
+        self.assertIn("invalid_media_license", [error["reason"] for error in errors])
 
     def test_only_reviewed_sources_and_media_enter_public_artifacts(self):
         errors = []

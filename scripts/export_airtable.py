@@ -79,6 +79,9 @@ ALLOWED_COORDINATES_CONFIDENCE = {"exact", "approximate", "conditional"}
 # This allowlist MUST be kept in sync with Airtable 'coordinates_source' enum.
 # Adding new source values in Airtable requires updating this list.
 ALLOWED_COORDINATES_SOURCES = {
+    "Wikidata",
+    "OpenStreetMap",
+    "Wikimedia Commons",
     "Wikipedia",
     "Pleiades",
     "GBIF",
@@ -325,6 +328,9 @@ def normalize_coordinates_source(value: Any) -> Optional[str]:
     normalized = " ".join(raw.split())
     # Keep ETL allowlist/aliases in sync with curated Airtable Features.coordinates_source enum.
     aliases = {
+        "wikidata": "Wikidata",
+        "openstreetmap": "OpenStreetMap",
+        "wikimedia commons": "Wikimedia Commons",
         "unesco / wikipedia": "Wikipedia",
         "unesco/wikipedia": "Wikipedia",
         "official site": "Official Site",
@@ -363,6 +369,17 @@ def normalize_source_license(value: Any) -> Optional[str]:
         "PUBLIC DOMAIN": "PD",
     }
     return aliases.get(compact)
+
+
+def normalize_feature_license(value: Any) -> Optional[str]:
+    # ODbL is a Features.source_license choice only. Media keeps its own gate.
+    if (normalize_single_select(value) or "").upper() == "ODBL":
+        return "ODbL"
+    return normalize_source_license(value)
+
+
+def is_valid_feature_license(value: Optional[str]) -> bool:
+    return value == "ODbL" or is_valid_license(value)
 
 
 def normalize_coordinates_confidence(value: Any) -> Optional[str]:
@@ -549,9 +566,9 @@ def map_record(
         append_diagnostic(errors, record_id=record_id, field="is_active", error="invalid bool", value=is_active_raw)
 
     source_license_enum_raw = fields.get("source_license_enum")
-    source_license = normalize_source_license(source_license_enum_raw)
+    source_license = normalize_feature_license(source_license_enum_raw)
     if source_license is None:
-        source_license = normalize_source_license(fields.get("source_license"))
+        source_license = normalize_feature_license(fields.get("source_license"))
         if source_license is not None:
             # Transitional signal only when canonical field was present but unusable.
             if source_license_enum_raw not in (None, ""):
@@ -1130,7 +1147,7 @@ def get_etl_error(mapped: Dict[str, Any]) -> Optional[str]:
     image_url = safe_str(mapped.get("image_url"))
     if image_url and not is_valid_url(image_url):
         return "invalid_image_url"
-    if not is_valid_license(mapped.get("source_license")):
+    if not is_valid_feature_license(mapped.get("source_license")):
         return "invalid_license"
     if mapped.get("_invalid_coordinates"):
         return "invalid_coordinates"
@@ -1694,7 +1711,7 @@ def validate_feature(mapped: Dict[str, Any], layer_ids: set[str], warnings: List
         and is_valid_iso_date(mapped.get("date_end"))
     )
     mapped["date_valid"] = date_valid
-    if not is_valid_license(mapped.get("source_license")):
+    if not is_valid_feature_license(mapped.get("source_license")):
         critical("source_license", "invalid_license")
     if mapped.get("coordinates_confidence") not in ALLOWED_COORDINATES_CONFIDENCE:
         critical("coordinates_confidence", "invalid_coordinates_confidence")

@@ -47,7 +47,7 @@ Record с отсутствующим или невалидным canonical `id` 
 | `layer_id` | reviewed непустой Layer |
 | `date_start`, `date_end` | temporal extent с documented convention |
 | `latitude`, `longitude` | point coordinate baseline |
-| `coordinates_source` | источник координат |
+| `coordinates_source` | Coordinate provenance. The exporter also recognizes Wikidata, OpenStreetMap and Wikimedia Commons. Multiple selections retain the first value in the legacy scalar projection. |
 | `coordinates_confidence` | `exact`, `approximate`, `derived`, `unknown` |
 | `description` | sourced factual summary либо явно marked interpretation |
 | `source_ids` | ссылки на canonical Sources |
@@ -98,6 +98,8 @@ Source не является изображением и не наследует
 - `other`.
 
 `review_status` allowlist для Source и Media: `draft`, `reviewed`, `rejected`.
+
+The legacy Features.source_license field accepts ODbL for source data only. Media never inherits this value and requires its own approved license.
 
 Legacy `Sources.license` не является media license и не участвует в publish eligibility. Если необходимо хранить лицензию или terms самой публикации, это отдельное optional поле `content_license`; оно не переносится в Media автоматически.
 
