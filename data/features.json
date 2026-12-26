@@ -23,14 +23,16 @@
       "FeatureSources": [
         "recbGiph66c595K97",
         "recuCB6p4EsYQCHl6",
-        "recswXGQ2jbL9SPgY"
+        "recswXGQ2jbL9SPgY",
+        "recpamNQih6ULeqzq"
       ],
       "is_active": true,
       "date_end": "2010",
-      "coordinates_confidence": "exact",
+      "coordinates_confidence": "approximate",
       "id": "7f52d67f-ea2b-4c40-aec0-9aef0597dddb",
       "coordinates_source": [
-        "Official Site"
+        "Official Site",
+        "Wikipedia"
       ],
       "layer_id": [
         "rec9Uig4TqQTf9Mic"
@@ -71,10 +73,11 @@
       ],
       "is_active": true,
       "date_end": "1931",
-      "coordinates_confidence": "exact",
+      "coordinates_confidence": "approximate",
       "id": "1f49bb51-07a2-4c86-8101-edb6e525503e",
       "coordinates_source": [
-        "Britannica"
+        "Britannica",
+        "Wikipedia"
       ],
       "layer_id": [
         "recGFqZ87FnbU0yS2"
@@ -116,9 +119,13 @@
       "FeatureMedia": [
         "recPPlxZchAzl1mrQ"
       ],
+      "coordinates_source": [
+        "Wikidata"
+      ],
       "layer_id": [
         "recyseSDjnvVbf4kd"
       ],
+      "title_short": "Возведение основного корпуса до установки кровельного каркаса",
       "latitude": 49.89458333333333,
       "date_start": "1220",
       "layer_type": "architecture"
@@ -156,13 +163,14 @@
       ],
       "is_active": true,
       "date_end": "1626",
-      "coordinates_confidence": "exact",
+      "coordinates_confidence": "approximate",
       "id": "393c7d17-d266-4e8b-8412-b96eb427f941",
       "FeatureMedia": [
         "rec26LxQsIs8v7hZp"
       ],
       "coordinates_source": [
-        "Vatican"
+        "Vatican",
+        "Wikipedia"
       ],
       "layer_id": [
         "recd5a9BoEUWzKe26"
@@ -200,17 +208,19 @@
       "FeatureSources": [
         "rec5CdKj6CI0X18Ys",
         "recDPsJ0vTwfhhcu0",
-        "recw9tWUECCw9k5h8"
+        "recw9tWUECCw9k5h8",
+        "rec30DvRjwh6P1mVn"
       ],
       "is_active": true,
       "date_end": "1260",
-      "coordinates_confidence": "exact",
+      "coordinates_confidence": "approximate",
       "id": "dc4b7dde-e7b6-4a71-8bf2-0b7056266635",
       "FeatureMedia": [
         "recWbISdg56ueV1Jf"
       ],
       "coordinates_source": [
-        "UNESCO"
+        "UNESCO",
+        "Wikipedia"
       ],
       "layer_id": [
         "recyseSDjnvVbf4kd"
@@ -248,10 +258,11 @@
       ],
       "is_active": true,
       "date_end": "1977",
-      "coordinates_confidence": "exact",
+      "coordinates_confidence": "approximate",
       "id": "70c2ee8e-4016-46d4-be32-11d3ac7d9726",
       "coordinates_source": [
-        "Pompidou Site"
+        "Pompidou Site",
+        "Wikipedia"
       ],
       "layer_id": [
         "recixNuq3MDPJPRZD"
@@ -292,6 +303,9 @@
       "id": "7f9f8eaf-fe89-48dd-ba8c-d42985c494eb",
       "FeatureMedia": [
         "recmAa0A6FeMkEfzs"
+      ],
+      "coordinates_source": [
+        "Wikidata"
       ],
       "layer_id": [
         "recyseSDjnvVbf4kd"
@@ -335,13 +349,14 @@
       ],
       "is_active": true,
       "date_end": "1790",
-      "coordinates_confidence": "exact",
+      "coordinates_confidence": "approximate",
       "id": "acfb7492-c49d-4e71-9bbc-bd446b52d32d",
       "FeatureMedia": [
         "rec3Jf1txgBJEahhE"
       ],
       "coordinates_source": [
-        "Britannica"
+        "Britannica",
+        "Wikipedia"
       ],
       "layer_id": [
         "recXiwpjwSqzGVjdK"
@@ -432,13 +447,14 @@
       ],
       "is_active": true,
       "date_end": "0125",
-      "coordinates_confidence": "exact",
+      "coordinates_confidence": "approximate",
       "id": "e2a3b4c5-1238-4f91-b0d2-e3f4a5b6c7d8",
       "FeatureMedia": [
         "rec4WOHCdeHdd6D9e"
       ],
       "coordinates_source": [
-        "Britannica"
+        "Britannica",
+        "Wikipedia"
       ],
       "layer_id": [
         "recfoIIqDhG0Y4Xho"
@@ -473,17 +489,19 @@
       "FeatureSources": [
         "rec9PDgO39wCCRKIj",
         "recptScA5P7YiDf2M",
-        "recdDcsgU5KWAsCE6"
+        "recdDcsgU5KWAsCE6",
+        "rec89YnbY9fF1NUNi"
       ],
       "is_active": true,
       "date_end": "1211",
-      "coordinates_confidence": "exact",
+      "coordinates_confidence": "approximate",
       "id": "b1c2d3e4-1506-4b9a-8c7d-6e5f4a3b2c1d",
       "FeatureMedia": [
         "recy2Ab9KFlPzQVmP"
       ],
       "coordinates_source": [
-        "Official Site"
+        "Official Site",
+        "Wikipedia"
       ],
       "layer_id": [
         "recOvzuZeUOl81TVz"
@@ -570,13 +588,14 @@
       ],
       "is_active": true,
       "date_end": "1930",
-      "coordinates_confidence": "exact",
+      "coordinates_confidence": "approximate",
       "id": "c4acd963-5446-409f-82af-a495ed4a39d4",
       "FeatureMedia": [
         "recz4vtxp3Mjjxz6r"
       ],
       "coordinates_source": [
-        "PBS"
+        "PBS",
+        "Wikipedia"
       ],
       "layer_id": [
         "reclYzFlRbskL24cq"
@@ -617,13 +636,14 @@
       ],
       "is_active": true,
       "date_end": "1715",
-      "coordinates_confidence": "exact",
+      "coordinates_confidence": "approximate",
       "id": "bcd1bc1c-1093-430c-ae75-a0da6c06524d",
       "FeatureMedia": [
         "recanhYe2t1wJglC1"
       ],
       "coordinates_source": [
-        "UNESCO"
+        "UNESCO",
+        "Wikipedia"
       ],
       "layer_id": [
         "recMn3l81rTXSOwlU"
@@ -715,6 +735,9 @@
       "FeatureMedia": [
         "reck86HZZyEvxF8Wj"
       ],
+      "coordinates_source": [
+        "Wikidata"
+      ],
       "layer_id": [
         "recyseSDjnvVbf4kd"
       ],
@@ -753,6 +776,9 @@
       "id": "2163fb66-8f2b-499b-a3dd-39f9ab46a46a",
       "FeatureMedia": [
         "reccQGGoRwu4qtDnq"
+      ],
+      "coordinates_source": [
+        "Wikidata"
       ],
       "layer_id": [
         "recOvzuZeUOl81TVz"
@@ -795,13 +821,14 @@
       ],
       "is_active": true,
       "date_end": "1492",
-      "coordinates_confidence": "exact",
+      "coordinates_confidence": "approximate",
       "id": "f9e8d7c6-1194-4b1a-9d2c-1b3a4f5e6d7c",
       "FeatureMedia": [
         "recEnpef1vxl4QC0h"
       ],
       "coordinates_source": [
-        "UNESCO"
+        "UNESCO",
+        "Wikipedia"
       ],
       "layer_id": [
         "recyYqRibiQRn7aY7"
@@ -843,6 +870,9 @@
       "id": "bf3bafda-ed16-4cca-ad20-2318c14d7f4e",
       "FeatureMedia": [
         "rec7ETRiYbAx5kBbr"
+      ],
+      "coordinates_source": [
+        "Wikidata"
       ],
       "layer_id": [
         "recyseSDjnvVbf4kd"
@@ -927,17 +957,19 @@
         "rec522R9DigFXG4Y1",
         "receWJcODB5c1x33B",
         "recwwEHLxaMvApZKo",
-        "rec3XgAkpi0W0IKlz"
+        "rec3XgAkpi0W0IKlz",
+        "recwkG2954retUVRH"
       ],
       "is_active": true,
       "date_end": "1999",
-      "coordinates_confidence": "exact",
+      "coordinates_confidence": "approximate",
       "id": "f3c73867-e20a-457b-a974-7e8478ac0431",
       "FeatureMedia": [
         "recDZEtMnBLcVtapo"
       ],
       "coordinates_source": [
-        "Official Site"
+        "Official Site",
+        "Wikipedia"
       ],
       "layer_id": [
         "rec2ncluHiLODNnaq"
@@ -1123,9 +1155,13 @@
       "FeatureMedia": [
         "recpcNk04G7mkX3u7"
       ],
+      "coordinates_source": [
+        "Wikidata"
+      ],
       "layer_id": [
         "recyseSDjnvVbf4kd"
       ],
+      "title_short": "От закладки первого камня до завершения основного корпуса",
       "latitude": 52.20472222222222,
       "date_start": "1446",
       "layer_type": "architecture"
@@ -1163,13 +1199,14 @@
       ],
       "is_active": true,
       "date_end": "-0432",
-      "coordinates_confidence": "exact",
+      "coordinates_confidence": "approximate",
       "id": "c7b6a5d4-0532-4f9e-8d2c-1b3a4f5e6d7c",
       "FeatureMedia": [
         "rec1dKDCthVOzDDCj"
       ],
       "coordinates_source": [
-        "Saylor"
+        "Saylor",
+        "Wikipedia"
       ],
       "layer_id": [
         "rectnuWteYliOpxow"
@@ -1202,17 +1239,19 @@
       "name_en": "Stonehenge",
       "FeatureSources": [
         "recomMBZhHCXhBrm9",
-        "recOc4UD7Y4N62zG0"
+        "recOc4UD7Y4N62zG0",
+        "recYWOgipml0H5kYp"
       ],
       "is_active": true,
       "date_end": "-1600",
-      "coordinates_confidence": "exact",
+      "coordinates_confidence": "approximate",
       "id": "8f5d2e1a-2580-4c11-9a3f-123456789abc",
       "FeatureMedia": [
         "recdAobbNgFLKhwYh"
       ],
       "coordinates_source": [
-        "UNESCO"
+        "UNESCO",
+        "Wikipedia"
       ],
       "layer_id": [
         "reccBhhL2wUa80Qqo"
@@ -1249,13 +1288,14 @@
       ],
       "is_active": true,
       "date_end": "-2566",
-      "coordinates_confidence": "exact",
+      "coordinates_confidence": "approximate",
       "id": "d4c3b2a1-0447-49f8-b1c2-3d4e5f6a7b8c",
       "FeatureMedia": [
         "recU5iZL901f84M86"
       ],
       "coordinates_source": [
-        "Britannica"
+        "Britannica",
+        "Wikipedia"
       ],
       "layer_id": [
         "recJXK27B03UlbFeK"
@@ -1395,6 +1435,9 @@
       "FeatureMedia": [
         "recJ8g6ILiHmePByv"
       ],
+      "coordinates_source": [
+        "Wikidata"
+      ],
       "layer_id": [
         "recyseSDjnvVbf4kd"
       ],
@@ -1427,17 +1470,19 @@
       "name_en": "Casa Batlló",
       "FeatureSources": [
         "reclZw6e33lvAZjg0",
-        "recmh9PtptWqawjFW"
+        "recmh9PtptWqawjFW",
+        "recXRozJzk2AaUNMu"
       ],
       "is_active": true,
       "date_end": "1906",
-      "coordinates_confidence": "exact",
+      "coordinates_confidence": "approximate",
       "id": "b1f1e062-b520-4894-a364-444346c9ef1c",
       "FeatureMedia": [
         "recWA8WPKTqd2VvHR"
       ],
       "coordinates_source": [
-        "UNESCO"
+        "UNESCO",
+        "Wikipedia"
       ],
       "layer_id": [
         "recdRYJNImF7gWIFV"
@@ -1483,6 +1528,9 @@
       "FeatureMedia": [
         "recki0lqW6Gic5R4d"
       ],
+      "coordinates_source": [
+        "Wikidata"
+      ],
       "layer_id": [
         "recIRDjZnYKwemKgo"
       ],
@@ -1525,6 +1573,9 @@
       "FeatureMedia": [
         "rec6J3o1eO3PhNj4S"
       ],
+      "coordinates_source": [
+        "Wikidata"
+      ],
       "layer_id": [
         "recyseSDjnvVbf4kd"
       ],
@@ -1566,13 +1617,14 @@
       ],
       "is_active": true,
       "date_end": "1976",
-      "coordinates_confidence": "exact",
+      "coordinates_confidence": "approximate",
       "id": "71ab11dd-f159-43d3-bcf9-711380973f0e",
       "FeatureMedia": [
         "rec4SWiubjSWIXEUB"
       ],
       "coordinates_source": [
-        "Dezeen"
+        "Dezeen",
+        "Wikipedia"
       ],
       "layer_id": [
         "recLxj4PljgKcqGCj"
@@ -1658,13 +1710,14 @@
       ],
       "is_active": true,
       "date_end": "-2000",
-      "coordinates_confidence": "exact",
+      "coordinates_confidence": "approximate",
       "id": "f1e2d3c4-0072-4b3a-9c8d-7e6f5a4b3c2d",
       "FeatureMedia": [
         "recfb4bFZi4k4tugt"
       ],
       "coordinates_source": [
-        "Britannica"
+        "Britannica",
+        "Wikipedia"
       ],
       "layer_id": [
         "rec14Pg6aG1qbuorT"
@@ -1797,13 +1850,14 @@
       ],
       "is_active": true,
       "date_end": "0537",
-      "coordinates_confidence": "exact",
+      "coordinates_confidence": "approximate",
       "id": "a1b2c3d4-1075-4f3e-8c2a-1b3a4f5e6d7c",
       "FeatureMedia": [
         "recihV1DH2RmSBNTt"
       ],
       "coordinates_source": [
-        "UNESCO"
+        "UNESCO",
+        "Wikipedia"
       ],
       "layer_id": [
         "recw3ji9ZL9VpwG5F"
