@@ -79,6 +79,7 @@ assert.equal(document.activeElement,byId('record-select'));
 const region=bundle.registry.find(i=>i.kind==='region');context.selectItem(region.item_id);drain();
 assert.equal(byId('selection-summary').hidden,false);assert(text(byId('selection-card')).includes('reconstruction'));
 // The two Milan episodes share a place marker but have different neighbors.
+runtime.state={...runtime.state,language:'en'};
 const milans=bundle.leonardo.lifePath.presences.filter(p=>p.place_label==='Milan');
 for (const [index,milan] of milans.entries()) {
   context.selectItem(milan.presence_item_id);drain();

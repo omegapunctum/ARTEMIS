@@ -37,3 +37,21 @@ and keyboard. Reproduce in a local Globe build with
 `?layers=leonardo&presence=presence-leonardo-florence-st-luke-1472&lang=ru`.
 Open details and select 1503. Reload to verify selection recovery. The shipped
 summary-to-detail behavior remains unchanged for direct map selection.
+
+## Find a place and compare its visible visits
+
+Search matches the existing Russian captions as well as native names. With
+Leonardo alone and 1452–1519 selected, `Флоренция` and `Florence` each return
+the same two records. The chooser, preview and reader reuse the Russian
+captions. Map labels keep their source names. The Cesena candidate notice and
+literal description remain together. Amboise retains its dedicated wording.
+
+Hover or keyboard focus on an unselected place marker previews only visible
+episode years. Florence shows **1472 · 1503**, two separate visits. Limit the
+calendar to 1472 and the same marker shows one date. Neither search nor
+preview changes selection, camera, coverage or historical data.
+
+Regression checks: `python -m pytest -q tests/test_unified_explorer.py tests/test_mobile_explorer.py`.
+For a self-contained review, run `python scripts/build_unified_explorer.py --output /tmp/artemis-review/globe`
+then `python scripts/package_unified_explorer_standalone.py /tmp/artemis-review/globe`.
+The generated `ARTEMIS.html` includes the engine, attribution and inputs.

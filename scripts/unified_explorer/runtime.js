@@ -166,12 +166,33 @@
     const emphasis = presentationEmphasis(bundle,items,state);
     return freeze(featuresFor(bundle,items).features.filter(feature => feature.properties.kind === 'chronology').filter(feature => JSON.stringify(feature.geometry.coordinates[0]) !== JSON.stringify(feature.geometry.coordinates[1])).map(feature => ({id:feature.id,coordinates:feature.geometry.coordinates,midpoint:[(feature.geometry.coordinates[0][0]+feature.geometry.coordinates[1][0])/2,(feature.geometry.coordinates[0][1]+feature.geometry.coordinates[1][1])/2],emphasis:emphasis.transitions.find(transition => transition.id === feature.id)?.emphasis || 0,renderer_only:true,route_geometry:null})));
   }
+  // Reuse the phone captions for search and reader presentation only.
+  const russianEpisodes = freeze({
+    'presence-leonardo-vinci-birth-1452':['Винчи','15 апреля 1452','Здесь родился Леонардо.'],
+    'presence-leonardo-florence-st-luke-1472':['Флоренция','1472','Леонардо записан в братство художников Святого Луки.'],
+    'presence-leonardo-milan-altarpiece-contract-1483':['Милан','25 апреля 1483','Этим днём датирован договор на алтарный образ для Сан-Франческо-Гранде.'],
+    'presence-rimini-1502-08-08':['Римини','8 августа 1502','Леонардо датировал запись о своём наблюдении в Римини.'],
+    'presence-cesena-1502-08-10':['Чезена','10 августа 1502','Есть свидетельство пребывания Леонардо. Его участие в съёмке местности требует подтверждения.'],
+    'presence-cesenatico-1502-09-06':['Чезенатико','6 сентября 1502','Леонардо сделал запись о порте.'],
+    'presence-imola-autumn-1502':['Имола','Осень 1502','С этим местом связана работа Леонардо над картой Имолы.'],
+    'presence-leonardo-florence-second-period-1503':['Флоренция','1503','Леонардо вновь работал во Флоренции.'],
+    'presence-leonardo-milan-ms-f-1508-09-12':['Милан','12 сентября 1508','Леонардо начал рукопись F.'],
+    'presence-leonardo-rome-belvedere-1513-1516':['Рим','1513–1516','Леонардо жил в Риме. Его работа в Бельведере относится примерно к 1514 году.'],
+    'presence-leonardo-amboise-clos-luce-1516-1519':['Кло-Люсе, Амбуаз','Осень 1516 — 2 мая 1519','Здесь Леонардо жил и работал в последние годы жизни.']
+  });
   function recordLabel(item, language) {
+    if (item.kind === 'presence' && language === 'ru') return russianEpisodes[item.presence_id]?.[0] || item.label;
     if (item.kind !== 'catalog_reference') return item.label;
     const labels = item.labels || {}, preferred = labels[language];
     if (preferred) return preferred;
     const fallback = labels.en ? 'en' : Object.keys(labels).sort()[0];
     return fallback ? `${labels[fallback]} (${fallback})` : item.label;
+  }
+  function placePreview(group, registry, language) {
+    // Use the visible calendar intervals, never a span across separate visits.
+    const episodes = group.presences.map(p => registry.get(p.presence_item_id));
+    const dates = episodes.map(({interval:{start,end}}) => start === end ? String(start) : `${start}–${end}`);
+    return {name:recordLabel(episodes[0],language),dates:dates.join(' · ')};
   }
   function searchKey(value) { return String(value ?? '').normalize('NFKC').toLocaleLowerCase('und'); }
   function chooserItems(bundle, items, search) {
@@ -179,7 +200,7 @@
     return items.filter(item => {
       const original = item.kind === 'reference' ? bundle.architecture.references.find(value => value.item_id === item.item_id)?.raw_feature.properties : null;
       const aliases = [...(Array.isArray(item.aliases) ? item.aliases : []),...Object.values(item.localized_aliases || {}).flat()];
-      return [item.label,item.qid,...Object.values(item.labels || {}),...aliases,original?.name_en,original?.name_ru].some(value => searchKey(value).includes(needle));
+      return [item.label,russianEpisodes[item.presence_id]?.[0],item.qid,...Object.values(item.labels || {}),...aliases,original?.name_en,original?.name_ru].some(value => searchKey(value).includes(needle));
     });
   }
   function contextualEvent(bundle,selected,state) {
@@ -188,7 +209,7 @@
     if (state.queryResolution && state.queryResolution !== 'year') throw new Error('Amboise only supports year queries');
     return (state.mode === 'scrub' ? state.cursorYear === 1518 : state.startYear <= 1518 && state.endYear >= 1518) ? packet : null;
   }
-  const helpers = Object.freeze({contextualEvent,calendarBounds,architectureTimeRecord,isDatedArchitecture,matchingPhases,recordLabel,searchKey,chooserItems,defaults,query,resolveSelection,normalizeState,parseUrl,stateUrl,featuresFor,placeGroups,placeChoice,presentationEmphasis,chronologyCues,freeze,frameThrottle,selectionPresentation,summaryAnchor});
+  const helpers = Object.freeze({contextualEvent,calendarBounds,architectureTimeRecord,isDatedArchitecture,matchingPhases,recordLabel,placePreview,searchKey,chooserItems,defaults,query,resolveSelection,normalizeState,parseUrl,stateUrl,featuresFor,placeGroups,placeChoice,presentationEmphasis,chronologyCues,freeze,frameThrottle,selectionPresentation,summaryAnchor});
   if (typeof module !== 'undefined' && module.exports) module.exports = helpers;
   if (typeof document === 'undefined') return;
   const runtime = {bundle:null,state:null,registry:null,visibleItems:[],map:null,readerOnly:false,ready:false,meta:null,placeMarkers:new Map(),chronologyMarkers:new Map(),search:''};
@@ -279,12 +300,13 @@
       const date = item.interval.start === item.interval.end ? item.interval.start : `${item.interval.start}–${item.interval.end}`;
       const button = node('button','');
       button.type = 'button';
-      button.append(node('span',direction),node('strong',`${item.label} · ${date}`));
+      const label = recordLabel(item,runtime.state.language);
+      button.append(node('span',direction),node('strong',`${label} · ${date}`));
       if (highlighted) {
         button.className = 'highlighted-neighbor';
         const hint = ru ? 'Выделено на карте' : 'Highlighted on map';
         button.title = hint;
-        button.setAttribute('aria-label',`${direction} · ${item.label} · ${date}. ${hint}`);
+        button.setAttribute('aria-label',`${direction} · ${label} · ${date}. ${hint}`);
       }
       button.addEventListener('click',() => inspectEpisode(item.item_id));
       host.append(button);
@@ -347,7 +369,6 @@
     technicalJson(host,{record,claims:packet.claims.filter(row => row.subject_id === selected.item_id),inferences:packet.inferences.filter(row => row.subject_id === selected.item_id),conflicts:packet.conflicts.filter(row => row.subject_id === selected.item_id)},'temporal-record');
   }
   function selectionScope(selected) { if (architectureTimeRecord(runtime.bundle,selected)) return t('modernAnchor'); return t(selected.kind === 'catalog_reference' ? 'catalogReference' : selected.kind === 'reference' ? 'reference' : selected.kind === 'region' ? 'reconstruction' : 'presence'); }
-  // These short captions describe the dated episode, including what is uncertain.
   function renderPhoneSummary(selected) {
     const signature = JSON.stringify(['phone', selected.item_id, runtime.state.language, selected.kind]);
     if (summarySignature === signature) return;
@@ -355,20 +376,7 @@
     clearSummary(); summarySignature = signature;
     const input = sourceRecord(selected), ru = runtime.state.language === 'ru';
     const episode = selected.kind === 'presence' ? input.presence : null;
-    const captions = {
-      'presence-leonardo-vinci-birth-1452':['Винчи','15 апреля 1452','Здесь родился Леонардо.'],
-      'presence-leonardo-florence-st-luke-1472':['Флоренция','1472','Леонардо записан в братство художников Святого Луки.'],
-      'presence-leonardo-milan-altarpiece-contract-1483':['Милан','25 апреля 1483','Этим днём датирован договор на алтарный образ для Сан-Франческо-Гранде.'],
-      'presence-rimini-1502-08-08':['Римини','8 августа 1502','Леонардо датировал запись о своём наблюдении в Римини.'],
-      'presence-cesena-1502-08-10':['Чезена','10 августа 1502','Есть свидетельство пребывания Леонардо. Его участие в съёмке местности требует подтверждения.'],
-      'presence-cesenatico-1502-09-06':['Чезенатико','6 сентября 1502','Леонардо сделал запись о порте.'],
-      'presence-imola-autumn-1502':['Имола','Осень 1502','С этим местом связана работа Леонардо над картой Имолы.'],
-      'presence-leonardo-florence-second-period-1503':['Флоренция','1503','Леонардо вновь работал во Флоренции.'],
-      'presence-leonardo-milan-ms-f-1508-09-12':['Милан','12 сентября 1508','Леонардо начал рукопись F.'],
-      'presence-leonardo-rome-belvedere-1513-1516':['Рим','1513–1516','Леонардо жил в Риме. Его работа в Бельведере относится примерно к 1514 году.'],
-      'presence-leonardo-amboise-clos-luce-1516-1519':['Кло-Люсе, Амбуаз','Осень 1516 — 2 мая 1519','Здесь Леонардо жил и работал в последние годы жизни.']
-    };
-    const caption = ru && episode && captions[episode.presence_id];
+    const caption = ru && episode && russianEpisodes[episode.presence_id];
     const card = node('article','','selection-card phone-selection');
     card.id = 'selection-card';
     const open = node('button','','phone-selection-open');
@@ -488,6 +496,9 @@
         facts.append(notice);
       }
       const description = node('p',input.presence.short_description || '');
+      if (input.presence.event_ref !== 'event-leonardo-cesena-survey' && selected.presence_id !== runtime.bundle.amboiseContext?.residence_ref) {
+        description.id = 'episode-description';
+      }
       if (selected.presence_id === runtime.bundle.amboiseContext?.residence_ref) {
         facts.querySelector('.presence-date').dataset.i18n = 'amboiseDates';
         facts.querySelector('.presence-date').textContent = t('amboiseDates');
@@ -586,6 +597,10 @@
   function renderInspectorLanguage(selected) {
     const input = sourceRecord(selected); text('selection-title',selectionTitle(selected,input));
     text('selection-scope',selectionScope(selected));
+    if (selected.kind === 'presence' && byId('episode-description')) {
+      const caption = runtime.state.language === 'ru' && russianEpisodes[selected.presence_id];
+      text('episode-description',caption?.[2] || input.presence.short_description || '');
+    }
     byId('back-to-summary').hidden = runtime.readerOnly && !mobile?.isCompact?.();
     text('back-to-summary',runtime.state.language === 'ru' ? 'К карточке' : 'Back to card');
     text('sources-summary',inspectData ? `${t('sources')} · ${sourcesFor(input).length}` : t('sources'));
@@ -642,6 +657,7 @@
       for (const item of results) {
         const temporalLabel = isDatedArchitecture(runtime.bundle,item) ? `${t('datedMatches')} · ${phaseSummary(item)}` : null;
         const option = node('option',`${t(item.layer_id)} · ${recordLabel(item,state.language)}${item.interval ? ` · ${item.interval.start}–${item.interval.end}` : temporalLabel ? ` · ${temporalLabel}` : ` · ${t('unknownContext')}`}`);
+        if (item.kind === 'presence') option.dataset.placeLabel = recordLabel(item,state.language);
         if (temporalLabel) option.dataset.temporalLabel = temporalLabel;
         option.value = item.item_id; select.append(option);
       }
@@ -705,12 +721,28 @@
         const button = node('button','', 'workspace-place-marker'); button.type = 'button'; button.dataset.placeRef = group.place_ref;
         const dot = node('span','', 'place-dot'); dot.setAttribute('aria-hidden','true'); button.append(dot);
         const label = node('span','', 'place-label'); label.append(node('span','', 'place-name'),node('span','', 'place-count')); button.append(label);
+        const preview = node('span','', 'place-preview');
+        preview.setAttribute('aria-hidden','true');
+        preview.append(node('strong',''),node('span','')); button.append(preview);
+        const positionPreview = () => {
+          const box = button.getBoundingClientRect();
+          preview.style.left = `${Math.max(6-box.left, Math.min(-74, window.innerWidth-box.left-186))}px`;
+          preview.classList.toggle('below',box.top < byId('workspace-header').getBoundingClientRect().bottom + 76);
+        };
+        button.addEventListener('mouseenter',positionPreview);
+        button.addEventListener('focus',positionPreview);
         button.addEventListener('click',() => { const active = placeGroups(runtime.bundle,runtime.visibleItems).find(value => value.place_ref === group.place_ref); if (active) selectItem(placeChoice(active,runtime.state).presence_item_id); });
         button.addEventListener('dblclick',event => { event.preventDefault(); event.stopPropagation(); const active = placeGroups(runtime.bundle,runtime.visibleItems).find(value => value.place_ref === group.place_ref); if (active) { selectItem(placeChoice(active,runtime.state).presence_item_id); focusSelection(); } });
         marker = new maplibregl.Marker({element:button,anchor:'center'}).setLngLat(group.coordinates).addTo(runtime.map); runtime.placeMarkers.set(group.place_ref,marker);
       }
       const button = marker.getElement(); button.querySelector('.place-name').textContent = group.label; button.querySelector('.place-count').textContent = group.presences.length > 1 ? ` ×${group.presences.length}` : '';
-      button.setAttribute('aria-label',runtime.state.language === 'ru' ? `${group.label} · видимых присутствий: ${group.presences.length}; двойной щелчок — фокус карты` : `${group.label} · ${group.presences.length} visible presences; double-click to focus map`);
+      const preview = button.querySelector('.place-preview');
+      const {name,dates} = placePreview(group,runtime.registry,runtime.state.language);
+      preview.firstChild.textContent = name;
+      preview.lastChild.textContent = dates;
+      button.setAttribute('aria-label',runtime.state.language === 'ru'
+        ? `${name} (${group.label}) · ${dates} · видимых присутствий: ${group.presences.length}; двойной щелчок — фокус карты`
+        : `${group.label} · ${dates} · ${group.presences.length} visible presences; double-click to focus map`);
       button.setAttribute('aria-pressed',String(group.place_ref === emphasis.selectedPlace)); button.classList.toggle('is-selected',group.place_ref === emphasis.selectedPlace); button.classList.toggle('is-current',group.place_ref === emphasis.currentPlace);
       runtime.map.setFeatureState({source:'workspace-features',id:`place-anchor:${group.place_ref}`},{selected:group.place_ref === emphasis.selectedPlace,current:group.place_ref === emphasis.currentPlace});
     }

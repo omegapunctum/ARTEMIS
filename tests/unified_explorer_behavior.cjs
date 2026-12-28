@@ -59,6 +59,14 @@ assert.deepEqual(beforeSearchState.camera,base.camera);
 assert.equal(h.recordLabel({kind:'catalog_reference',labels:{en:'Native English'},label:'Native English'},'ru'),'Native English (en)');
 assert.equal(h.recordLabel({kind:'catalog_reference',labels:{ru:'Исходное название',en:'Name'},label:'Name'},'ru'),'Исходное название');
 assert.equal(h.searchKey('ＡＢＣ'),h.searchKey('abc'));
+// A reader can search either language without changing visible membership.
+const episodes=h.query(bundle,{...base,layers:['leonardo']});
+for (const [en,ru] of [['Florence','Флоренция'],['Milan','Милан']]) {
+  const matches=h.chooserItems(bundle,episodes,ru.toUpperCase());
+  assert.equal(matches.length,2);
+  assert.deepEqual(ids(matches),ids(h.chooserItems(bundle,episodes,en)));
+  assert(matches.every(item=>h.recordLabel(item,'ru')===ru && h.recordLabel(item,'en')===en));
+}
 const preLeonardo = h.normalizeState(bundle,{...base,mode:'scrub',cursorYear:100});
 assert.equal(preLeonardo.cursorYear,100);
 assert.equal(preLeonardo.traceOriginYear,1452);
@@ -99,6 +107,11 @@ assert.equal(groups.length,9);
 assert.equal(groups.reduce((count,group) => count+group.presences.length,0),11);
 assert.equal(groups.find(group => group.place_ref === 'place-florence').presences.length,2);
 assert.equal(groups.find(group => group.place_ref === 'place-milan').presences.length,2);
+const registry=new Map(bundle.registry.map(item=>[item.item_id,item]));
+const florence=groups.find(group=>group.place_ref==='place-florence');
+assert.deepEqual(h.placePreview(florence,registry,'ru'),{name:'Флоренция',dates:'1472 · 1503'});
+const firstVisit=h.placeGroups(bundle,h.query(bundle,{...wide,endYear:1472})).find(group=>group.place_ref==='place-florence');
+assert.deepEqual(h.placePreview(firstVisit,registry,'en'),{name:'Florence',dates:'1472'});
 const placeAnchors = features.features.filter(feature => feature.properties.kind === 'presence');
 assert.equal(placeAnchors.length,9);
 for (const group of groups) {
