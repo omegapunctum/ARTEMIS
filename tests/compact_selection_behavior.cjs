@@ -96,6 +96,23 @@ for (const [index,milan] of milans.entries()) {
   assert.notEqual(before.selectedItemId,runtime.state.selectedItemId);
   assert.deepEqual({...runtime.state,selectedItemId:before.selectedItemId},before);
 }
+// Switching episodes inside the same place must keep Details open, just as
+// following a chronological neighbor does. Only the selected ID may change.
+context.selectItem(milans[0].presence_item_id);drain();
+byId('open-details').events.click();
+const priorState={...runtime.state};
+byId('sources-disclosure').open=true;
+const episodes=byId('place-episodes');
+const switchTo=id=>episodes.children.find(node=>node.dataset.presenceItemId===id).events.click();
+switchTo(milans[1].presence_item_id);drain();
+assert.equal(byId('inspector').hidden,false);
+assert.equal(byId('sources-disclosure').open,false);
+assert.equal(document.activeElement,byId('selection-title'));
+assert.deepEqual(runtime.state,{...priorState,selectedItemId:milans[1].presence_item_id});
+assert.equal(episodes.children.find(n=>n.attrs['aria-pressed']==='true').dataset.presenceItemId,milans[1].presence_item_id);
+switchTo(milans[0].presence_item_id);drain();
+assert.deepEqual(runtime.state,priorState);
+assert.equal(byId('inspector').hidden,false);
 runtime.visibleItems=[runtime.registry.get(milans[0].presence_item_id)];
 context.renderEpisodeNeighbors(runtime.visibleItems[0]);
 assert(byId('episode-neighbors').hidden);

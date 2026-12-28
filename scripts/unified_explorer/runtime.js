@@ -230,6 +230,12 @@
     return {presence,record};
   }
   function sourcesFor(input) { return input.sources || input.record?.sources || input.presence?.sources || []; }
+  function inspectEpisode(itemId) {
+    selectItem(itemId);
+    selectionUI.open();
+    renderInspector();
+    byId('selection-title').focus({preventScroll:true});
+  }
   function renderEpisodeChoices(selected) {
     const host = byId('place-episodes'), group = selected?.kind === 'presence' ? placeGroups(runtime.bundle,runtime.visibleItems).find(value => value.presences.some(presence => presence.presence_item_id === selected.item_id)) : null;
     host.hidden = !group || group.presences.length < 2;
@@ -240,7 +246,7 @@
     for (const presence of group.presences) {
       const button = node('button',presence.temporal.source_native?.length < 25 ? presence.temporal.source_native : `${presence.temporal.start} — ${presence.temporal.end}`);
       button.type = 'button'; button.dataset.presenceItemId = presence.presence_item_id; button.setAttribute('aria-pressed',String(presence.presence_item_id === selected.item_id));
-      button.addEventListener('click',() => selectItem(presence.presence_item_id)); host.append(button);
+      button.addEventListener('click',() => inspectEpisode(presence.presence_item_id)); host.append(button);
     }
   }
   function renderEpisodeNeighbors(selected) {
@@ -280,12 +286,7 @@
         button.title = hint;
         button.setAttribute('aria-label',`${direction} · ${item.label} · ${date}. ${hint}`);
       }
-      button.addEventListener('click',() => {
-        selectItem(item.item_id);
-        selectionUI.open();
-        renderInspector();
-        byId('selection-title').focus({preventScroll:true});
-      });
+      button.addEventListener('click',() => inspectEpisode(item.item_id));
       host.append(button);
     }
   }

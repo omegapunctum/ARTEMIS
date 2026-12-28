@@ -26,3 +26,14 @@ reader controls. Selection and shared links open the inspector directly. Search,
 calendar, layers, language, citations and chronology continue using the shared
 state. Map-only actions are unavailable. Verification exercises an actual
 Chromium launch with WebGL disabled on desktop and narrow viewports.
+
+## Repeat visits in the inspector
+
+Switching between visible episodes of Florence or Milan keeps the inspector
+open, moves keyboard focus to the heading and resets disclosures for the new
+record. The camera and calendar stay put. Before the correction, choosing
+Florence 1503 from 1472 returned the reader to the compact card on both touch
+and keyboard. Reproduce in a local Globe build with
+`?layers=leonardo&presence=presence-leonardo-florence-st-luke-1472&lang=ru`.
+Open details and select 1503. Reload to verify selection recovery. The shipped
+summary-to-detail behavior remains unchanged for direct map selection.
