@@ -281,6 +281,19 @@ Partial reads and inactive overrides are restricted to mock runs. Existing relea
 checks still run before and after the scheduled export. No changes to the timeline,
 Foundation tables, historical fixtures or CONTINUUM publication are implied.
 
+**Independent Leonardo scope.** The Globe builder uses the seven major-life
+Presences and the four referenced Romagna segments in
+`fixtures/world_slices/leonardo_major_life/v1/package.json`. Its 31 architecture
+references also come from a fixed fixture, independently of the 40-UUID Atlas
+export. A date overlap, timeline backlink or shared ID adds no Presence.
+
+Run `python -m pytest -q tests/test_architecture_pilot.py` offline. The test
+builds the real Explorer in a temporary tree, checks exact membership and
+chronological edges, then compares the full bundle after a synthetic catalog
+addition and after deliberately inserting a non-member into the temporary
+GeoJSON. A repeat export must restore the original Feature bytes. This tests
+the projection and builder, not the contents of a live Airtable base.
+
 ### Content profile
 
 `data/content_profile.json` schema version 1 is derived technical release evidence for the legacy comparison-corpus envelope. It records current Feature/cohort/Relation counts and Source/Media/link coverage against 30–40 / 6–8 / 12–20.
