@@ -22,7 +22,8 @@ diagnostic view separately. This revision changes presentation only.
 ## Reader access when WebGL cannot start
 
 After the registry loads, a WebGL context creation failure opens the existing
-reader controls. Selection and shared links open the inspector directly. Search,
+reader controls. Compact layouts still open the summary card first. Larger
+screens open the inspector directly on selection or a shared link. Search,
 calendar, layers, language, citations and chronology continue using the shared
 state. Map-only actions are unavailable. Verification exercises an actual
 Chromium launch with WebGL disabled on desktop and narrow viewports.
@@ -55,3 +56,19 @@ Regression checks: `python -m pytest -q tests/test_unified_explorer.py tests/tes
 For a self-contained review, run `python scripts/build_unified_explorer.py --output /tmp/artemis-review/globe`
 then `python scripts/package_unified_explorer_standalone.py /tmp/artemis-review/globe`.
 The generated `ARTEMIS.html` includes the engine, attribution and inputs.
+
+## Find a visit on a small screen
+
+Typing a place name now opens the matching records on a compact screen.
+Previously the result count and chooser stayed hidden until the reader opened
+Search separately. The chooser also sat below the fold on short landscape
+screens. The count and chooser now precede the explanatory text.
+
+With the Leonardo layer active, type `Флоренция`. Enter or Arrow Down focuses
+the list without choosing a visit. Escape returns to the search field and
+preserves the current record. With no matches, focus stays in the field.
+Choosing 1472 moves focus to the Details button on the card. Open Details
+and choose 1503. The group indicates the position within the visible episodes
+for the place. It disappears when the active dates leave just one episode. This count
+describes the filtered collection and makes no claim about undocumented
+visits. Repeat with Milan, in English and Russian, with and without WebGL.

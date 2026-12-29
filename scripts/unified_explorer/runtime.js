@@ -188,10 +188,11 @@
     const fallback = labels.en ? 'en' : Object.keys(labels).sort()[0];
     return fallback ? `${labels[fallback]} (${fallback})` : item.label;
   }
+  function intervalLabel({start,end}) { return start === end ? String(start) : `${start}–${end}`; }
   function placePreview(group, registry, language) {
     // Use the visible calendar intervals, never a span across separate visits.
     const episodes = group.presences.map(p => registry.get(p.presence_item_id));
-    const dates = episodes.map(({interval:{start,end}}) => start === end ? String(start) : `${start}–${end}`);
+    const dates = episodes.map(item => intervalLabel(item.interval));
     return {name:recordLabel(episodes[0],language),dates:dates.join(' · ')};
   }
   function searchKey(value) { return String(value ?? '').normalize('NFKC').toLocaleLowerCase('und'); }
@@ -263,7 +264,12 @@
     if (host.hidden) { delete host.dataset.signature; host.replaceChildren(); return; }
     const signature = `${runtime.state.language}|${selected.item_id}|${group.presences.map(item => item.presence_item_id).join('|')}`;
     if (host.dataset.signature === signature) return;
-    host.dataset.signature = signature; host.replaceChildren(node('span',runtime.state.language === 'ru' ? 'Видимые присутствия в этом месте' : 'Visible presences at this place'));
+    const position = group.presences.findIndex(item => item.presence_item_id === selected.item_id) + 1;
+    const count = group.presences.length;
+    const heading = runtime.state.language === 'ru' ? `Эпизод в этом месте · ${position} из ${count}` : `Episode at this place · ${position} of ${count}`;
+    host.dataset.signature = signature; host.replaceChildren(node('span',heading));
+    host.setAttribute('role','group');
+    host.setAttribute('aria-label',`${recordLabel(selected,runtime.state.language)} · ${heading}`);
     for (const presence of group.presences) {
       const button = node('button',presence.temporal.source_native?.length < 25 ? presence.temporal.source_native : `${presence.temporal.start} — ${presence.temporal.end}`);
       button.type = 'button'; button.dataset.presenceItemId = presence.presence_item_id; button.setAttribute('aria-pressed',String(presence.presence_item_id === selected.item_id));
@@ -656,7 +662,7 @@
       recordSignature = nextSignature; select.replaceChildren(node('option',t('choose'))); select.firstChild.value = '';
       for (const item of results) {
         const temporalLabel = isDatedArchitecture(runtime.bundle,item) ? `${t('datedMatches')} · ${phaseSummary(item)}` : null;
-        const option = node('option',`${t(item.layer_id)} · ${recordLabel(item,state.language)}${item.interval ? ` · ${item.interval.start}–${item.interval.end}` : temporalLabel ? ` · ${temporalLabel}` : ` · ${t('unknownContext')}`}`);
+        const option = node('option',`${t(item.layer_id)} · ${recordLabel(item,state.language)}${item.interval ? ` · ${intervalLabel(item.interval)}` : temporalLabel ? ` · ${temporalLabel}` : ` · ${t('unknownContext')}`}`);
         if (item.kind === 'presence') option.dataset.placeLabel = recordLabel(item,state.language);
         if (temporalLabel) option.dataset.temporalLabel = temporalLabel;
         option.value = item.item_id; select.append(option);
@@ -783,7 +789,10 @@
     for (const [id,startYear,endYear] of [['period-roman',91,116],['period-leonardo',1452,1519],['period-all',runtime.bundle.calendar.min_year,runtime.bundle.calendar.max_year]]) byId(id).addEventListener('click',() => applyState({mode:'range',startYear,endYear}));
     byId('record-search').addEventListener('input',event => { runtime.search = event.target.value; renderControls(); });
     byId('clear-search').addEventListener('click',() => { runtime.search = ''; byId('record-search').value = ''; renderControls(); byId('record-search').focus(); });
-    byId('record-select').addEventListener('change',event => selectItem(event.target.value));
+    byId('record-select').addEventListener('change',event => {
+      selectItem(event.target.value);
+      if (mobile?.isCompact() && runtime.state.selectedItemId) byId('open-details')?.focus({preventScroll:true});
+    });
     byId('back-to-summary').addEventListener('click',() => { selectionUI.summary(); renderInspector(); byId('open-details')?.focus({preventScroll:true}); });
     byId('close-details').addEventListener('click',() => { selectItem(null); focusSelectionOrigin(); }); byId('focus-selection').addEventListener('click',focusSelection);
     document.addEventListener('keydown',event => { if (event.key === 'Escape' && runtime.state.selectedItemId) { selectItem(null); focusSelectionOrigin(); } });
