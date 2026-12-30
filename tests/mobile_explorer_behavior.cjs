@@ -113,6 +113,16 @@ assert.equal(el('workspace-header').dataset.headerPanel,'');
 assert.equal(search.focused,true);
 assert.equal(JSON.stringify(runtime.state),beforePanels);
 
+// A search initiated after manually opening the panel returns to the field.
+el('mobile-records').emit('click');
+search.focused = false;
+search.emit('input');
+document.emit('keydown',{key:'Escape',isComposing:true});
+assert.equal(el('workspace-header').dataset.headerPanel,'records');
+document.emit('keydown',{key:'Escape'});
+assert.equal(search.focused,true);
+assert.equal(JSON.stringify(runtime.state),beforePanels);
+
 // Cancelled touch gestures restore staged values; never commit implicitly.
 const spinner = el('mobile-range-start');
 spinner.emit('pointerdown',{clientY:100}); spinner.emit('pointermove',{clientY:64});

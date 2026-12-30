@@ -91,8 +91,8 @@
     }
     const search = byId('record-search'), results = byId('record-select');
     function showResults() {
-      if (header.dataset.headerPanel === 'records') return;
       headerReturn = search;
+      if (header.dataset.headerPanel === 'records') return;
       headerPanel('records');
     }
     search.addEventListener('input',() => {
@@ -146,7 +146,7 @@
     });
     handle.addEventListener('pointercancel',() => { dockDrag = null; suppressDockClick = false; });
     document.addEventListener('keydown',event => {
-      if (!mobile() || event.key !== 'Escape') return;
+      if (!mobile() || event.isComposing || event.key !== 'Escape') return;
       if (dirty) cancel();
       else if (header.dataset.headerPanel) headerPanel(null,true);
       else if (expanded) { setExpanded(false); handle.focus(); }

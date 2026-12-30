@@ -788,14 +788,27 @@
     for (const id of ['time-cursor','cursor-year']) byId(id).addEventListener('change',event => applyState({cursorYear:year(event.target.value,runtime.state.cursorYear,runtime.bundle)}));
     for (const [id,startYear,endYear] of [['period-roman',91,116],['period-leonardo',1452,1519],['period-all',runtime.bundle.calendar.min_year,runtime.bundle.calendar.max_year]]) byId(id).addEventListener('click',() => applyState({mode:'range',startYear,endYear}));
     byId('record-search').addEventListener('input',event => { runtime.search = event.target.value; renderControls(); });
-    byId('clear-search').addEventListener('click',() => { runtime.search = ''; byId('record-search').value = ''; renderControls(); byId('record-search').focus(); });
+    function clearSearch() {
+      runtime.search = '';
+      byId('record-search').value = '';
+      renderControls();
+      byId('record-search').focus();
+    }
+    byId('clear-search').addEventListener('click',clearSearch);
     byId('record-select').addEventListener('change',event => {
       selectItem(event.target.value);
       if (mobile?.isCompact() && runtime.state.selectedItemId) byId('open-details')?.focus({preventScroll:true});
     });
     byId('back-to-summary').addEventListener('click',() => { selectionUI.summary(); renderInspector(); byId('open-details')?.focus({preventScroll:true}); });
     byId('close-details').addEventListener('click',() => { selectItem(null); focusSelectionOrigin(); }); byId('focus-selection').addEventListener('click',focusSelection);
-    document.addEventListener('keydown',event => { if (event.key === 'Escape' && runtime.state.selectedItemId) { selectItem(null); focusSelectionOrigin(); } });
+    document.addEventListener('keydown',event => {
+      if (event.key !== 'Escape' || event.isComposing) return;
+      // Escape clears an active filter before it can dismiss the current visit.
+      if (event.target === byId('record-search') && runtime.search) {
+        event.preventDefault();
+        clearSearch();
+      } else if (runtime.state.selectedItemId) { selectItem(null); focusSelectionOrigin(); }
+    });
     window.addEventListener('popstate',() => applyState(parseUrl(runtime.bundle,location.href,document.documentElement.dataset.entryProfile),{history:false}));
     const observer = new ResizeObserver(layout); for (const id of ['workspace-header','time-dock','attribution']) observer.observe(byId(id));
     window.addEventListener('resize',layout);

@@ -65,6 +65,18 @@
         else if (visible(fallback)) fallback.focus({preventScroll:true});
       }
     }
+    const search = byId('record-search');
+    search.addEventListener('keydown',event => {
+      if (media.matches || event.isComposing || !['Enter','ArrowDown'].includes(event.key)) return;
+      event.preventDefault();
+      if (!select.disabled) select.focus();
+    });
+    select.addEventListener('keydown',event => {
+      if (media.matches || event.isComposing || event.key !== 'Escape' || !search.value) return;
+      event.preventDefault();
+      event.stopPropagation();
+      search.focus();
+    });
     byId('records-toggle').addEventListener('click',() => {
       byId('records-toggle').focus(); collapsedRecords = !collapsedRecords; render(); layout();
     });

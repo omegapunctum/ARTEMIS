@@ -72,3 +72,17 @@ and choose 1503. The group indicates the position within the visible episodes
 for the place. It disappears when the active dates leave just one episode. This count
 describes the filtered collection and makes no claim about undocumented
 visits. Repeat with Milan, in English and Russian, with and without WebGL.
+
+## Correct a search without leaving the current visit
+
+With Florence 1503 open, search for Florence and press Enter or Arrow Down.
+Desktop and compact layouts move focus to the results without changing the
+visit. Escape from the filtered list returns to the field. On compact screens
+this also dismisses the search panel, including when Search was opened by hand.
+
+Enter a name that matches nothing and press Enter. Focus stays in the field.
+Dismiss the compact panel if open, then press Escape in the nonempty field.
+The filter clears, the visible records return and the inspector still shows
+1503. Previously the inspector closed and the selected visit disappeared from
+the link. Check that the calendar and camera are unchanged. Escape outside
+search still dismisses the current selection.
