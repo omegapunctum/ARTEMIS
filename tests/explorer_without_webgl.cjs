@@ -41,6 +41,23 @@ async function main() {
       if (viewport.width < 640) await page.locator('#open-details').click();
       await page.locator('#selection-title').waitFor();
       assert(await page.locator('#fatal-error').isHidden());
+      const link = page.url();
+      const data = '**/unified-bundle.json*';
+      await page.route(data, route => route.fulfill({status:503,body:'Synthetic local failure'}));
+      await page.reload();
+      const retry = page.getByRole('button',{name:'Повторить загрузку'});
+      await retry.waitFor();
+      assert.equal(page.url(),link);
+      assert(await page.locator('#startup-status').isHidden());
+      assert(await page.locator('#startup-diagnostic').isHidden());
+      assert.match(await page.locator('#startup-diagnostic').textContent(),/HTTP 503/);
+      assert.equal(await page.evaluate(() => document.activeElement.id),'startup-retry');
+      await page.unroute(data);
+      await retry.press('Enter');
+      await page.locator('html[data-artemis-boot="ready"]').waitFor();
+      assert.equal(new URL(page.url()).searchParams.get('item'),'catalog:wikidata:Q83125');
+      assert.equal(await page.locator('html').getAttribute('lang'),'ru');
+      assert(await page.locator('#fatal-error').isHidden());
       await page.close();
     }
   } finally { await browser.close(); }

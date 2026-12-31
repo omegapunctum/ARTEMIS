@@ -858,7 +858,7 @@
       return;
     }
     runtime.map = map; map.addControl(new maplibregl.NavigationControl({visualizePitch:true}),'top-left');
-    map.on('error',event => { console.error('ARTEMIS map error',event.error || event); window.ARTEMIS_STARTUP?.fail(event.error?.message || String(event.error || event)); const host = byId('fatal-error'); host.hidden = false; host.textContent = `ARTEMIS map rendering failed: ${event.error?.message || String(event.error || event)}`; });
+    map.on('error',event => reportFailure(event.error || event));
     map.on('load',() => {
       map.addSource('earth-context',{type:'geojson',data:context});
       map.addLayer({id:'earth-land',type:'fill',source:'earth-context',filter:['==',['get','semantic_role'],'present_day_context'],paint:{'fill-color':'#17334a','fill-outline-color':'#68a8c4'}});
@@ -885,5 +885,15 @@
       map.once('idle',() => { document.documentElement.dataset.artemisRuntimeReady = 'true'; document.documentElement.dataset.artemisVisualReady = String(map.queryRenderedFeatures({layers:['earth-land']}).length > 0); layout(); window.ARTEMIS_STARTUP?.ready(); });
     });
   }
-  main().catch(error => { window.ARTEMIS_STARTUP?.fail(error.message); const host = byId('fatal-error'); host.hidden = false; host.textContent = `ARTEMIS Explorer could not start: ${error.message}`; console.error(error); });
+  function reportFailure(error) {
+    console.error('ARTEMIS Explorer',error);
+    const message = error?.message || String(error);
+    if (window.ARTEMIS_STARTUP) return window.ARTEMIS_STARTUP.fail(message);
+    // Keep failures visible if the startup script itself was unavailable.
+    byId('startup-status').hidden = true;
+    const host = byId('fatal-error');
+    host.textContent = `ARTEMIS Explorer could not start: ${message}`;
+    host.hidden = false;
+  }
+  main().catch(reportFailure);
 })();

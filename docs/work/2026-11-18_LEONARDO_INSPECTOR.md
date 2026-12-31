@@ -86,3 +86,24 @@ The filter clears, the visible records return and the inspector still shows
 1503. Previously the inspector closed and the selected visit disappeared from
 the link. Check that the calendar and camera are unchanged. Escape outside
 search still dismisses the current selection.
+
+## Retry a failed load from a shared link
+
+OP-04 keeps the Explorer link intact if a startup dependency fails. Previously,
+one failed data request showed two English errors, including the file name,
+even when the link requested Russian. The reader now sees one alert in the
+requested language. Focus moves to the retry button. Only an explicit retry
+reloads the same URL. The first technical cause remains in the fatal error
+element for browser verification and is visible with `inspectData=1`.
+The existing reader-only mode still handles unavailable WebGL.
+
+Open the Globe build with
+`?layers=leonardo&presence=presence-leonardo-florence-second-period-1503&start=1452&end=1519&center=11.26,43.77&zoom=5&view=map&lang=ru`.
+Return a synthetic HTTP 503 for the local bundle, then restore the resource.
+Use Enter or tap the focused button. Confirm that Florence 1503 opens in
+Russian and the calendar and camera are unchanged. Only state encoded in the
+URL is restored. A retry cannot repair an unavailable upstream resource.
+
+The test in `tests/explorer_startup_behavior.cjs` exercises failure causes,
+diagnostic visibility and the explicit reload. The Chromium reader check in `tests/explorer_without_webgl.cjs`
+also simulates a failed bundle and a retry on both viewport layouts.

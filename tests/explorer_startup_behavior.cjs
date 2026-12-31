@@ -41,12 +41,13 @@ async function scenario(kind) {
     script.textContent=Buffer.from(JSON.stringify(name==='unified-bundle.json'?fixture.bundle:{}),'utf8').toString('base64');
     document.body.append(script);
   }
-  const timers=new Map();let sequence=0, constructed=0;
+  const timers=new Map();let sequence=0, constructed=0, reloads=0;
+  const linked='http://127.0.0.1:4175/?lang=ru&start=1452&end=1519&presence=presence-leonardo-florence-second-period-1503&center=11.26,43.77&zoom=5';
   const window={events:{},addEventListener(k,f){(this.events[k] ||= []).push(f);},matchMedia:()=>({matches:false,addEventListener(){}}),history:{replaceState(){},pushState(){}}};
   class MapPort {constructor(){constructed++;if(kind==='webgl')throw Error('WebGL unavailable');}addControl(){}on(){} }
   if(kind!=='engine')window.maplibregl={Map:MapPort,NavigationControl:class{}};
   const context=vm.createContext({window,document,console:{error(){}},URL,Map,WeakMap,WeakSet,Set,AbortController,
-    location:{href:kind==='embedded'?'file:///ARTEMIS.html':'http://127.0.0.1:4175/'},ResizeObserver:class{observe(){}},
+    location:{href:kind==='embedded'?'file:///ARTEMIS.html':kind==='http'?linked:kind==='timeout'?linked+'&inspectData=1':'http://127.0.0.1:4175/',reload(){reloads++;}},ResizeObserver:class{observe(){}},
     atob:encoded=>Buffer.from(encoded,'base64').toString('binary'),TextDecoder,Uint8Array,
     maplibregl:window.maplibregl,requestAnimationFrame:fn=>fn(),
     setTimeout:(fn,ms)=>{const id=++sequence;timers.set(id,{fn,ms});return id;},clearTimeout:id=>timers.delete(id),
@@ -89,12 +90,22 @@ async function scenario(kind) {
     assert.equal(byId('view-map').disabled,true);
   } else {
     assert.equal(document.documentElement.dataset.artemisBoot,'failed');assert.equal(timers.size,0);
-    const diagnostic=kind.endsWith('.js')?byId('startup-status'):byId('fatal-error');
-    assert.equal(diagnostic.hidden,false);
+    const diagnostic=byId('startup-diagnostic');
+    assert.equal(byId('startup-status').hidden,true);
+    assert.equal(byId('fatal-error').hidden,false);
+    assert.equal(diagnostic.hidden,kind!=='timeout');
+    assert.equal(byId('startup-alert').getAttribute('role'),'alert');
+    const ru=kind==='http'||kind==='timeout';
+    assert.equal(document.documentElement.lang,ru?'ru':'en');
+    assert.equal(byId('startup-retry').textContent,ru?'Повторить загрузку':'Try again');
     assert.match(diagnostic.textContent,kind==='webgl'?/WebGL unavailable/:kind==='engine'?/Pinned MapLibre/:kind==='timeout'?/timed out/:kind==='http'?/HTTP 404/:kind.endsWith('.js')?/local script unavailable/:/Server connection lost/);
-    const failure=byId('startup-status').textContent;
-    window.ARTEMIS_STARTUP.phase('map');window.ARTEMIS_STARTUP.ready();
-    assert.equal(document.documentElement.dataset.artemisBoot,'failed');assert.equal(byId('startup-status').textContent,failure);
+    const failure=diagnostic.textContent;
+    window.ARTEMIS_STARTUP.phase('map');window.ARTEMIS_STARTUP.ready();window.ARTEMIS_STARTUP.fail('secondary failure');
+    assert.equal(document.documentElement.dataset.artemisBoot,'failed');assert.equal(diagnostic.textContent,failure);
+    assert.equal(reloads,0);
+    byId('startup-retry').events.click[0]();
+    assert.equal(reloads,1);
+    if(kind==='http')assert.equal(context.location.href,linked);
   }
 }
 (async()=>{for(const kind of ['ok','embedded','engine','webgl','fetch','timeout','http','mobile.js','desktop.js','runtime.js'])await scenario(kind);console.log('EXPLORER_STARTUP_BEHAVIOR_PASS');})().catch(e=>{console.error(e);process.exitCode=1;});
