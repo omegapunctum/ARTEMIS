@@ -161,11 +161,14 @@ def test_leonardo_selection_survives_catalog_growth_and_reexport(monkeypatch, tm
     row["id"] = tables["Features"][0]["fields"]["id"]
     row["properties"].update(id=row["id"], canonical_publish_id=row["id"],
                              date_start="1502", date_end="1502")
-    leaked["features"].append(row)
+    assert row["id"] not in pilot.load_members()
+    # Put the outsider first so a positional selection cannot silently pass.
+    leaked["features"].insert(0, row)
     features.write_text(json.dumps(leaked))
     assert build() == before
     assert run(monkeypatch, tmp_path, tables) == 0
     assert features.read_bytes() == exported
+    assert build() == before
 
 
 @pytest.mark.parametrize("fault", ["missing", "duplicate", "inactive", "unreviewed", "source",
