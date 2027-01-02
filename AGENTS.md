@@ -79,3 +79,11 @@ For documentation/governance-only changes, verify at minimum:
 - relevant governance tests or structural checks.
 
 Report verification honestly. Passing checks are implementation evidence, not user-value validation.
+
+## Coordinated Codex pilot
+
+Use one task key across related PRs. Check current heads, open work, CI and repository instructions before editing. Resume an existing task before opening a new one. Use one writer per branch. If the head moves, re-evaluate the diff. Work in a review branch, run relevant checks and record the result, dependency and next action in the PR in English. Skip blocked work without changing its acceptance criteria.
+
+Coordinate by stable object IDs and reviewed evidence. Do not copy private records, credentials or personal material into public artifacts. A shared ID does not imply shared scope or permission to publish. During the pilot keep Airtable read-only. No merges, production deployment, billing changes or schema edits. Keep projects independently reversible.
+
+For cross-project checks, first locate the owned pilot selector and its tests. Compare the exact selected IDs before and after a synthetic unrelated catalog addition. Never infer Leonardo pilot membership from all active Features, an architecture link or a date overlap. If the fixed selection is unavailable, report the gap. Do not regenerate data or redefine membership. Existing owner routing and frozen contracts apply.
