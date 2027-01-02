@@ -1,6 +1,8 @@
 """Network-free regressions for the normal Export Airtable Data entry point."""
 from copy import deepcopy
 import json
+import shutil
+import subprocess
 import sys
 import uuid
 
@@ -108,6 +110,65 @@ def test_growth_does_not_change_any_pilot_artifact(monkeypatch, tmp_path, capsys
             assert stable(path) == stable(other)
         else:
             assert path.read_bytes() == other.read_bytes(), path.name
+
+
+def test_leonardo_selection_survives_catalog_growth_and_reexport(monkeypatch, tmp_path):
+    """Build against a disposable export tree, including a deliberately leaked row."""
+    from scripts import build_unified_explorer as explorer
+
+    # Resolve relative data/ and fixture paths exactly as the production CLI does.
+    for folder in ("scripts", "fixtures"):
+        shutil.copytree(explorer.ROOT / folder, tmp_path / folder, ignore=shutil.ignore_patterns("__pycache__"))
+    package = json.loads(explorer.spike.MAJOR_LIFE_PACKAGE_PATH.read_bytes())
+    expected = {f"m5:presence:{p['presence_id']}" for p in package["presences"]}
+    for segment in package["trajectory"]["external_segments"]:
+        expected.update(f"rp:trajectory_segment:{segment['trajectory_ref']}:{ref}"
+                        for ref in segment["presence_refs"])
+    assert len(expected) == 11
+
+    def build():
+        subprocess.run(
+            [sys.executable, "scripts/build_unified_explorer.py", "--output", "preview"],
+            cwd=tmp_path, check=True,
+        )
+        bundle = json.loads((tmp_path / "preview/unified-bundle.json").read_bytes())
+        records = [row for row in bundle["registry"] if row["layer_id"] == "leonardo"]
+        path = bundle["leonardo"]["lifePath"]
+        ids = [row["item_id"] for row in records]
+        assert len(ids) == len(expected) and set(ids) == expected
+        assert ids == [row["presence_item_id"] for row in path["presences"]]
+        ordered = [row["presence_id"] for row in records]
+        edges = [(e["from_presence_ref"], e["to_presence_ref"]) for e in path["transitions"]]
+        assert edges == list(zip(ordered, ordered[1:]))
+        return bundle
+
+    tables = catalog()
+    features = tmp_path / "data/features.geojson"
+    assert run(monkeypatch, tmp_path, tables) == 0
+    before = build()
+    exported = features.read_bytes()
+    assert {row["id"] for row in json.loads(exported)["features"]} == pilot.load_members()
+
+    expand(tables)
+    assert run(monkeypatch, tmp_path, tables) == 0
+    assert features.read_bytes() == exported
+    assert build() == before
+
+    # Even if the export filter regresses, a coincident date
+    # must never become an input to the independently built Globe.
+    leaked = json.loads(exported)
+    row = deepcopy(leaked["features"][0])
+    row["id"] = tables["Features"][0]["fields"]["id"]
+    row["properties"].update(id=row["id"], canonical_publish_id=row["id"],
+                             date_start="1502", date_end="1502")
+    assert row["id"] not in pilot.load_members()
+    # Put the outsider first so a positional selection cannot silently pass.
+    leaked["features"].insert(0, row)
+    features.write_text(json.dumps(leaked))
+    assert build() == before
+    assert run(monkeypatch, tmp_path, tables) == 0
+    assert features.read_bytes() == exported
+    assert build() == before
 
 
 @pytest.mark.parametrize("fault", ["missing", "duplicate", "inactive", "unreviewed", "source",

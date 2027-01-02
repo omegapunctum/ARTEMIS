@@ -79,6 +79,7 @@ assert.equal(document.activeElement,byId('record-select'));
 const region=bundle.registry.find(i=>i.kind==='region');context.selectItem(region.item_id);drain();
 assert.equal(byId('selection-summary').hidden,false);assert(text(byId('selection-card')).includes('reconstruction'));
 // The two Milan episodes share a place marker but have different neighbors.
+runtime.state={...runtime.state,language:'en'};
 const milans=bundle.leonardo.lifePath.presences.filter(p=>p.place_label==='Milan');
 for (const [index,milan] of milans.entries()) {
   context.selectItem(milan.presence_item_id);drain();
@@ -96,7 +97,30 @@ for (const [index,milan] of milans.entries()) {
   assert.notEqual(before.selectedItemId,runtime.state.selectedItemId);
   assert.deepEqual({...runtime.state,selectedItemId:before.selectedItemId},before);
 }
+// Switching episodes inside the same place must keep Details open, just as
+// following a chronological neighbor does. Only the selected ID may change.
+context.selectItem(milans[0].presence_item_id);drain();
+byId('open-details').events.click();
+const priorState={...runtime.state};
+byId('sources-disclosure').open=true;
+const episodes=byId('place-episodes');
+assert.equal(episodes.attrs.role,'group');
+assert.equal(episodes.children[0].textContent,'Episode at this place · 1 of 2');
+assert.equal(episodes.attrs['aria-label'],'Milan · Episode at this place · 1 of 2');
+const switchTo=id=>episodes.children.find(node=>node.dataset.presenceItemId===id).events.click();
+switchTo(milans[1].presence_item_id);drain();
+assert.equal(episodes.children[0].textContent,'Episode at this place · 2 of 2');
+assert.equal(byId('inspector').hidden,false);
+assert.equal(byId('sources-disclosure').open,false);
+assert.equal(document.activeElement,byId('selection-title'));
+assert.deepEqual(runtime.state,{...priorState,selectedItemId:milans[1].presence_item_id});
+assert.equal(episodes.children.find(n=>n.attrs['aria-pressed']==='true').dataset.presenceItemId,milans[1].presence_item_id);
+switchTo(milans[0].presence_item_id);drain();
+assert.deepEqual(runtime.state,priorState);
+assert.equal(byId('inspector').hidden,false);
 runtime.visibleItems=[runtime.registry.get(milans[0].presence_item_id)];
+context.renderEpisodeChoices(runtime.visibleItems[0]);
+assert(episodes.hidden);
 context.renderEpisodeNeighbors(runtime.visibleItems[0]);
 assert(byId('episode-neighbors').hidden);
 runtime.visibleItems=bundle.registry;

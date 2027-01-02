@@ -49,5 +49,15 @@
     <p id="time-status" role="status" aria-live="polite"></p><p id="route-note" data-i18n="routes">Leonardo chronology is not a travel route; exact routes and historical positions remain unknown.</p>
   </section>
   <p id="startup-status" role="status" aria-live="polite">Loading ARTEMIS workspace…</p>
-  <div id="fatal-error" role="alert" hidden></div>
+  <div id="fatal-error" hidden>
+    <div class="startup-recovery">
+      <strong>ARTEMIS</strong>
+      <div id="startup-alert" role="alert">
+        <h1 id="startup-heading"></h1>
+        <p id="startup-help"></p>
+      </div>
+      <button id="startup-retry" type="button" aria-describedby="startup-heading startup-help"></button>
+      <pre id="startup-diagnostic" hidden></pre>
+    </div>
+  </div>
 </main><script src="./startup.js?v={{STARTUP_SHA}}"></script><script src="./engine/maplibre-gl.js?v={{ENGINE_JS_SHA}}"></script><script src="./mobile.js?v={{MOBILE_SHA}}"></script><script src="./desktop.js?v={{DESKTOP_SHA}}"></script><script src="./runtime.js?v={{RUNTIME_SHA}}"></script></body></html>

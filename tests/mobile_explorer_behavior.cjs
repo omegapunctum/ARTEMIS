@@ -94,6 +94,35 @@ el('mobile-records').emit('click'); adapter.selectionChanged('catalog:wikidata:Q
 assert.equal(el('workspace-header').dataset.headerPanel,'');
 assert.equal(JSON.stringify(runtime.state),beforePanels);
 
+// Typing reveals the filtered chooser, but only a deliberate choice can select.
+const search = el('record-search'), results = el('record-select');
+search.value = 'Милан';
+search.emit('input');
+assert.equal(el('workspace-header').dataset.headerPanel,'records');
+assert.equal(el('mobile-records').attrs['aria-expanded'],'true');
+search.emit('keydown',{key:'Enter',isComposing:true});
+assert.equal(results.focused,false);
+results.disabled = true;
+search.emit('keydown',{key:'ArrowDown'});
+assert.equal(results.focused,false);
+results.disabled = false;
+assert.equal(search.emit('keydown',{key:'Enter'}).prevented,true);
+assert.equal(results.focused,true);
+document.emit('keydown',{key:'Escape'});
+assert.equal(el('workspace-header').dataset.headerPanel,'');
+assert.equal(search.focused,true);
+assert.equal(JSON.stringify(runtime.state),beforePanels);
+
+// A search initiated after manually opening the panel returns to the field.
+el('mobile-records').emit('click');
+search.focused = false;
+search.emit('input');
+document.emit('keydown',{key:'Escape',isComposing:true});
+assert.equal(el('workspace-header').dataset.headerPanel,'records');
+document.emit('keydown',{key:'Escape'});
+assert.equal(search.focused,true);
+assert.equal(JSON.stringify(runtime.state),beforePanels);
+
 // Cancelled touch gestures restore staged values; never commit implicitly.
 const spinner = el('mobile-range-start');
 spinner.emit('pointerdown',{clientY:100}); spinner.emit('pointermove',{clientY:64});
@@ -117,6 +146,9 @@ el('mobile-cursor-year').emit('keydown',{key:'ArrowDown'});
 el('mobile-settings').emit('click'); el('attribution-toggle').emit('click');
 assert.equal(el('app').dataset.attributionOpen,'true');
 narrow = false; for (const fn of mediaListeners) fn({matches:false});
+search.emit('input');
+assert.equal(search.emit('keydown',{key:'Enter'}).prevented,undefined);
+assert.equal(el('workspace-header').dataset.headerPanel,'');
 assert.equal(el('mobile-cursor-year').attrs['aria-valuenow'],'1509');
 assert.equal(el('mobile-apply').disabled,true);
 assert.equal(el('workspace-header').dataset.headerPanel,'');

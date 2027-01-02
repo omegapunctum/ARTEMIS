@@ -89,6 +89,21 @@
       const button = byId(`mobile-${key}`);
       button.addEventListener('click',() => { headerReturn = button; headerPanel(header.dataset.headerPanel === key ? null : key); });
     }
+    const search = byId('record-search'), results = byId('record-select');
+    function showResults() {
+      headerReturn = search;
+      if (header.dataset.headerPanel === 'records') return;
+      headerPanel('records');
+    }
+    search.addEventListener('input',() => {
+      if (mobile() && canRead() && search.value.trim()) showResults();
+    });
+    search.addEventListener('keydown',event => {
+      if (!mobile() || !canRead() || event.isComposing || !['Enter','ArrowDown'].includes(event.key)) return;
+      event.preventDefault();
+      showResults();
+      if (!results.disabled) results.focus();
+    });
     for (const id of ['language-en','language-ru','view-globe','view-map']) {
       byId(id)?.addEventListener('click',() => { if (mobile()) headerPanel(null,true); });
     }
@@ -131,7 +146,7 @@
     });
     handle.addEventListener('pointercancel',() => { dockDrag = null; suppressDockClick = false; });
     document.addEventListener('keydown',event => {
-      if (!mobile() || event.key !== 'Escape') return;
+      if (!mobile() || event.isComposing || event.key !== 'Escape') return;
       if (dirty) cancel();
       else if (header.dataset.headerPanel) headerPanel(null,true);
       else if (expanded) { setExpanded(false); handle.focus(); }

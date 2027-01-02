@@ -42,6 +42,27 @@ runtime.state.language='en';adapter.render();
 el('record-select').options=[option];
 assert.equal(el('record-search').parent,el('desktop-search'));
 assert.equal(el('record-select').getAttribute('size'),'7');
+// Editing a filter and revisiting its results must not choose another item.
+const search = el('record-search'), chooser = el('record-select');
+const key = (node,key,extra={}) => {
+  const event={key,preventDefault(){this.prevented=true;},stopPropagation(){this.stopped=true;},...extra};
+  node.events.keydown?.(event);
+  return event;
+};
+search.focus(); search.value='Cesena';
+chooser.disabled=true;
+key(search,'Enter');
+assert.equal(document.activeElement,search);
+chooser.disabled=false;
+key(search,'Enter',{isComposing:true});
+assert.equal(document.activeElement,search);
+for (const k of ['Enter','ArrowDown']) {
+  assert.equal(key(search,k).prevented,true);
+  assert.equal(document.activeElement,chooser);
+  assert.equal(key(chooser,'Escape').stopped,true);
+  assert.equal(document.activeElement,search);
+}
+assert.equal(JSON.stringify(runtime.state),initial);
 el('records-toggle').events.click();assert.equal(el('desktop-records-body').hidden,true);assert.equal(el('records-toggle').focused,true);
 adapter.selectionChanged('cesena');el('inspector-toggle').events.click();assert.equal(el('inspector').dataset.desktopCollapsed,'true');
 adapter.selectionChanged('cesena');assert.equal(el('inspector').dataset.desktopCollapsed,'true');
